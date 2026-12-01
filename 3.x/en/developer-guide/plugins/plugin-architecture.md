@@ -109,6 +109,55 @@ class MyPluginEventSubscriber implements EventSubscriberInterface
 }
 ```
 
+### Sidebar Menu Entries
+
+A plugin can add entries to the left sidebar menu by listening to `Events::SIDEBAR_MENU_BUILD` (`chamilo.event.sidebar_menu_build`). When a logged-in user loads a page, the sidebar calls `GET /sidebar-menu/plugin-items`. That endpoint dispatches a `SidebarMenuBuildEvent` for the current user and returns the entries the subscribers added. They appear after the core plugin entries (Shop, RSS, etc.) and before **Agenda**.
+
+```php
+use Chamilo\CoreBundle\Event\Events;
+use Chamilo\CoreBundle\Event\SidebarMenuBuildEvent;
+use Symfony\Component\EventDispatcher\EventSubscriberInterface;
+
+final class MyPluginEventSubscriber implements EventSubscriberInterface
+{
+    public static function getSubscribedEvents(): array
+    {
+        return [Events::SIDEBAR_MENU_BUILD => 'onSidebarMenuBuild'];
+    }
+
+    public function onSidebarMenuBuild(SidebarMenuBuildEvent $event): void
+    {
+        $plugin = MyPluginPlugin::create();
+
+        // The subscriber runs whether the plugin is enabled or not: check it yourself.
+        if (!$plugin->isEnabled()) {
+            return;
+        }
+
+        $event->addItem([
+            'label' => $plugin->get_lang('MyEntry'),
+            'url' => '/plugin/MyPlugin/index.php',
+            'icon' => 'mdi-puzzle-outline',
+        ]);
+    }
+}
+```
+
+The subscriber decides who sees each entry: `$event->getUser()` returns the current user. Showing an entry only hides a link, so the page it leads to must make the same check.
+
+An entry accepts these keys, and `addItem()` throws an `InvalidArgumentException` for any other key or invalid value:
+
+| Key | Required | Value |
+|-----|----------|-------|
+| `label` | Yes | Plain text, already translated. It is shown as text, never as HTML. |
+| `url` | Unless `items` is given | A path on the platform starting with `/`, or an `http://` or `https://` URL. Other schemes (`javascript:`, `data:`), `//host` and URLs with a backslash or whitespace are refused. |
+| `icon` | No | An MDI class such as `mdi-web`. Defaults to a puzzle piece for an entry, and an arrow for a sub-entry. |
+| `items` | No | Sub-entries, with the same keys except `items`: the menu shows one level of sub-entries. |
+
+If a subscriber throws, the endpoint logs the error and returns the entries added until then, so the rest of the sidebar still works. Because subscribers are registered from the class map, run `composer dump-autoload` (or `composer install`) after adding a new `*EventSubscriber.php` file, then clear the cache.
+
+The User Remote Services plugin (`public/plugin/UserRemoteService/src/EventSubscriber/`) is a complete example, with per-role visibility.
+
 ### Doctrine Entities
 
 Doctrine entities placed in `src/Entity/` are auto-discovered by `PluginEntityPass`. Use PHP 8 attributes for mapping. The namespace must follow `Chamilo\PluginBundle\{PluginName}`. Use unique table name prefixes (e.g., `my_plugin_*`) to avoid collisions.
