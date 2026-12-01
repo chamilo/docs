@@ -39,6 +39,19 @@ Use the **Advanced search** tool to find specific users by name, email, role, or
    * Extra profile fields (if configured)
 4. Save
 
+### Enrolling a New Learner
+
+When creating an account, a platform administrator can optionally enroll the new user in courses and sessions without opening a separate subscription page.
+
+1. In **Add a user**, complete the account details and select **Student** as the only role.
+2. In the **Enrollment** section, select one or more **Courses** and/or **Sessions**. Both selections are optional.
+3. Save the account using **Add**.
+4. Check the new learner's course and session subscriptions. A direct course selection enrolls the learner in the course outside a session; selecting a session enrolls the learner in that session and its courses.
+
+Only courses and sessions available on the current portal can be selected. Sessions containing courses outside that portal are excluded. The enrollment section is not available to session administrators who are not also platform administrators, or when another role is selected for the new account.
+
+If the account is created but some enrollments cannot be completed, Chamilo displays a warning listing the affected targets. Check the existing account and complete any missing subscriptions rather than creating the user again. Successful enrollments are retained.
+
 ## Importing Users
 
 ![The user import interface for uploading CSV or XML files with user data](../../.gitbook/assets/admin-user-import.png)
