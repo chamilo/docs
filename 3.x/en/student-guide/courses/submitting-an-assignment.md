@@ -42,7 +42,7 @@ If an assignment is visible in the Agenda, that's usually its deadline — worth
 
 ## Getting Your Grade and Feedback
 
-Once your teacher reviews your submission, you'll see your **score** and any **feedback comments** they've written. Some teachers also attach a **corrected file** — an annotated version of what you submitted — so check for a downloadable attachment alongside your grade. If the assignment is linked to the gradebook, your score also counts toward your overall course grade.
+Once your teacher reviews your submission, you'll see your **score** and any **feedback comments** they've written for you. Comments marked as private stay among the teaching staff and are not shown to you. Some teachers also attach a **corrected file** — an annotated version of what you submitted — so check for a downloadable attachment alongside your grade. If the assignment is linked to the gradebook, your score also counts toward your overall course grade.
 
 ## Seeing Other Submissions
 
