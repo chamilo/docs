@@ -12,6 +12,14 @@ The workflow is:
 2. Define a **minimum certification score** (e.g., 70%)
 3. When a learner reaches that score, they can download their certificate (either within the Assessments tool itself, or from a learning path if you've configured the final step for that). As a teacher, you can also use the **Generate certificates** action in the gradebook to create the PDFs in batch for all eligible learners.
 
+### Automatic certificates on SCORM completion
+
+When a SCORM learning path is the sole certifying activity in a course or session, Chamilo can generate the certificate as soon as the enrolled learner reaches 100% progress, without requiring a page reload or a separate certificate step.
+
+To configure this workflow, open the course's root assessment category, enable **Generate certificates**, set the minimum certification score and add the SCORM learning path as its only linked activity. The activity link must be visible and have a positive weight. The root category itself may be hidden.
+
+This automatic issuance applies to a simple root category without other activities, manual evaluations, subcategories, a grade model or category dependencies. All applicable certification and course completion requirements still have to be met. Completing a SCORM path alone does not override those requirements, and it does not generate duplicate certificates. For more complex assessment configurations, continue using the usual Gradebook certificate workflow.
+
 ## Certificate Templates
 
 Certificates use templates defined by the platform administrator. The template typically includes:
