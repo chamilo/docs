@@ -22,7 +22,13 @@ Messages sent through announcements are sent to the learners both by e-mail *and
 
 The **Tags** button lets you identify a series of markers that will be dynamically replaced in the announcement **Content**. These are relatively intuitive, so we'll let you guess what they do.
 
-The **Preview** button is not very intuitive: it allows you to see whom this announcement will be sent to. This acts as a confirmation of the selection of recipients you made above.
+### Previewing an announcement before sending
+
+Before saving, click **Preview** to review the **Email preview** and the recipient list. The preview shows the subject, rendered email body, personalized tags, attachment information (when present) and the number of selected recipients.
+
+The sample email uses your own recipient details, not the personal details of another learner. Remote images and link navigation are disabled in the preview. The actual message is personalized for each recipient when sent.
+
+Previewing does not save the announcement or send any messages. If you change the draft or recipient selection, click **Preview** again to review the updated version before saving.
 
 ## Managing Announcements
 
