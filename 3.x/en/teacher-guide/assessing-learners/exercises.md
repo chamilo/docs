@@ -124,7 +124,7 @@ Chamilo offers a rich set of question types organized into several categories:
 ### Open-Ended
 
 * **Free answer (essay)** — Learner writes a text response. Requires manual grading (or AI-assisted grading if configured)
-* **Oral expression** — Learner records an audio response using their microphone
+* **Oral expression** — Learner records an audio response using their microphone. While recording, **Pause recording** and **Resume recording** stop and continue the same recording as many times as needed, before **Stop recording** ends it. **Recording help** opens a short explanation of these steps. **Add text** opens an editor to write a text alongside the audio; it is saved with the recording, or on its own, and is shown below the learner's audio on the result page and in correction mode
 * **Upload answer** — Learner uploads a file as their answer
 
 ### Hotspot
