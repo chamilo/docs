@@ -7,11 +7,23 @@ The **Assignments** tool (sometimes called "student publications" or "work") is 
 Open the **Assignments** <img src="../../.gitbook/assets/icons/mdi-inbox-full.svg" alt="Assignments" data-size="line"> tool from the course homepage, then open the specific assignment. Read the description carefully — it contains your teacher's instructions on what to submit and how it will be evaluated. Then:
 
 1. Click **Upload file** (or the submission button)
-2. Depending on how your teacher configured the assignment, either select a file from your computer, write your submission as text directly, or both
+2. Depending on how your teacher configured the assignment, select a file from your computer (or several files if allowed), or write your submission as text directly
 3. Add an optional comment for your teacher
 4. Submit
 
-Once submitted, you can see confirmation that your work went through. If your teacher allows it, you can update your submission later — otherwise, your first submission is final, so double-check before submitting.
+Once submitted, you can see confirmation that your work went through. Whether you can edit your submission or make another one depends on the assignment and platform rules, so double-check before submitting.
+
+## Submitting several files together
+
+If your teacher has enabled multiple-file submissions, you can add up to 10 files to the web upload form before selecting **Submit**. Check the list of selected files and remove any file you did not intend to send. There is no need to compress them yourself.
+
+Chamilo groups two or more files into a single ZIP archive. The archive appears as one entry in your submission list, with one grade and feedback for the whole submission. If you choose only one file, it is stored as an individual file. Each selected file must comply with the permitted file formats and upload limits.
+
+## Submission limits
+
+When a maximum is configured, **Submissions used: ... of ...** shows how many submissions you have made. For example, if the limit is three, a ZIP containing five files uses one of those three submissions. Individual files and online text also count as submissions. A platform-wide rule may restrict you to one submission even if the teacher has configured a higher limit.
+
+When **You have reached the maximum number of submissions** is displayed, you cannot send another submission. Contact your teacher if you need to submit another version. Download your submitted file or ZIP from the list to check what you sent.
 
 ## Writing and Submitting Online Text
 
@@ -40,4 +52,4 @@ By default, your submission is only visible to you and your teacher. Some teache
 
 * **Submit before the deadline, not the hard cutoff** — a late submission is still recorded as late even if it's accepted.
 * **Check back after the due date** for your grade and feedback — grading isn't necessarily instant.
-* **If you can't submit at all**, the hard cutoff for that assignment has likely passed — contact your teacher if you believe this is an error.
+* **If you can't submit at all**, check the hard cutoff and the number of submissions already used — contact your teacher if you believe this is an error.
