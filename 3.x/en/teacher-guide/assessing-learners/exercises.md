@@ -20,6 +20,7 @@ The exercises tool (also called "tests") lets you create quizzes and exams with 
 |---------|---------|-------------|
 | **Question layout** | All on one page / One per page | Show all questions at once or one at a time |
 | **Hide question titles** | Yes / No | Whether to show question titles to learners |
+| **Hide question type** | Yes / No | Whether to show learners the type of each question (for example "Unique answer") next to its number, while they take the test and on its result page. A teacher correcting an attempt still sees it |
 | **Show previous button** | Yes / No | Allow learners to go back to previous questions |
 | **Prevent backwards navigation** | Yes / No | Force learners to answer in order without going back |
 
