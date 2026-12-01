@@ -104,6 +104,7 @@ Chamilo offers a rich set of question types organized into several categories:
 
 * **Multiple choice (single answer)** — Learner selects one correct answer from a list of options
 * **Single answer with images** — Same as above, but answer options are displayed as images
+* **True / False** — A simple question with two predefined choices and exactly one correct answer (see the instructions below)
 
 ### Multiple Choice
 
@@ -154,6 +155,23 @@ Chamilo offers a rich set of question types organized into several categories:
 5. Optionally add **feedback** — explanations shown to the learner after answering
 6. Set the **difficulty level** and **category** (useful for random selection and reporting)
 7. Save
+
+### Creating a simple True / False question
+
+1. In the question type selector, choose **True / False** (the dedicated simple question type, not a series of true/false statements).
+2. Enter the question text. Chamilo supplies the two answer choices in the course language.
+3. Under **Correct answer**, select which of the two choices is correct and enter a positive **Score**. The correct choice receives the full score; the incorrect choice receives zero points. There is no need to set separate answer weights.
+4. Optionally add a comment for each answer and question feedback, then save.
+
+Learners answer using the usual single-choice exercise interface. The question can be reused through the question bank and retains its simplified editor when duplicated or edited in Chamilo. Internally it uses the existing single-answer question engine; preservation of the simplified editor after QTI export and reimport is not guaranteed. See [PR #9673](https://github.com/chamilo/chamilo-lms/pull/9673).
+
+### Removing several questions from an exercise
+
+In the editable question list of an exercise, select the checkboxes next to the questions to remove (or use **Select all**). Check the selection count, click **Delete selected** and confirm.
+
+Questions are removed from the current exercise. If a selected question is also used by another exercise, Chamilo preserves the shared question and its answers for that other exercise. A question that is no longer used by any exercise can be deleted completely. Review the selection before confirming, especially when editing assessments that learners have already used.
+
+See [PR #9658](https://github.com/chamilo/chamilo-lms/pull/9658).
 
 ## Correcting Open Questions
 

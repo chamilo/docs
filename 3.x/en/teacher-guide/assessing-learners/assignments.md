@@ -28,6 +28,21 @@ And once learners have submitted their assignments, you can:
 * Upload all corrections in a big ZIP
 * Delete all corrections you submitted (this doesn't delete the learners' submissions)
 
+### Multiple files and submission limits
+
+In the assignment form, expand **Advanced settings** to configure how many files and submissions a learner may send:
+
+* **Allow multiple files per submission** — Available when file submissions are allowed. Learners can select up to 10 files in the web submission form and submit them together. Chamilo packages two or more files as one ZIP archive; one selected file is stored as an individual file. Leave this option disabled for single-file uploads (the default).
+* **Maximum number of submissions** — Enter a limit per learner for this assignment, or `0` for unlimited submissions (the default). The limit applies to file, batch and online text submissions. A ZIP batch counts as one submission, not one submission per file.
+
+For example, enable multiple files and set the maximum to `3` to allow a learner to turn in an initial draft, a revised draft and a final version. Each submission can contain up to 10 files and receives its own grade and feedback. The learner sees the number of submissions used and cannot create another submission once the limit is reached.
+
+The platform-wide single-submission setting (`work.allow_only_one_student_publication_per_user`) takes precedence over the assignment's limit. See [Assignment settings](../../admin-guide/platform-settings/work-settings.md). The limit is enforced on the server, including mobile and legacy submission flows; the multi-file selection interface described here is the web interface.
+
+All original files must satisfy the assignment's file format restrictions and the platform's upload policy. Batch submissions also require ZIP support on the server and permission to store ZIP files. Use **Download** to retrieve the archive during grading; open its contents locally, then grade the submission once. Chamilo does not create a separate grade or individual in-platform preview for every file inside the generated archive.
+
+See [PR #9680](https://github.com/chamilo/chamilo-lms/pull/9680).
+
 ## Assignments for Groups
 
 When the course has groups, the assignment form can show **This is an assignment by groups**. Enable it to create one assignment that is shared across the groups in the selected **Group category**. If group categories are disabled, Chamilo can apply the assignment to all groups.
@@ -41,7 +56,7 @@ If several group categories exist, select the category whose groups should recei
 Learners open the assignment and:
 
 1. Click **Upload file** or the submission button
-2. Select a file from their computer (or write text directly, depending on configuration)
+2. Select a file from their computer, or select several files together if multiple-file submissions are enabled (or write text directly, depending on configuration)
 3. Add an optional comment
 4. Submit
 
@@ -112,6 +127,16 @@ Individual submission actions:
 * **Edit** — Edit the document title or the previous feedback on the submission
 * **Move** — Transfer a submission between assignment folders (e.g. if the student submitted in the wrong assignment)
 * **Visibility** — Control whether learners can see each other's submissions
+
+## Duplicating an assignment into a session
+
+Open the **Assignments** tool from a course within the target session. Teachers with the appropriate permissions can see eligible base-course assignments marked **Original assignment** in the session's assignment list. Use **Duplicate** on an eligible original and confirm the action to create its session-specific copy.
+
+The session copy is the assignment to manage and grade in that session; the original is not edited or deleted from this list. Submissions and grades are independent of the original assignment and of copies in other sessions. Chamilo also preserves the assignment's multiple-file and submission-limit settings when duplicating it.
+
+The action is not available for every original: assignments restricted to groups, or with additional resource links or a visibility schedule, are not eligible for this duplication workflow. If the learning path in a session references an eligible original assignment, Chamilo can create or reuse the session copy when the activity is accessed. The learning path's original reference does not have to be replaced manually.
+
+See [PR #9622](https://github.com/chamilo/chamilo-lms/pull/9622) and [PR #9680](https://github.com/chamilo/chamilo-lms/pull/9680).
 
 ## Linking to the Gradebook
 

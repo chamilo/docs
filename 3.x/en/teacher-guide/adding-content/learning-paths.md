@@ -45,6 +45,14 @@ Click **Add an item** and choose what to add:
 | **Survey** | A link to a survey |
 | **Certificate** | A special page to trigger the generation of a completion certificate or the awarding of skills |
 
+### Adding several tests at once
+
+In the Learning Path Editor, choose the destination section (or the root of the learning path), then open **Tests**. Select the checkboxes next to the eligible tests, or use **Select all**. Click **Add** to insert them in the displayed resource order into the chosen section.
+
+The editor shows the number selected and the progress of the additions. If an addition fails, review the refreshed learning path tree before retrying; tests already added before the error may remain in the tree. You can still add tests individually and reorder the resulting items as usual.
+
+See [PR #9658](https://github.com/chamilo/chamilo-lms/pull/9658).
+
 ### Organizing Items
 
 * **Drag and drop** items to reorder them
