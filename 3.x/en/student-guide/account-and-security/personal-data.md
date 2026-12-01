@@ -1,6 +1,6 @@
 # Personal Data
 
-If your administrator has enabled the platform's GDPR features, you can review the personal data Chamilo holds about you and export a machine-readable copy of it. The page lives under **Social network > Personal data** in the sidebar — it is grouped there for historical reasons, not because it is a social feature.
+You can review the personal data Chamilo holds about you on **Social network > Personal data** in the sidebar — it is grouped there for historical reasons, not because it is a social feature. When the administrator has enabled the platform's GDPR features, you can also export a machine-readable copy of that data.
 
 The page shows your profile, legal consent status, and the categories of data stored for your account (messages, course activity, logs, and similar). You can also request to withdraw legal agreement or to delete your account, if those options are available on your platform.
 
@@ -14,7 +14,7 @@ For your security, every download and transfer asks you to type your **current p
 * **Download as XML** saves the same information as a well-formed XML 1.0 document, named like `chamilo-personal-data-{username}-{date}.xml`.
 * **Send to a URL**, if your administrator has enabled it, posts the JSON-LD document to an HTTPS address you provide. Only HTTPS is accepted. Private, loopback, and other reserved network addresses are refused so that the platform cannot be used to probe internal systems. Every successful transfer is recorded as a third-party data exchange.
 
-If GDPR features are disabled on your platform, this page — and the export actions — will not be available.
+If GDPR features are disabled on your platform, the export actions will not be available.
 
 ## The Export File
 
