@@ -28,6 +28,21 @@ And once learners have submitted their assignments, you can:
 * Upload all corrections in a big ZIP
 * Delete all corrections you submitted (this doesn't delete the learners' submissions)
 
+### Multiple files and submission limits
+
+In the assignment form, expand **Advanced settings** to configure how many files and submissions a learner may send:
+
+* **Allow multiple files per submission** — Available when file submissions are allowed. Learners can select up to 10 files in the web submission form and submit them together. Chamilo packages two or more files as one ZIP archive; one selected file is stored as an individual file. Leave this option disabled for single-file uploads (the default).
+* **Maximum number of submissions** — Enter a limit per learner for this assignment, or `0` for unlimited submissions (the default). The limit applies to file, batch and online text submissions. A ZIP batch counts as one submission, not one submission per file.
+
+For example, enable multiple files and set the maximum to `3` to allow a learner to turn in an initial draft, a revised draft and a final version. Each submission can contain up to 10 files and receives its own grade and feedback. The learner sees the number of submissions used and cannot create another submission once the limit is reached.
+
+The platform-wide single-submission setting (`work.allow_only_one_student_publication_per_user`) takes precedence over the assignment's limit. See [Assignment settings](../../admin-guide/platform-settings/work-settings.md). The limit is enforced on the server, including mobile and legacy submission flows; the multi-file selection interface described here is the web interface.
+
+All original files must satisfy the assignment's file format restrictions and the platform's upload policy. Batch submissions also require ZIP support on the server and permission to store ZIP files. Use **Download** to retrieve the archive during grading; open its contents locally, then grade the submission once. Chamilo does not create a separate grade or individual in-platform preview for every file inside the generated archive.
+
+See [PR #9680](https://github.com/chamilo/chamilo-lms/pull/9680).
+
 ## Assignments for Groups
 
 When the course has groups, the assignment form can show **This is an assignment by groups**. Enable it to create one assignment that is shared across the groups in the selected **Group category**. If group categories are disabled, Chamilo can apply the assignment to all groups.
@@ -41,11 +56,23 @@ If several group categories exist, select the category whose groups should recei
 Learners open the assignment and:
 
 1. Click **Upload file** or the submission button
-2. Select a file from their computer (or write text directly, depending on configuration)
+2. Select a file from their computer, or select several files together if multiple-file submissions are enabled (or write text directly, depending on configuration)
 3. Add an optional comment
 4. Submit
 
 Learners can see whether they have already submitted and, if allowed, update their submission.
+
+### File upload validation
+
+Chamilo rejects empty uploaded files. A file named with the `.zip` extension must be a readable, consistent ZIP archive containing at least one non-directory entry with non-zero size. Archives containing only directories or empty files are rejected, as are invalid ZIP files; the server must have ZIP support for ZIP uploads.
+
+If a submission fails, check that the original file is not empty, open or recreate the ZIP if necessary, and retry before the assignment deadline. These checks do not replace the course's file type and size restrictions or optional [antivirus scanning](../../admin-guide/security/antivirus-upload-scanning.md). They do not prohibit valid online text submissions. See [PR #9500](https://github.com/chamilo/chamilo-lms/pull/9500).
+
+### Rich-Text (HTML) Submissions
+
+When you configure **Allow only text** or **Allow files or online text**, learners can write a formatted answer in the online editor rather than upload a separate document. Chamilo sanitizes the submitted HTML and stores it as an `.html` submission file. It remains subject to the assignment's existing access and deadline rules.
+
+In the teacher's submission list, use **Preview** to open an available HTML submission, or **Correct and rate** to see its content in the review dialog before adding feedback and a score. The HTML is presented safely rather than executed as a learner-supplied script. See [PR #9410](https://github.com/chamilo/chamilo-lms/pull/9410).
 
 ## Reviewing Submissions
 
@@ -101,9 +128,31 @@ Individual submission actions:
 * **Move** — Transfer a submission between assignment folders (e.g. if the student submitted in the wrong assignment)
 * **Visibility** — Control whether learners can see each other's submissions
 
+## Duplicating an assignment into a session
+
+Open the **Assignments** tool from a course within the target session. Teachers with the appropriate permissions can see eligible base-course assignments marked **Original assignment** in the session's assignment list. Use **Duplicate** on an eligible original and confirm the action to create its session-specific copy.
+
+The session copy is the assignment to manage and grade in that session; the original is not edited or deleted from this list. Submissions and grades are independent of the original assignment and of copies in other sessions. Chamilo also preserves the assignment's multiple-file and submission-limit settings when duplicating it.
+
+The action is not available for every original: assignments restricted to groups, or with additional resource links or a visibility schedule, are not eligible for this duplication workflow. If the learning path in a session references an eligible original assignment, Chamilo can create or reuse the session copy when the activity is accessed. The learning path's original reference does not have to be replaced manually.
+
+See [PR #9622](https://github.com/chamilo/chamilo-lms/pull/9622) and [PR #9680](https://github.com/chamilo/chamilo-lms/pull/9680).
+
 ## Linking to the Gradebook
 
 Assignment scores can be included in the course gradebook ("Assessments" tool). This allows assignment grades to contribute to the learner's overall course grade and certificate eligibility. See [Gradebook](gradebook.md) for details.
+
+## Reviewing submissions grouped by learner
+
+For teachers, the assignment detail now groups submissions by student. The initial table shows each learner and the **Number submitted**; open a learner's row to inspect their submissions and access the usual feedback and grading actions. This avoids repeating a learner's identity across the top-level list when multiple submissions are allowed.
+
+The grouping is a presentation change, not a change to submission permissions, deadlines or grading. See [group submissions PR #9424](https://github.com/chamilo/chamilo-lms/pull/9424).
+
+## Sending reminders only to selected learners
+
+Open **Users without submission** from the assignment detail to review learners who have not yet submitted. Select the specific users you want to contact and choose **Remind all selected users**; confirm before sending. **Send email to all** remains available when every learner without a submission should receive a reminder.
+
+A selection is required for the selective action. Check the recipient list before confirming; sending a reminder is an actual email operation, not just a preview. See [selective reminders PR #9386](https://github.com/chamilo/chamilo-lms/pull/9386).
 
 ## Tips
 
