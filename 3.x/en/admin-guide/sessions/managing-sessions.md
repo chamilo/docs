@@ -50,6 +50,22 @@ Click on a session to edit:
 * Add or remove learners
 * View tracking data for the session
 
+## Scheduled Announcements
+
+When the administrator enables `announcement.allow_scheduled_announcements`, administrators and authorized session managers can open **Scheduled announcements** from the session overview. Click **Add**, enter a subject and message, and choose a **Schedule type**:
+
+* **Specific dispatch date** — Choose the date and time (in your browser's local time).
+* **Dispatch based on the session's start/end dates** — Where the corresponding session access dates are defined, select a reference date and the number of days before or after it. This calculates a fixed dispatch date when you save.
+* **Based on learner enrollment** — For a duration-based session, enter the number of days after each learner's registration. Use a value from zero to the session duration (zero means the enrollment date itself).
+
+For example, a rule with **Days after enrollment** set to 7 sends a welcome follow-up individually to learners as they reach seven days since enrolling. The reference is their enrollment in the session, not their first course access. Dates that fall before the announcement was created are skipped; the rule is not a catch-up mailing for all earlier enrollments. Only eligible current learners in the portal are considered, and expired session access is excluded.
+
+Use **Tags** to personalize the message, and add an attachment if the corresponding extra field is configured. **Send to coaches** is available for fixed-date announcements when configured, not for enrollment-relative announcements. Save the rule. Its schedule type cannot be changed between fixed and enrollment-relative after creation; create a separate rule if needed.
+
+The list shows sent counts and **Needs review** for enrollment-relative deliveries. **Send pending announcements** processes announcements that are already due for this session; it is not a preview or test-send action. Failed or uncertain individual deliveries are not automatically retried, to avoid duplicate messages. Review them before arranging any manual follow-up. Deleting an announcement also removes its delivery history.
+
+For automatic processing, schedule the existing [scheduled announcements command](../platform-settings/crons-settings.md#scheduled-announcements).
+
 ## Enrolling Users
 
 ![The session enrollment interface for adding individual users, classes, or importing via CSV](../../.gitbook/assets/admin-session-enrollment.png)

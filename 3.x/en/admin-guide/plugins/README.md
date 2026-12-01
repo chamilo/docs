@@ -14,3 +14,4 @@ If a plugin you've activated doesn't show up here, that's expected — it means 
 
 * **[Managing Plugins](managing-plugins.md)** — Install, activate, configure, and deactivate plugins
 * **[BuyCourses Payments and Recurring Services](buycourses.md)** — Configure payment gateways, renewals, service payment history and purchase-attempt reminders
+* **[User Remote Services](user-remote-services.md)** — Show external services in the sidebar menu, by role, with signed user links
