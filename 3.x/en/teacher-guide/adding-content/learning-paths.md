@@ -45,6 +45,14 @@ Click **Add an item** and choose what to add:
 | **Survey** | A link to a survey |
 | **Certificate** | A special page to trigger the generation of a completion certificate or the awarding of skills |
 
+### Adding several tests at once
+
+In the Learning Path Editor, choose the destination section (or the root of the learning path), then open **Tests**. Select the checkboxes next to the eligible tests, or use **Select all**. Click **Add** to insert them in the displayed resource order into the chosen section.
+
+The editor shows the number selected and the progress of the additions. If an addition fails, review the refreshed learning path tree before retrying; tests already added before the error may remain in the tree. You can still add tests individually and reorder the resulting items as usual.
+
+See [PR #9658](https://github.com/chamilo/chamilo-lms/pull/9658).
+
 ### Organizing Items
 
 * **Drag and drop** items to reorder them
@@ -75,6 +83,16 @@ When a learner opens a learning path:
 * Items with unmet prerequisites are locked
 * Progress is tracked automatically — if a learner leaves and comes back, they resume where they left off
 * A progress bar shows overall completion percentage
+
+### Resuming video playback
+
+For native video items played by Chamilo in the Embedded and Impress players, the last saved playback position is restored when a learner reopens the same item in the same learning path attempt, even from another browser. Chamilo saves the position as the learner watches, pauses, seeks or navigates between items. Completing the video or restarting the learning path clears the bookmark. This position is independent of tracked learning time and does not apply to external video players (such as YouTube or Vimeo) or videos inside SCORM packages.
+
+### Notifying teachers when all learning paths are complete
+
+When the platform enables `lp.lp_minimum_time` and the **new tracking system** extra field (`new_tracking_system`) is enabled for the course (or its session), enrolled learners can use **I have finished the lessons, notify the teacher** above the learning path list. The button is available for the course-wide workflow, not a group view. It becomes usable when all learning paths relevant to the learner in that context have reached 100% progress and any configured minimum learning times have been met in the latest attempts.
+
+Clicking the button sends an internal Chamilo message to the active course teachers or, in a session, to the active course coaches assigned to that course in the session. If no eligible recipient is available, Chamilo displays an error. This is a learner-initiated notification, not an automatic email sent whenever an individual learning path ends.
 
 ### External links that cannot be embedded
 
@@ -114,6 +132,8 @@ To import a SCORM package:
 | **Use default maximum score of 100** | Enabled by default. Leave it enabled unless you have a specific reason to change how the package's maximum score is handled. |
 | **Content** (advanced) | **Local** is the default and means the package is stored on your Chamilo server. Leave it as is for a normal upload. |
 | **Authoring** (advanced) | A label recording which tool created the package. The default (`Scorm`) is fine for most packages. |
+
+For eligible SCORM-based certifications, Chamilo can issue a certificate automatically when the learner reaches 100% progress. See [Automatic certificates on SCORM completion](../tracking-and-reporting/certificates-and-skills.md#automatic-certificates-on-scorm-completion) for the required assessment configuration.
 
 ### CMI5 / xAPI packages
 

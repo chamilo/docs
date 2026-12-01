@@ -67,17 +67,32 @@ Each question can be marked as mandatory. If you don't, skipping any question wi
 
 After adding all questions:
 
-1. Click **Publish**
-2. Choose the recipients — Select specific learners or groups (you select them). The **Add learners** button adds all the learners in one single push and leaves the teachers behind
-3. Add additional users — Lets you invite users from outside Chamilo to participate in the survey. They will receive an e-mail with a link and will appear by their e-mail address in the survey details
-4. Mail subject
-5. Mail text — Explain what the survey is about and when/how to answer
-6. Different options for repeat invitations are available
-7. Confirm
+1. Open **Publish**. When publishing for the first time, eligible course or session learners are preselected. Review the selection under **Course users**; use **Select all**, **Clear**, or individual checkboxes and choose **Groups** as needed.
+2. Enter the **Mail subject** and **E-mail message**. Use `**link**` where the survey invitation link should appear.
+3. Enable **Send mail** to send e-mail invitations. For repeat invitations, choose **Remind all selected users** or, when the anonymity settings permit it, **Remind only users who didn't answer**.
+4. Review the options and click **Publish survey**.
 
-Learners receive an invitation (as an email) to complete the survey.
+Review the **Invited**, **Answered** and **Pending** information on the publication page. The visibility of individual response status depends on the survey's anonymity and the applicable settings. When **Anonymous access link** is available, it can also be shared with participants who were not individually invited; it is distinct from the personal links described below.
 
-A link is available at the bottom of the publication page to invite even more external users to participate. Participants using this link will not be identified and appear as anonymous in the survey results.
+### Invitation history
+
+Select **Invitation history** in the publication interface to review the date, subject, message and recipient count of previous invitation batches. Initial invitations and reminders are recorded separately, and the history is paginated. It is scoped to the current survey and course/session. A history entry records messages accepted by Chamilo, not proof of delivery to an external mailbox or that someone has answered. See [PR #9643](https://github.com/chamilo/chamilo-lms/pull/9643).
+
+### Inviting external participants by e-mail
+
+For a published, open, standard anonymous survey in an eligible course/session context, **Additional email addresses** allows you to invite people who do not have a Chamilo account. Enter up to 50 addresses per publication, separated by commas, semicolons or line breaks. Keep **Send mail** enabled and **Hide survey invitation link** disabled, then publish the invitations.
+
+Each external recipient receives an individual, single-use invitation link. Do not share these personal links. Existing external invitations are not resent unless requested; the interface reports failed external invitations so you can check the mail configuration and retry the failed addresses. The recipients' e-mail addresses are used for invitation management, not to identify their answers in anonymous results.
+
+This option is not available for non-anonymous surveys, special survey types or surveys restricted to an individual group/user context. The survey must be available and within its answering period.
+
+### Automatically inviting newly enrolled learners
+
+Enable **Automatically invite newly enrolled learners** on the publication form for an eligible published standard survey. Enable **Send mail**, provide the subject and message, include the survey link and publish without the reminder options enabled.
+
+Chamilo stores this opt-in and the invitation message for subsequent eligible enrollments in the same course or session. It sends invitations to newly enrolled learners who have not already been invited while the survey is open. Learners already enrolled when the rule is enabled should be invited through the normal publication workflow. Turning off the option and publishing removes the automatic invitation rule.
+
+A platform administrator must schedule the [survey invitation command](../../admin-guide/platform-settings/crons-settings.md#automatic-survey-invitations); enabling the checkbox alone does not run a scheduler. See [PR #9644](https://github.com/chamilo/chamilo-lms/pull/9644).
 
 ## Viewing Results
 
@@ -93,6 +108,16 @@ After learners have responded:
    * Completion rate (how many invitees responded)
 
 You can export results to a spreadsheet for further analysis.
+
+### Average scores for score-type questions
+
+The **Overview** and **Detailed report by question** display the average for score-type survey questions. The report shows the overall question average and individual criterion averages, using the question's scoring scale. For example, on a 20-point scale, criterion averages of 12/20 and 2/20 can produce an overall average of 7/20 when the two criteria have equal numbers of valid scores. Unanswered or invalid scores are excluded rather than treated as zero; existing distribution and response reporting remain available.
+
+These are descriptive survey statistics, not a new Gradebook score. Access to the results remains subject to the survey's confidentiality and results visibility configuration. See [PR #9550](https://github.com/chamilo/chamilo-lms/pull/9550).
+
+### Answer timestamps (technical)
+
+New and updated survey answer rows record creation and modification timestamps in `c_survey_answer.created_at` and `c_survey_answer.updated_at`. Creation time is set on insert; modification time is maintained when answers change. The Doctrine lifecycle uses UTC. Historical answers with unknown dates remain nullable rather than receiving invented historical timestamps. This is database-level metadata, not a new teacher-facing timeline or guaranteed export column. Apply the corresponding schema migration as part of a normal Chamilo upgrade. See [PR #9549](https://github.com/chamilo/chamilo-lms/pull/9549).
 
 ## Tips
 

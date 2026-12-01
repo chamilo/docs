@@ -2,7 +2,7 @@
 
 Tracking-related defaults — what is recorded, what reports are exposed, time computation rules.
 
-Access these settings under **Administration > Configuration settings > Tracking**. This category contains **10 settings**, listed below with the title and comment shipped in the platform's settings fixtures (`SettingsCurrentFixtures.php`).
+Access these settings under **Administration > Configuration settings > Tracking**. This category contains **17 settings**, listed below with the title and comment shipped in the platform's settings fixtures (`SettingsCurrentFixtures.php`).
 
 > The variable name in code is shown in monospace. Use it when scripting via the API or when you need to change those settings at a global level by editing [`config/settings_override.yaml`](https://github.com/chamilo/chamilo-lms/wiki/Configurations#configsettings_overridesyaml).
 
@@ -69,5 +69,73 @@ Change the order of tools shown on the 'My progress' page for learners. Options 
 **Skip generic data in learner self-tracking page**
 
 If the 'My progress' page takes too long to load, you might want to remove the processing of generic statistics for the user. In this case enable this setting.
+
+*Default: `false`*
+
+### `hide_ip_address`
+
+**Hide IP address from reports**
+
+Hide IP addresses from visual reports and report exports. The setting defaults to enabled; hiding values in reports does not erase IP addresses already stored or prevent access through authorized personal-data procedures.
+
+*Default: `true`*
+
+See [IP visibility PR #9312](https://github.com/chamilo/chamilo-lms/pull/9312).
+
+### `maximum_inactive_time_to_consider`
+
+**Maximum inactive time to consider (minutes)**
+
+A course page left open can generate automatic requests. After this interval without a meaningful user action, the period no longer contributes to tracked course activity time. This is a reporting rule, not an automatic logout mechanism.
+
+*Default: `15` minutes*
+
+### `max_time_spent_per_session_threshold`
+
+**Max time spent per session threshold (minutes)**
+
+Caps the amount of a single login session counted as activity in reports so an exceptionally long open session does not inflate study-time totals. Separate login sessions can still contribute to the total time. This does not terminate a learner session.
+
+*Default: `360` minutes*
+
+See [session time cap PR #9445](https://github.com/chamilo/chamilo-lms/pull/9445).
+
+### `recycle_bin_retention_hours`
+
+**Recycle bin retention (hours)**
+
+Minimum age of deleted exercise attempts and learning-path progress before permanent purge is allowed. The cleanup command `chamilo:recycle-bin:purge` previews by default; permanent cleanup requires `--execute`. The setting does not by itself schedule automatic cleanup.
+
+*Default: `720` hours (30 days)*
+
+See [exercise and LP recycle bins PR #9383](https://github.com/chamilo/chamilo-lms/pull/9383).
+
+### `display_session_subscription_column`
+
+**Subscription column in the learner sessions report**
+
+In the reporting page of a learner, add a column to the list of session courses to subscribe the learner to a course of the session or unsubscribe them from it, one course at a time or several at once.
+
+The column only appears in the sessions the current user can manage (administrators, and session administrators for their sessions). Those session tables then list every course of the session, in the order of the session; the courses the learner is not subscribed to are shown faded, with empty figures, and do not count in the totals.
+
+*Default: `false`*
+
+See [Learner report across all courses](../../teacher-guide/tracking-and-reporting/learner-tracking.md#learner-report-across-all-courses).
+
+### `improve_tracking_in_mystudent_php`
+
+**Sessions progress summary in the learner report**
+
+In the reporting page of a learner, show the average progress in each session, the time spent during the last week with an exportable detail, and a summary of the time spent per week over the last 52 weeks.
+
+*Default: `false`*
+
+### `display_theoretical_time`
+
+**Show the theoretical time of courses**
+
+Show the expected time to spend in each course next to the time actually spent, in the reporting page of a learner and in the session summary page. The expected time is read from the course extra field with the identifier 'theoretical_time', which has to be created first.
+
+Create it under **Administration > Courses > Manage extra fields** as a text field with the identifier `theoretical_time`, and fill in the time of each course in minutes. It is shown as hours and minutes (`HH:MM`).
 
 *Default: `false`*

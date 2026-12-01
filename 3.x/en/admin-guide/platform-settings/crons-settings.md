@@ -68,3 +68,53 @@ Useful options:
 
 Teachers can send the same reminders manually, without needing this cron — see [Certificates and Skills](../../teacher-guide/tracking-and-reporting/certificates-and-skills.md#certificate-validity-and-expiry).
 
+## Automatic Survey Invitations
+
+Teachers can opt in to automatic e-mail invitations for newly enrolled learners on an eligible published survey. See [Surveys](../../teacher-guide/assessing-learners/surveys.md#automatically-inviting-newly-enrolled-learners) for the teacher workflow. This is a per-survey rule rather than a new global Cron Jobs setting.
+
+Run the command from the Chamilo LMS repository root, using the application's configured environment and the appropriate account. First inspect the pending invitations without sending mail:
+
+```bash
+php bin/console app:send-survey-invitations
+```
+
+Once the schema is up to date and mail delivery is configured, schedule the following command through the operating system or your existing job scheduler:
+
+```bash
+php bin/console app:send-survey-invitations --send
+```
+
+| Option | Effect |
+|--------|--------|
+| `--send` | Actually send invitations. Without this flag, the command reports eligible recipients only |
+| `--survey-id=N` | Limit the run to one survey identifier |
+
+The command processes enabled rules for open surveys in their course, session and portal context. It uses the portal's `mail.mailer_dsn` configuration and excludes learners already invited. The output reports pending, sent and failed counts per survey context. Check failures and the invitation history before retrying: a previously reserved invitation may need a manual reminder rather than another automatic delivery attempt. Transport acceptance is not confirmation of mailbox delivery.
+
+The feature requires the survey invitation history and automatic/external invitation schema introduced in Chamilo 3.1 (see [PR #9643](https://github.com/chamilo/chamilo-lms/pull/9643) and [PR #9644](https://github.com/chamilo/chamilo-lms/pull/9644)). Apply the corresponding migrations through the normal Chamilo upgrade procedure before enabling the scheduled job.
+
+## Scheduled Announcements
+
+The existing scheduled announcements command also processes enrollment-relative announcements for duration-based sessions. Enable `announcement.allow_scheduled_announcements` for the relevant portal and create rules from the session overview (see [Scheduled Announcements](../sessions/managing-sessions.md#scheduled-announcements)). The Chamilo 3.1 schema must be up to date and mail delivery must be configured.
+
+Run from the Chamilo LMS repository root with the application's configured environment and the appropriate account. To count due enrollment-relative recipients for a specific session and portal without sending, replace `SESSION_ID` and `PORTAL_ID` with their positive numeric identifiers:
+
+```bash
+php bin/console app:send-scheduled-announcements --relative-session=SESSION_ID --relative-portal=PORTAL_ID --relative-dry-run
+```
+
+Schedule the existing command through the operating system or your job scheduler:
+
+```bash
+php bin/console app:send-scheduled-announcements
+```
+
+The normal command sends due session (fixed and enrollment-relative) and course announcements across portals. It is not a dry run. If it is already scheduled, no second recurring job is required for enrollment-relative rules.
+
+| Option | Effect |
+|--------|--------|
+| `--relative-session=N` | Limit processing to enrollment-relative announcements for the specified session |
+| `--relative-portal=N` | Specify its access URL (portal) identifier; required together with `--relative-session` |
+| `--relative-dry-run` | Count due recipients without sending; requires both identifiers |
+
+The targeted mode processes only enrollment-relative announcements. Review the due, sent and failed counts and the session's **Needs review** column. A failed or uncertain delivery is not automatically retried; investigate the mail transport before any manual follow-up. A sent status indicates acceptance by the configured mail transport, not confirmed mailbox delivery.

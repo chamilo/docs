@@ -15,7 +15,11 @@ Inside a learning path, you'll see:
 * A **list of items** (steps) in a panel, organized into sections your teacher may have grouped like chapters
 * The **content of the current item** in the main area — a document, an embedded test, a link, and so on
 
-As you complete items, they're marked with a checkmark, and a **progress bar** shows your overall completion percentage for the whole path. If you leave and come back later, you resume exactly where you left off — nothing is lost.
+As you complete items, they're marked with a checkmark, and a **progress bar** shows your overall completion percentage for the whole path. If you leave and come back later, Chamilo tracks your progress so you can continue the path.
+
+### Resuming a video
+
+If the learning path contains a native Chamilo video item, reopen it to continue from the last saved playback position. This also works when you return from another browser with the same account and learning path attempt. Finishing the video or restarting the path clears its saved position. Videos embedded from external services, such as YouTube or Vimeo, and videos inside SCORM packages are not covered by this feature.
 
 ## Locked Items and Prerequisites
 
@@ -29,6 +33,12 @@ A learning path can include a test as one of its steps — taking it works the s
 
 Some learning path items aren't built directly in Chamilo, but imported as a **SCORM** package, a **CMI5/xAPI** package, or built with the C-Studio plugin. These generally look and behave like any other interactive content — Chamilo tracks your progress and score through them the same way, even though the content itself was authored elsewhere.
 
+For a SCORM path that is configured as the only certifying activity, Chamilo can issue the certificate as soon as you reach 100% progress and meet all certification requirements, even if the assessment tool is hidden. You do not need to reload the learning path just to trigger issuance.
+
+## Notifying your teacher
+
+If your course is configured for completion notifications, the learning path list includes **I have finished the lessons, notify the teacher**. Once you have completed all relevant learning paths and met their minimum learning times, click the button to send a message to your course teachers (or course coaches in a session). A successful notification shows **Message Sent**. If the button is disabled, check your progress and required learning time. If no teacher is available to receive it, contact your course administrator.
+
 ## AI Study Helper
 
 If your administrator has enabled AI helpers, document steps in a learning path can offer an **AI study helper**. Select a passage in the document and a small robot action appears next to the selection. Open it, choose a **Learning technique** (for example Feynman Technique, Mind mapping, Spaced repetition or SQ3R), then click **Generate**.
@@ -38,5 +48,5 @@ Chamilo sends the selected passage and the technique to the configured AI servic
 ## Tips
 
 * **Use the progress bar** to gauge how much of the path is left.
-* **Don't worry about losing your place** — Chamilo remembers exactly where you are in a path between sessions.
+* **Continue where you left off** — Chamilo saves your learning path progress and the playback position of supported native video items.
 * **A locked step usually means unfinished work earlier in the path** — go back and check rather than assuming access was denied by mistake.
