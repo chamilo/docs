@@ -55,6 +55,19 @@ The **course and session sales report** can be filtered by order status, user, d
 
 See [BuyCourses sales filters PR #9387](https://github.com/chamilo/chamilo-lms/pull/9387).
 
+## Messaging buyers from sales reports
+
+A platform administrator can contact buyers directly from the course and session sales report or the service sales report. This is useful for following up on pending orders or communicating with customers who purchased a particular product.
+
+1. Open the relevant BuyCourses sales report and apply the desired filters, such as order status or product name.
+2. Tick the checkboxes next to the sales you want to include. **Select all** selects the rows displayed on the current report page only. Select no more than 100 sales at a time.
+3. Click **Send message**. Chamilo opens its existing internal message composer with the eligible buyers already selected as recipients. If several selected sales belong to the same buyer, that buyer appears only once.
+4. Review the recipients, enter the subject and message, and send it from the composer when ready.
+
+Changing the report page or sorting can reset the selection; check the displayed count before opening the composer. Only active, non-anonymous buyers are eligible. In a multi-URL installation, buyers must belong to the current portal, and sales explicitly linked to a course or session must also belong to that portal. Global and user-related service sales do not record their original portal, so these cannot be filtered by the original purchase URL.
+
+If any selected sale is no longer eligible, the selection is rejected and you must select the sales again. Opening the composer does not send a message, change the order status, confirm a payment or enroll a buyer. Message delivery follows the existing Chamilo messaging behavior and configuration.
+
 ## Subscription-linked course lifecycle and deletion safeguards
 
 BuyCourses can close, hide and reactivate courses associated with recurring service subscriptions as their paid status changes. In a service's **Subscription behavior JSON**, `hide_after_days` specifies the delay after closure before hiding a course (default 30 days), while `delete_after_days` specifies the delay after hiding before permanent deletion. Deletion is disabled by default (`null`); only a positive value makes a course eligible.
