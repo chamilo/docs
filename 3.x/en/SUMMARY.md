@@ -206,6 +206,7 @@
     * [Managing Plugins](admin-guide/plugins/managing-plugins.md)
     * [BuyCourses Payments and Recurring Services](admin-guide/plugins/buycourses.md)
     * [BuyCourses Public and Promotional Plans](admin-guide/plugins/buycourses-public-plans.md)
+    * [User Remote Services](admin-guide/plugins/user-remote-services.md)
   * [Health Check](admin-guide/health-check.md)
   * [Other Admin Blocks](admin-guide/other-admin-blocks/README.md)
     * [Chamilo.org Links](admin-guide/other-admin-blocks/chamilo-org-links.md)
