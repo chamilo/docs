@@ -48,7 +48,7 @@ If you already manage your personal data protection declaration to users elsewhe
 
 By default, we show all data from users in the users tool in the course. This array allows you to specify which fields you do not want to display. Only affects main fields (not extra fields).
 
-### `allow_personal_data_export_to_url`
+### `allow_personal_data_export_to_url` **v3.1**
 
 **Allow users to send their personal data export to a URL**
 
@@ -56,7 +56,7 @@ When enabled, a user can ask Chamilo to POST their personal data (JSON) to an HT
 
 *Default: `false`*
 
-### `personal_data_export_hmac_secret`
+### `personal_data_export_hmac_secret` **v3.1**
 
 **HMAC secret for personal data export to a URL**
 

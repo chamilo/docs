@@ -1,10 +1,10 @@
 # Personal Data
 
-You can review the personal data Chamilo holds about you on **Social network > Personal data** in the sidebar — it is grouped there for historical reasons, not because it is a social feature. When the administrator has enabled the platform's GDPR features, you can also export a machine-readable copy of that data.
+You can review the personal data Chamilo holds about you on **Social network > Personal data** in the sidebar — it is grouped there for historical reasons, not because it is a social feature. When the administrator has enabled the platform's GDPR features, you can also export a machine-readable copy of that data (from v3.1).
 
 The page shows your profile, legal consent status, and the categories of data stored for your account (messages, course activity, logs, and similar). You can also request to withdraw legal agreement or to delete your account, if those options are available on your platform.
 
-## Downloading or Sending Your Data
+## Downloading or Sending Your Data **v3.1**
 
 A **Download or send your personal data** card lets you take a copy of this information with you. That is the platform's way of supporting the right to data portability: you can obtain your data in a structured, commonly used, machine-readable format, and — when the administrator allows it — ask Chamilo to send the same file to another service.
 
@@ -16,7 +16,7 @@ For your security, every download and transfer asks you to type your **current p
 
 If GDPR features are disabled on your platform, the export actions will not be available.
 
-## The Export File
+## The Export File **v3.1**
 
 There is no single official GDPR export schema. The GDPR requires a structured, commonly used, machine-readable format, but it does not prescribe one template. Chamilo therefore uses a versioned document (`format`: `chamilo-personal-data`, currently `version` `1.0`) that reuses well-known vocabularies so another system — or another AI — can recognise the meaning of each field. You can download it as JSON-LD or as XML; both formats carry the same envelope, the same Person record, the same xAPI statements, and the same other sections.
 
@@ -82,7 +82,7 @@ These use schema.org types where a natural one exists:
 * `groups` and `course_categories` — kept as named arrays with their existing field names when no single schema.org type fits cleanly
 
 
-## The XML Download
+## The XML Download **v3.1**
 
 The XML file is a direct mapping of the JSON-LD document, produced with an XML writer (not by concatenating strings). Characters that are not allowed in XML 1.0 are stripped, and every text value is escaped.
 
@@ -96,7 +96,7 @@ Other sections keep their JSON names (`messages`, `consents`, `logs`, and the re
 
 Sending to a URL always uses the JSON-LD document, so a receiving service only has to implement one parser and the HMAC verification below.
 
-## Verifying a Transfer Signature
+## Verifying a Transfer Signature **v3.1**
 
 When you (or a receiving service) use **Send to a URL**, Chamilo POSTs the JSON body to that address and signs the request with HMAC-SHA256. The receiving service should verify the signature before accepting the payload.
 
