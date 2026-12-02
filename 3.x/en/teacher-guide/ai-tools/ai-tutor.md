@@ -17,16 +17,23 @@ Inside a course, the AI Tutor uses that course's context to provide relevant ans
 
 ## Enabling the AI Tutor
 
-The AI Tutor requires two levels of configuration:
+The administrator must enable AI helpers (`ai_helpers.enable_ai_helpers`), configure a text AI provider (see [AI Configuration](../../admin-guide/integrations/ai-configuration.md)) and enable **Allow global chat** (`chat.allow_global_chat`, disabled by default) in the platform's [Chat Settings](../../admin-guide/platform-settings/chat-settings.md).
 
-1. **Platform level** — The administrator must enable AI helpers and configure at least one AI provider (see [AI Configuration](../../admin-guide/integrations/ai-configuration.md))
-2. **Course level** — The AI Tutor must be enabled in the course settings (a simple on/off toggle). The provider used for the chat is the one configured by the administrator.
+The platform setting `ai_helpers.tutor_chatbot` determines whether a course-level switch is available:
+
+| Mode | Availability |
+|------|--------------|
+| **Enabled** (`true`) | Available in every course and outside courses. The setting is controlled by the administrator, so there is no course-level switch. |
+| **Disabled** (`false`) | Unavailable. |
+| **Plugin defined** (`plugin_defined`) | Available only in eligible courses: BuyCourses must be enabled, its services must be included, and the course must have an active AI Tutor feature. In that case, enable the tutor in the course settings. Not available outside courses. |
+
+The provider used for the chat is configured by the administrator. If the AI Tutor is missing, check the platform settings with your administrator before looking for a course-level switch.
 
 ## The Chat Interface
 
 ![The AI Tutor chat interface showing a conversation between a learner and the AI](../../.gitbook/assets/ai-tutor-chat.png)
 
-The AI Tutor appears as a **docked chat panel** within the course. Learners can:
+Open the floating chat panel and select **AI Tutor** from its contacts. On small screens, use **Contacts** to return from a conversation to the contact list. Learners can:
 
 * Type messages and receive AI-generated responses
 * View their conversation history
@@ -36,7 +43,7 @@ The chat interface shows the exchange between the learner and the AI in a famili
 
 ## Important Behavior
 
-* **Scoped to where it's opened** — Inside a course, the AI Tutor only answers about that course; opened from outside any course, it switches to general platform-use questions instead. The platform-wide (outside-course) mode is a separate toggle your administrator controls independently of the per-course one.
+* **Scoped to where it's opened** — Inside a course, the AI Tutor only answers about that course; opened from outside any course, it switches to general platform-use questions instead. Outside-course access is available in the platform-enabled mode, not in the plugin-defined mode.
 * **Disabled during exams** — The AI Tutor is automatically disabled when a learner is taking an exercise, to prevent cheating
 * **Conversation per learner** — Each learner has their own private conversation with the AI Tutor, and the prompt context only includes the most recent messages
 * **Provider failover** — If the configured provider fails, Chamilo falls back to another available provider so the chat keeps working
