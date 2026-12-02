@@ -179,7 +179,7 @@ Open-ended questions (open question, oral expression, file upload, annotation an
 
 When **Audio feedback to submitted answers** (`exercise.allow_teacher_comment_audio`) is enabled in the platform settings, the box also offers an **Audio comment**: click **Start recording**, speak, then **Stop recording**, and listen to the result before saving. The recording is saved with the correction, by **Save as draft** or **Save correction**. A new recording replaces the previous one. The learner hears it next to the written comment when the exercise shows feedback.
 
-## Grading Open Questions by Question
+## Grading Open Questions by Question **v3.1**
 
 When many learners answered the same open question, you can score that question for everyone in one place instead of opening each attempt.
 
