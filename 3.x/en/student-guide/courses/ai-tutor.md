@@ -1,23 +1,26 @@
 # AI Tutor Chatbot
 
-If your platform and your course both have it enabled, you have access to an **AI Tutor** — a chat assistant you can ask questions and get instant, context-aware answers from, without waiting for your teacher to respond.
+If the AI Tutor is available in your current context, you have access to an **AI Tutor** — a chat assistant you can ask questions and get instant, context-aware answers from, without waiting for your teacher to respond.
 
 ## Whether You Have Access
 
-The AI Tutor depends on configuration at two levels, both outside your control:
+Your administrator must enable AI helpers, configure a text AI provider and enable the global chat. Depending on the platform's AI Tutor setting:
 
-* **Platform level** — Your administrator must enable AI helpers and configure an AI provider.
-* **Course level** — Your teacher must turn the AI Tutor on for that specific course.
+* If the tutor is enabled platform-wide, it is available in all courses and outside courses; your teacher does not need to enable it separately.
+* In **Plugin defined** mode, it is available only in eligible BuyCourses courses where the tutor has been enabled in the course settings.
+* If the tutor is disabled, it is unavailable.
 
-See [AI Tutor](../../teacher-guide/ai-tools/ai-tutor.md) in the Teacher Guide for how this is set up on the teacher's side. If you don't see the option described below anywhere, it hasn't been enabled for you — either at all, or not for the course you're currently in.
+Outside a course, the platform-enabled tutor helps with general platform-use questions rather than a particular course's content. This outside-course mode is not available in plugin-defined mode.
 
-Some platforms also enable the AI Tutor **outside of any course** — if so, it switches focus there: instead of answering about a specific course, it helps with generic platform-use questions, like how to find or use a feature. This platform-wide mode is a separate toggle from the per-course one, so one can be on without the other.
+If the floating chat button or the AI Tutor entry is missing, ask your administrator or teacher to check the configuration. See [AI Tutor](../../teacher-guide/ai-tools/ai-tutor.md) in the Teacher Guide for details.
 
 ## Opening the Chat
 
 Look for the chat button (a floating speech-bubble icon) at the bottom of the screen. Opening it shows your contacts plus, if enabled, a dedicated **AI Tutor** entry with a robot icon and an "online" dot — click it to start or continue your conversation with the AI.
 
 ![The chat panel's contact list, with an AI Tutor entry above your regular contacts](../../.gitbook/assets/student-docked-chat-contacts.png)
+
+On a small screen, use **Contacts** to return from the conversation to the contact list.
 
 Type your question and press **Enter** to send it (**Shift+Enter** inserts a line break instead of sending). The AI Tutor formats its answers with headings, lists, bold text, and code blocks where useful, so longer explanations stay readable.
 
