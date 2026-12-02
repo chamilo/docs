@@ -52,15 +52,25 @@ You can configure multiple providers. The first provider in the configuration be
 
 ### 3. Enable Features Per Course
 
-AI features can be enabled or disabled at the course level. Teachers can toggle:
-
-* **AI Tutor chatbot** — The AI assistant for learners
+Depending on the platform settings, teachers can enable or disable AI features at the course level, such as:
 * **Assignment grader** — AI-generated grading recommendation
 * **Exercise generator** — AI-generated quiz questions
 * **Learning path generator** — AI-generated learning sequences
 * **Image/Video generator** — AI-generated images and videos in documents
 
 This allows different courses to use different AI configurations based on their needs.
+
+### AI Tutor chatbot
+
+The AI Tutor has its own availability rules. In **Administration > Configuration settings > AI Helpers**, enable AI helpers and configure a text provider. In **Chat**, enable **Allow global chat** (`chat.allow_global_chat`), which is off by default. The AI Tutor appears in the floating chat's contact list.
+
+Set `ai_helpers.tutor_chatbot` to the desired mode:
+
+* **Enabled** (`true`): available in all courses and outside courses. Teachers do not have a separate course-level toggle.
+* **Disabled** (`false`): unavailable.
+* **Plugin defined** (`plugin_defined`): available in eligible BuyCourses courses only, when BuyCourses is active with services included, the AI Tutor feature is active for the course, and the course setting is enabled. The outside-course tutor is not available in this mode.
+
+If the AI Tutor entry does not appear, check the global chat setting, AI helpers, text provider and tutor mode. See [AI Helpers Settings](../platform-settings/ai-helpers-settings.md#tutor_chatbot), [Chat Settings](../platform-settings/chat-settings.md#allow_global_chat) and the [teacher's AI Tutor guide](../../teacher-guide/ai-tools/ai-tutor.md).
 
 ## Using Any Compatible Model or Endpoint
 
