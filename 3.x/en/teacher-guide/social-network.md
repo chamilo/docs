@@ -48,6 +48,8 @@ If e-mail open tracking is enabled, your **Sent messages** can also show an **E-
 
 The floating chat panel is separate from both the Inbox and the course **Chat** tool. Select an online contact to exchange real-time direct messages. If the administrator has enabled video chat and your browser supports WebRTC, an online contact also shows **Start video call**.
 
+On a phone or other narrow screen, open the floating chat button to view your contacts and select one to open a conversation. Select **Contacts** to return to the list and choose another conversation. Send your message before returning to the list: unsent text is cleared when you go back. Closing the panel leaves the floating chat button available to reopen it. On larger screens, the contact list and conversation are shown side by side.
+
 Calls are one-to-one. The recipient can **Accept** or **Decline** an incoming call. During a connected call, either participant can mute or unmute the microphone, turn the camera on or off, and hang up. The browser may ask for camera and microphone permission the first time.
 
 ### Message Tags
