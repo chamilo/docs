@@ -4,9 +4,21 @@ Login protection, password policy, content security headers, two-factor authenti
 
 This page covers security *policy*. For the monitoring tools that watch the platform using this policy (login attempt logs, intrusion detection events, password strength scans, and file integrity checks), see [Security](../security/README.md).
 
-Access these settings under **Administration > Configuration settings > Security**. This category contains **40 settings**, listed below with the title and comment shipped in the platform's settings fixtures (`SettingsCurrentFixtures.php`).
+Access these settings under **Administration > Configuration settings > Security**. The settings below describe this category; the platform settings fixtures (`SettingsCurrentFixtures.php`) are the source of truth for setting names and titles.
 
 > The variable name in code is shown in monospace. Use it when scripting via the API or when you need to change those settings at a global level by editing [`config/settings_override.yaml`](https://github.com/chamilo/chamilo-lms/wiki/Configurations#configsettings_overridesyaml).
+
+## Teacher-authored JavaScript
+
+### `teacher_use_js`
+
+**Teachers can use JavaScript in WYSIWYG editors**
+
+This global setting (`security.teacher_use_js`) applies to all Access URLs. By default (`true`), existing behavior is preserved for content explicitly treated as trusted teacher HTML. When set to `false`, those paths use the teacher HTMLPurifier profile, removing scripts and unsafe HTML attributes such as JavaScript event handlers while retaining permitted formatting.
+
+Previously saved Course Description HTML is also filtered when read with the setting disabled; saved database content is not rewritten. Re-enabling the setting can therefore expose previously stored trusted content again. This is not a general-purpose sanitization of every stored HTML field or a replacement for content security policy and other application security controls. Coverage for historical HTML in other tools should be verified separately.
+
+To check the policy on a staging portal, create a Course Description with harmless formatting and a harmless JavaScript event attribute using a test teacher. Compare rendering with the setting enabled and disabled, including content saved before disabling it. See [PR #9505](https://github.com/chamilo/chamilo-lms/pull/9505).
 
 ## Settings
 
@@ -26,6 +38,14 @@ Allows access to all personal files without restriction
 
 *Default: `false`*
 
+
+### `antivirus_upload_enabled`
+
+**Enable antivirus upload scanning**
+
+Require ClamAV scanning for guarded upload operations. Configure and test the server-side daemon first; failed scans and detections block the upload. See [Antivirus Upload Scanning](../security/antivirus-upload-scanning.md) for installation, testing and audit reporting.
+
+*Default: `false` (global)*
 
 ### `admins_can_set_users_pass`
 
@@ -85,6 +105,14 @@ Enable validation of the password requirements defined above during password cre
 
 *Default: `false`*
 
+
+### `content_security_policy_mode` **v3.1**
+
+**Content Security Policy mode**
+
+Select `disabled`, `report_only` or `enforce` to control the optional application CSP for pages rendered with Chamilo's shared layout. Report only observes violations without blocking resources; Enforce applies the configured policy. Test on a staging portal before enforcing a policy. See [Content Security Policy](content-security-policy.md) for policy examples, scope and emergency recovery.
+
+*Default: `disabled`*
 
 ### `confidential_reporting_attachments_enabled`
 
@@ -231,13 +259,13 @@ Immediately block users who have been disabled by the admin through users manage
 
 **Content Security Policy**
 
-Content Security Policy is an effective measure to protect your site from XSS attacks. By whitelisting sources of approved content, you can prevent the browser from loading malicious assets. This setting is particularly complicated to set with WYSIWYG editors, but if you add all domains that you want to authorize for iframes inclusion in the child-src statement, this example should work for you. You can prevent JavaScript from executing from external sources (including inside SVG images) by using a strict list in the 'script-src' argument. Leave blank to disable. Example setting: default-src 'self'; script-src 'self' 'unsafe-eval' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; child-src 'self' *.youtube.com yt.be *.vimeo.com *.slideshare.com;
+Policy sent in the `Content-Security-Policy` header when the mode is `enforce`. The existing value is preserved on upgrade. Use the quoted placeholder `'nonce-{nonce}'` to authorize explicitly marked core scripts with a fresh nonce per response. An empty value omits the selected header. Existing compatibility-oriented defaults containing `'unsafe-inline'` and `'unsafe-eval'` are not strict CSP policies. See [Content Security Policy](content-security-policy.md) before enabling enforcement.
 
 ### `security_content_policy_report_only`
 
 **Content Security Policy report only**
 
-This setting allows you to experiment by reporting but not enforcing some Content Security Policy.
+Policy sent in the `Content-Security-Policy-Report-Only` header when the mode is `report_only`. Violations can be inspected in browser developer tools without blocking the resources under this policy. The existing value is preserved on upgrade; an empty value omits the selected header. Configure a reporting receiver separately if centralized reports are required.
 
 ### `security_public_key_pins`
 

@@ -32,12 +32,16 @@ A course description is made of up to eight independent sections. Each one is op
 
 Each section you add appears as its own card in the tool. Use the **Edit** <img src="../../.gitbook/assets/icons/mdi-pencil.svg" alt="Edit" data-size="line"> and **Delete** <img src="../../.gitbook/assets/icons/mdi-delete.svg" alt="Delete" data-size="line"> icons on a card to update or remove it later.
 
+## Reordering Sections
+
+Use **Move up** or **Move down** on a section card to change its position among the sections you can manage. The order is saved without changing the content of the sections. In a session, only eligible sections belonging to that session can be reordered; inherited base-course sections and sections with individual or group restrictions are not moved. The order is retained during course copying and restoration.
+
 ## Link to the Course Catalog
 
 This is the main reason to fill in a course description: it feeds directly into the **Explore more courses** catalog that visitors and prospective learners browse.
 
 * A course with **no** description sections filled in shows as a plain card in the catalog.
-* A course with **at least one** description section becomes clickable — clicking its image, title, or info button opens a detailed popup listing every section you wrote, in the same order shown above.
+* A course with **at least one** description section becomes clickable — clicking its image, title, or info button opens a detailed popup listing the description sections.
 
 This gives prospective learners a real basis to decide whether to enroll, instead of just a title and a thumbnail.
 
