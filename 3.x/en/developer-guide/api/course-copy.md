@@ -1,4 +1,4 @@
-# Course Copy
+# Course Copy **v3.1**
 
 `POST /api/courses/copy` copies an existing course into another course, or into a newly created course. It is the webservice equivalent of the in-app course copy tool, and is meant for integrations that create courses from a template.
 
