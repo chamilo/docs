@@ -109,7 +109,7 @@ The teacher who creates a new assignment follows it automatically and may unfoll
 5. Optionally upload a **corrected file** as an attachment
 6. Save
 
-### Private Comments for Teachers
+### Private Comments for Teachers **v3.1**
 
 When you **Correct and rate** a submission, tick **Private (teachers only)** before you send a comment to keep it between the course staff. Use it for notes such as a suspected plagiarism case or a reminder for a colleague who will grade next. When this option is ticked, **Send mail to student** is disabled, and a hint reads **The learner will not see this comment and will not be notified.**
 
