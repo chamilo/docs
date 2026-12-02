@@ -12,6 +12,14 @@ The workflow is:
 2. Define a **minimum certification score** (e.g., 70%)
 3. When a learner reaches that score, they can download their certificate (either within the Assessments tool itself, or from a learning path if you've configured the final step for that). As a teacher, you can also use the **Generate certificates** action in the gradebook to create the PDFs in batch for all eligible learners.
 
+### Automatic certificates on SCORM completion
+
+When a SCORM learning path is the sole certifying activity in a course or session, Chamilo can generate the certificate as soon as the enrolled learner reaches 100% progress, without requiring a page reload or a separate certificate step.
+
+To configure this workflow, open the course's root assessment category, enable **Generate certificates**, set the minimum certification score and add the SCORM learning path as its only linked activity. The activity link must be visible and have a positive weight. The root category itself may be hidden.
+
+This automatic issuance applies to a simple root category without other activities, manual evaluations, subcategories, a grade model or category dependencies. All applicable certification and course completion requirements still have to be met. Completing a SCORM path alone does not override those requirements, and it does not generate duplicate certificates. For more complex assessment configurations, continue using the usual Gradebook certificate workflow.
+
 ## Certificate Templates
 
 Certificates use templates defined by the platform administrator. The template typically includes:
@@ -70,6 +78,18 @@ Administrators can also schedule these same reminders automatically, on a recurr
 When the administrator enables signed certificate verification, learners can approve or withdraw publication of a verifiable credential from **My Certificates**. After approval, an administrator may issue the signed credential and optionally anchor its fingerprint on the Sepolia testnet. A public verification link checks the credential's signature, current consent, revocation and underlying certificate status; Sepolia anchoring is optional and uses a test network.
 
 See [Signed Certificate Verification](../../admin-guide/maintenance/signed-certificate-verification.md) for the administrator workflow and important consent limits.
+
+## Importing certificate templates from ZIP files
+
+You can upload a ZIP package containing an HTML certificate template and its images when attaching a certificate to a course assessment. In the certificate template upload view, choose an `.html` file or a `.zip` archive. Chamilo imports the HTML template and embeds supported image assets so the certificate can be previewed and generated without exposing the extracted images as public files.
+
+The ZIP must contain at least one `.html` or `.htm` file. HTML templates may be inside subdirectories; supported image formats are PNG, JPEG, GIF and WebP. Other file types, unsafe archive paths, symbolic links and oversized archives are rejected. If a package contains multiple templates, inspect the imported documents and select the intended certificate template before generating certificates for learners.
+
+Preview a certificate with a test learner before bulk generation, especially when the layout references relative image paths or course-tracking placeholders. See [certificate ZIP import PR #9371](https://github.com/chamilo/chamilo-lms/pull/9371).
+
+## Platform report for expired certificates
+
+Portal administrators have an **Expired certificates** report in Global Reporting. It supports filtering by keyword, session, course, month and year, and lists the expiry date of each matching certificate. This is distinct from the teacher's **Expiring certificates** reminder view described above. See [Global expired certificate report PR #9372](https://github.com/chamilo/chamilo-lms/pull/9372) and the [Global Statistics guide](../../admin-guide/analytics/global-statistics.md).
 
 ## Skills
 

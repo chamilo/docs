@@ -108,6 +108,10 @@ Allows teachers to create and version AI-assisted educational applications insid
 
 Provides students with an AI-powered tutoring assistant.
 
+When enabled (`true`), the tutor is platform-controlled and available in all courses and outside courses, with no separate course-level toggle. When disabled (`false`), it is unavailable. In `plugin_defined` mode, the course must have an active BuyCourses AI Tutor feature (with BuyCourses and its services enabled) and the course-level tutor setting must be enabled; outside-course access is unavailable.
+
+AI helpers, a configured text provider and [Allow global chat](chat-settings.md#allow_global_chat) are required for the floating AI Tutor. See [AI Configuration](../integrations/ai-configuration.md#ai-tutor-chatbot).
+
 *Default: `false`*
 
 ### `video_generator`
