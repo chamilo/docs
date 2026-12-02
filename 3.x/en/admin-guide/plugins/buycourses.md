@@ -76,7 +76,7 @@ Administrators can review eligible, pending and blocked courses at `/admin/buyco
 
 **Permanent deletion is destructive.** Keep backups and test with disposable courses first. Eligibility checks protect active sales, session-linked courses and inconsistent ownership; automatic deletion is blocked for multi-access-URL installations. Review concurrent renewal/deletion behavior before scheduling destructive cleanup in production. See [subscription course lifecycle PR #9442](https://github.com/chamilo/chamilo-lms/pull/9442).
 
-## Purchase-attempt reminders
+## Purchase-attempt reminders **v3.1**
 
 BuyCourses can send a follow-up mail when a learner starts buying a course, session or service but does not confirm payment. The cycle is based on the date of the purchase attempt, not on a session start date, so it works for courses and services as well as sessions.
 
