@@ -19,7 +19,7 @@ To edit the introduction:
 
 If no introduction has been created yet, you will see a button to **Create an introduction**.
 
-### Choosing where the introduction appears
+### Choosing where the introduction appears **v3.1**
 
 You can place the introduction above, below, to the left or to the right of the tools.
 
@@ -36,7 +36,7 @@ If the course sequence column is shown on the right of the homepage, a **Right o
 
 ![The course homepage tool grid showing available course tools with icons and visibility toggles](../../.gitbook/assets/course-homepage-tool-grid.png)
 
-The course tools are displayed in a grid layout, next to or below the introduction depending on the position you chose. Each tool appears as a card with:
+The course tools are displayed in a grid layout, next to or below the introduction depending on the position you chose (from v3.1). Each tool appears as a card with:
 
 * An icon representing the tool
 * The tool name
