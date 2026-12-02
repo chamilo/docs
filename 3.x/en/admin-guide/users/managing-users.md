@@ -25,7 +25,7 @@ Use the **Advanced search** tool to find specific users by name, email, role, or
 
 1. Click **Add a user** from the administration panel
 2. Fill in the required fields:
-   * **First name** and **Last name**. The first name can be left empty when **First name required** is turned off (see below).
+   * **First name** and **Last name**. The first name can be left empty when **First name required** is turned off (see below) (from v3.1).
    * **Email** — Must be unique on the platform
    * **Username** — The login name (must be unique)
    * **Password** — Set an initial password
@@ -64,9 +64,9 @@ For bulk user creation, you can import users from a file:
 4. Choose how to handle existing users (update or skip)
 5. Import
 
-The import file should contain columns for at least: first name, last name, email, username, and password. The first name column (and value) is optional when **First name required** is turned off.
+The import file should contain columns for at least: first name, last name, email, username, and password. The first name column (and value) is optional when **First name required** is turned off (from v3.1).
 
-## Users with a single name
+## Users with a single name **v3.1**
 
 Some people only have one name. To register them, go to **Administration > Settings > Registration** and set **First name required** to *No*. It is set to *Yes* by default.
 
