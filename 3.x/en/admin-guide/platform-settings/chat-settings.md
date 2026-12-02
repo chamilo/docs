@@ -1,6 +1,6 @@
 # Chat Settings
 
-Behaviour of the course **Chat** tool.
+Behaviour of the course **Chat** tool and the floating platform chat.
 
 Access these settings under **Administration > Configuration settings > Chat**. This category contains **5 settings**, listed below with the title and comment shipped in the platform's settings fixtures (`SettingsCurrentFixtures.php`).
 
@@ -13,6 +13,8 @@ Access these settings under **Administration > Configuration settings > Chat**. 
 **Allow global chat**
 
 Users can chat with each other
+
+This setting enables the floating chat panel for signed-in users where the global interface is shown. It is also required to display the [AI Tutor](../integrations/ai-configuration.md#ai-tutor-chatbot) in that panel; it does not enable the AI Tutor by itself. On small screens, the floating chat shows the contact list or the selected conversation, with a **Contacts** button to return to the list.
 
 *Default: `false`*
 
