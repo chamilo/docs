@@ -66,6 +66,31 @@ When **Allow private messages between teachers about a learner** (`message.priva
 
 The learner's report in one course, opened with the details button, also shows the learner's classes and the same **Messages** block.
 
+### Synthesis, Theoretical Time and Session Subscriptions
+
+Three settings of the **Tracking** category in the platform settings add to the learner report. All three are off by default.
+
+* **Sessions progress summary in the learner report** (`improve_tracking_in_mystudent_php`) adds a **Synthesis** block:
+  * **Average progress in sessions** — The average of the progress of the learner in each of their sessions.
+  * **Time spent in courses last week** — The time spent in courses from Monday to Sunday of last week, in your time zone. **Details** lists each course connection of that week, grouped by day with the total of each day; the CSV and Excel buttons export the same list.
+  * **Session progress** — The progress in each session, as a bar.
+  * **Weekly time spent summary** — The time spent in each of the 52 weeks before the current one, labelled with the ISO year and week number.
+
+  A connection counts in a week when it starts and ends in that week. The block only uses the courses and sessions you can see in the report: a teacher or coach only sees the time spent in the courses they follow.
+* **Show the theoretical time of courses** (`display_theoretical_time`) adds a **Theoretical time** column to each course table, with the expected time of the course (the `theoretical_time` course extra field) and its total for the courses the learner is subscribed to. The column is also in the CSV and Excel exports.
+* **Subscription column in the learner sessions report** (`display_session_subscription_column`) lists every course of each session you can manage, including the ones the learner is not subscribed to (faded, with empty figures). A **Subscription** column subscribes the learner to a course or unsubscribes them from it; to change several courses at once, select them and click **Subscribe** or **Unsubscribe** above the table. An unsubscription asks for confirmation. The totals only count the courses the learner is subscribed to.
+
+## Learning Path Scores: the Best Attempt Counts
+
+> **Behaviour change.** Learning path statistics now use each learner's **best attempt** per item instead of the average of all attempts.
+
+When a learner opens a learning path item (SCORM item or test) several times, the score shown in the learning path statistics is the score of the learner's best attempt of that item. Before, every attempt was added to the total and counted as an extra item, so the score shown was the average of all attempts: a learner who scored 9/10 and then 4/10 on the same item was shown 65%; they are now shown 90%.
+
+* There is one value per item and per learner: the attempt with the highest score/maximum ratio. When two attempts have the same ratio, the latest one is used. A test attempt is compared with its own maximum (random questions can change it), so 8/10 beats 9/20.
+* The "latest attempt" columns of the learner follow-up page are unchanged (they still show the latest attempt); the "best score" columns now agree with the default score.
+* It applies wherever the learning path score is displayed or exported: course and session reports, the learner follow-up page ("My students"), the learning path report, the user portal, the Reporting dashboard overview and their CSV/Excel exports.
+* Existing tracking data is not modified; only how it is summarised changes, so figures of past attempts are recalculated on display.
+
 ## Tracking Views
 
 You can view tracking data from different perspectives:
