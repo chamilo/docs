@@ -27,7 +27,7 @@ Classes in the administration panel are platform-wide groups used to organize us
 4. Select the users to add, using the arrows to the right side
 5. Click the confirmation button to save
 
-## Previewing Members
+## Previewing Members **v3.1**
 
 The **Users** column of the class list shows how many members each class has. Click the group icon next to that number to open a paginated list of the class members (name and username). Click the number itself to open the full member management page.
 
