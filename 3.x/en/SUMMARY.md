@@ -120,6 +120,7 @@
     * [Session Categories](admin-guide/sessions/session-categories.md)
     * [Careers and Promotions](admin-guide/sessions/careers-and-promotions.md)
     * [Classes](admin-guide/sessions/classes.md)
+    * [Session Admin Dashboard](admin-guide/sessions/session-admin-dashboard.md)
   * [Platform](admin-guide/platform/README.md)
     * [Languages](admin-guide/platform/languages.md)
     * [Portal News](admin-guide/platform/portal-news.md)
