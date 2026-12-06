@@ -25,9 +25,19 @@ Threads can be shown **flat**, **threaded**, or **nested**, depending on the for
 
 Some courses ask you to contribute your own answer before seeing the other participants' responses. In this mode, the first post in a topic remains visible and Chamilo displays **Post your contribution to see the replies of the other participants.** Once you post your contribution, the other replies become available. If the forum is moderated, your contribution may still need a teacher's approval before it appears to others.
 
-Your teacher may also enable a **Participation: X of Y posts** progress bar. This tracks how many messages you have posted in that topic toward a target, including posts awaiting approval. Reaching the target is not a prerequisite for viewing other replies: one contribution is enough to unlock them when that rule applies.
+Your teacher may also enable a **Participation: X of Y posts** progress bar. This tracks how many messages you have posted in that topic toward a target, including posts awaiting approval. Reaching the target is not a prerequisite for viewing other replies: one contribution is enough to unlock them in an ordinary participation-gated forum.
 
 A topic may show its forum category's title and description above the posts. Select **Read more** to expand a shortened description.
+
+## Question and answer forums (Chamilo 3.1)
+
+A question and answer forum uses a different rule from the participation setting above. Your teacher starts a topic with a question, and you reply to that question rather than creating your own topic.
+
+1. Read the question and post your own answer. You can see your own contribution, but not the other learners' replies yet.
+2. Chamilo shows when the other replies will become available: 30 minutes after your first answer to that topic.
+3. If your teacher permits editing and the forum is still open, you can revise your own answer during that interval. Once the interval ends, use **Refresh** to read the other available replies. You can no longer edit your posts. You cannot delete your own answers in this mode.
+
+Posting again does not restart the waiting period. Moderation and the forum's closing date still apply.
 
 ## Staying Notified
 

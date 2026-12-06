@@ -40,6 +40,19 @@ The formula field takes standard LaTeX math notation. A few examples:
 
 You can also type the raw delimiters `\(...\)`, `\[...\]` or `$$...$$` straight into the editor. The editor converts them into formulas when it loads the content.
 
+## Interactive GeoGebra materials (Chamilo 3.1)
+
+For interactive graphs, geometry and other public GeoGebra activities, use the **GeoGebra** toolbar button in the Documents editor or a document item in the learning path builder. This feature is separate from MathJax and does not require the formula button.
+
+The button is available to teachers in supported editors when the administrator has enabled both **Allow insertion of widgets** (`editor.enabled_insertHtml`) and **Allow iframes in HTML Editor** (`editor.enable_iframe_inclusion`) under [Editor Settings](../../admin-guide/platform-settings/editor-settings.md). It is not available in certificate documents.
+
+1. Find the public material on GeoGebra and copy its material URL, of the form `https://www.geogebra.org/m/MaterialID`.
+2. Place the cursor in the document and select **GeoGebra** in the toolbar.
+3. Paste the URL into **GeoGebra material URL**, then click **Insert GeoGebra**.
+4. Save the document or learning path item, then open it as a learner to check the interactive material and the link below it.
+
+Use a material link rather than raw iframe code. The embedded activity and its fallback link depend on GeoGebra being reachable in the learner's browser. Enabling the editor's general iframe settings has security implications; the administrator should review the platform's policy before enabling them.
+
 ## Notes
 
 * The formula library is loaded only on pages that actually contain a formula, so pages without one are not slowed down.

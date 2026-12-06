@@ -40,6 +40,19 @@ You can only add a forum once at least one category exists.
 
 If the course visibility is set to "Open to the world", the form also shows an **Allow anonymous posts?** option. This option is hidden in courses with restricted visibility.
 
+## Question and answer forums (Chamilo 3.1)
+
+Use this forum mode when you want learners to formulate their own answers before reading their classmates' contributions.
+
+1. Create or edit a forum and open **Advanced settings**.
+2. Enable **Question and answer forum**. Learners cannot start their own threads in this mode.
+3. Enable **Can learners edit their own posts?** if learners should be allowed to revise their own answers during the first 30 minutes.
+4. Set publication and closing dates if needed, save the forum, then create a topic containing the question you want learners to answer.
+
+Learners can read the opening question and their own contributions, but other learners' replies become available only 30 minutes after their first answer to that topic. The page displays the time when replies become available. Additional posts do not restart the timer. Learners can use **Refresh** when the waiting period has elapsed. After that point, learners can no longer edit their posts in the topic, even when editing is enabled; only teachers can delete posts in this mode. Normal forum availability, moderation and access restrictions still apply.
+
+Teachers can review contributions without waiting for the learner's timer. This is a per-forum option, distinct from the course or platform participation setting described below, which normally unlocks replies immediately after participation.
+
 ## Managing Topics
 
 Learners (and you) can create new topics within a forum. As a teacher, you can:
@@ -66,7 +79,7 @@ Administrators can optionally enable three forum-wide behaviors under **Administ
 * **Show the forum category description in threads** (`show_category_description_in_thread`) — The category title and an excerpt of its description appear above the discussion. **Read more** expands long descriptions.
 * **Posts required to complete a forum thread** (`thread_participation_progress_posts`) — When greater than `0`, a progress bar shows a learner's post count against the configured target. Posts awaiting moderation count. Setting it to `0` hides the bar.
 
-The progress target is an informational indicator, **not** the threshold for unlocking replies: if participation-gated replies are enabled, posting once is sufficient to lift that restriction. These settings are disabled by default. See [Forums Settings](../../admin-guide/platform-settings/forum-settings.md).
+The progress target is an informational indicator, **not** the threshold for unlocking replies: in an ordinary participation-gated forum, posting once is sufficient to lift that restriction. A [question and answer forum](#question-and-answer-forums-chamilo-31) retains its separate 30-minute waiting period. These settings are disabled by default. See [Forums Settings](../../admin-guide/platform-settings/forum-settings.md).
 
 These three settings apply to every course of the platform, unless the administrator also enables **Forum participation settings can be changed by course** (`forum_participation_can_be_modified_in_course`). Each course then chooses its own values in the **Forum Settings** section of its [course settings](../creating-your-course/course-settings.md#forum-settings) — for example to hide replies until learners post in some courses only, while the platform settings stay disabled. A course that keeps **Use the platform setting** follows the platform value.
 
