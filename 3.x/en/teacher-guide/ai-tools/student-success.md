@@ -33,3 +33,18 @@ The recommendation is stored in Chamilo for that learner and course context. Cha
 Before the analysis starts, Chamilo displays a privacy warning. Direct profile identifiers are omitted from the learner payload sent to the AI provider, and the AI is instructed not to identify the learner or infer sensitive traits. However, learning activity and course content can still contain information that might indirectly identify somebody. Follow your organization's AI and privacy policy before using the feature.
 
 The same Student Success analysis is also available to authorized MCP clients through the `generate_student_success_feedback` tool; it reuses the same privacy-filtered analysis flow.
+
+## Learner-Requested Analyses
+
+Chamilo 3.1 also offers a separate self-service mode, **My learning coach**, that lets enrolled learners request advice about their own activity. It does not replace the teacher-oriented coach described above.
+
+1. Ask the administrator to enable AI helpers, Course analyser and learner self-service analysis for the portal.
+2. In the course's **AI Helpers Settings**, enable Course analyser and **Allow learners to request their own Student Success analysis**.
+3. On the course homepage, click **Prepare this course for learner analyses**. Once preparation succeeds (or a course analysis already exists), the page confirms that the course is prepared. Preparation is in the current course/session context.
+4. Learners can then open **My learning coach**, acknowledge the privacy notice and request an analysis when their quota permits.
+
+When the administrator has enabled teacher sharing, open the course reporting learner list and use **Learner-requested analyses** for an eligible learner. Only analyses created with sharing enabled are available through this action; previously private analyses are not exposed by enabling sharing later. Turning sharing off removes this reporting access. Learners can delete their analyses.
+
+The advice is based on a sample of aggregate activity, not a complete grade report. Individual answers, grades and teacher instructions are not sent in the learner analysis payload. Do not interpret recommendations as a diagnosis, a ranking, a prediction of success or evidence of a particular knowledge gap. Review the advice with the learner when needed.
+
+See [Learner self-service Student Success Coach](../../admin-guide/integrations/ai-configuration.md#learner-self-service-student-success-coach) for policy settings and limits, and [My Progress](../../student-guide/my-progress.md#my-learning-coach) for the learner workflow.
