@@ -2,7 +2,7 @@
 
 Configuration of scheduled jobs (cron tasks) shipped with Chamilo.
 
-Access these settings under **Administration > Configuration settings > Cron Jobs**. This category contains **5 settings**, listed below with the title and comment shipped in the platform's settings fixtures (`SettingsCurrentFixtures.php`).
+Access these settings under **Administration > Configuration settings > Cron Jobs**. This category contains **10 settings**, listed below with the title and comment shipped in the platform's settings fixtures (`SettingsCurrentFixtures.php`).
 
 > The variable name in code is shown in monospace. Use it when scripting via the API or when you need to change those settings at a global level by editing [`config/settings_override.yaml`](https://github.com/chamilo/chamilo-lms/wiki/Configurations#configsettings_overridesyaml).
 
@@ -45,6 +45,44 @@ Enable the `app:send-certificate-expiry-reminders` cron, which reminds learners 
 Default number of days ahead to scan for certificates about to expire, used unless the cron is run with `--days-ahead`.
 
 *Default: `30`*
+
+### `cron_training_follow_up_enabled`
+
+**Enable training follow-up emails**
+
+Enable recurring training reminders on this access URL. Configure the command separately.
+
+*Default: `false`*
+
+### `cron_training_follow_up_interval_days`
+
+**Training follow-up interval (days)**
+
+Minimum interval before the first reminder and between delivery attempts, from 1 to 365 days.
+
+*Default: `7`*
+
+### `cron_training_follow_up_criterion`
+
+**Training follow-up recipients**
+
+Choose incomplete learning paths (`progress`), certificate not issued (`certificate`), or either condition (`either`).
+
+*Default: `progress`*
+
+### `cron_training_follow_up_subject`
+
+**Training follow-up email subject**
+
+Reusable plain-text subject (maximum 255 bytes, no line breaks).
+
+*Default: `Training reminder: ((course_name))`*
+
+### `cron_training_follow_up_body`
+
+**Training follow-up email template**
+
+Reusable plain-text body (maximum 20,000 bytes). The default greets the learner and identifies the pending course, session and portal URL. Both subject and body support the placeholders listed below.
 
 ## Certificate Expiry Reminders
 
@@ -118,3 +156,68 @@ The normal command sends due session (fixed and enrollment-relative) and course 
 | `--relative-dry-run` | Count due recipients without sending; requires both identifiers |
 
 The targeted mode processes only enrollment-relative announcements. Review the due, sent and failed counts and the session's **Needs review** column. A failed or uncertain delivery is not automatically retried; investigate the mail transport before any manual follow-up. A sent status indicates acceptance by the configured mail transport, not confirmed mailbox delivery.
+
+## Recurring Training Follow-up Emails
+
+Use this job to remind learners about incomplete training **in sessions**. It is separate from certificate expiry reminders, scheduled announcements and manual course automation. Direct course enrollments outside a session are not processed by this job.
+
+1. Upgrade Chamilo to the schema that includes training follow-up settings and delivery tracking (see [PR #9687](https://github.com/chamilo/chamilo-lms/pull/9687)).
+2. Configure the interval, recipient criterion, subject and message under **Cron Jobs** for the relevant portal. Each access URL must explicitly enable sending; inheriting the main portal's enabled setting is not sufficient.
+3. Verify the platform sender and [email configuration](../installation/email-configuration.md).
+4. Preview eligible enrollments before scheduling actual delivery.
+
+The job checks active learner enrollments in accessible session courses belonging to the selected portal. It excludes coaches, expired or inactive accounts, closed or hidden courses, and finished or cancelled sessions. Access dates and duration-based session expiry are taken into account. The first reminder becomes due after the configured interval from the applicable registration, enrollment or access start date; later attempts use the last attempt date.
+
+* **Incomplete learning paths:** uses progress of eligible published learning paths. When progress cannot be determined reliably (for example, no applicable path or restricted content), it does not treat that as incomplete.
+* **Certificate not issued:** requires a certificate-enabled gradebook in that course and session. An already issued certificate counts even if the learner has not downloaded it.
+* **Either condition:** matches either of the above.
+
+### Message placeholders
+
+Use these exact placeholders in the subject or body; unknown placeholder names are rejected.
+
+| Placeholder | Replacement |
+|---|---|
+| `((user_first_name))` | Learner's first name |
+| `((user_last_name))` | Learner's last name |
+| `((user_complete_name))` | Learner's full name |
+| `((course_name))` | Course title |
+| `((session_name))` | Session title |
+| `((session_end_date))` | Applicable end date (UTC) |
+| `((remaining_days))` | Days remaining until the applicable end |
+| `((lp_progress))` | Learning path progress percentage |
+| `((portal_url))` | Portal URL |
+
+Unavailable dates or progress are rendered as `Not available`. For example:
+
+```text
+Hello ((user_first_name)),
+
+Please continue your training in ((course_name)) (session: ((session_name))).
+Current progress: ((lp_progress)).
+Visit ((portal_url)) to continue.
+```
+
+### Preview and schedule
+
+Run from the Chamilo LMS repository root. Replace `PORTAL_ID` with the positive numeric access URL identifier, and optionally restrict a preview to a particular session using `--session=SESSION_ID`.
+
+```bash
+php bin/console app:send-training-follow-ups --portal=PORTAL_ID --dry-run
+```
+
+Preview is the default, even when sending is disabled. It does not send mail or reserve a delivery. After checking the due count and the portal's settings, schedule the following command using the operating system's scheduler, with the appropriate application account and environment:
+
+```bash
+php bin/console app:send-training-follow-ups --portal=PORTAL_ID --send
+```
+
+| Option | Effect |
+|---|---|
+| `--portal=N` | Required access URL identifier |
+| `--session=N` | Restrict to a session belonging to that portal |
+| `--limit=N` | Maximum due enrollments per run (1–1000; default 100) |
+| `--dry-run` | Preview only; cannot be combined with `--send` |
+| `--send` | Send eligible reminders if explicitly enabled for the portal |
+
+The command reports checked, due, sent, failed and skipped counts. Delivery attempts are tracked per portal and course-session enrollment to prevent repeated delivery within the interval. Failed deliveries are eligible again after the interval; unresolved delivery claims are not automatically retried because the mail transport may already have accepted them. Investigate logs and unresolved claims before rerunning. A sent status does not guarantee delivery to the mailbox.
