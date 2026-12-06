@@ -83,6 +83,12 @@ The progress target is an informational indicator, **not** the threshold for unl
 
 These three settings apply to every course of the platform, unless the administrator also enables **Forum participation settings can be changed by course** (`forum_participation_can_be_modified_in_course`). Each course then chooses its own values in the **Forum Settings** section of its [course settings](../creating-your-course/course-settings.md#forum-settings) — for example to hide replies until learners post in some courses only, while the platform settings stay disabled. A course that keeps **Use the platform setting** follows the platform value.
 
+## Administrator-managed forum access (Chamilo 3.1)
+
+A platform administrator can restrict the Forum tool in a specific course using private, administrator-managed user extra fields. These restrictions apply to teachers as well as learners unless they are platform administrators. Affected users may not see the tool in the course navigation and cannot use a direct link to bypass the covered access checks.
+
+This is separate from group privacy, question and answer forums and participation requirements. Matching the administrator's rules does not grant new course or forum permissions. If an expected participant cannot access the forum, ask your administrator to check the course tool access policy and the user's assigned field values. See [Course Settings](../../admin-guide/platform-settings/course-settings.md).
+
 ## Forum discussions inside a learning path
 
 When learners open a forum discussion **from a Learning Path step**, its replies are displayed **newest first**. In the threaded and nested views, the opening post stays at the top and the latest replies come right under it, each reply followed by its own replies, also newest first — so learners see their reply right after posting it. A post without parent in the thread is shown as a reply to the opening post. Ordinary forum navigation outside the learning path retains its normal ordering. The forum page hides redundant **Back to threads** and **Back to learning path** actions in this embedded context; learners should use the learning path player's navigation to move to another step.

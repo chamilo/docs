@@ -47,6 +47,10 @@ Look for a **Notify me** toggle on a forum or on an individual topic to subscrib
 
 A forum may be tied to a specific course **group** rather than the whole course — if so, only that group's members (or, depending on configuration, any course member) can read and post in it. Some threads are also **graded**: your teacher sets a maximum score for participation in that thread, which can count toward your course grade. A small number of threads may even be **peer-scored**, where your score depends partly on ratings from at least two other learners.
 
+## When the Forum tool is unavailable (Chamilo 3.1)
+
+Your platform administrator may restrict access to the Forum tool for a course based on administrator-managed information in your user account. If you cannot see or open the forum although you are enrolled, contact your teacher or platform administrator. You cannot change those access-control fields yourself. Ordinary course permissions and group restrictions still apply.
+
 ## Tips
 
 * **Use the forum for anything worth keeping** — unlike chat, forum posts stay organized by topic and are easy to find again later.

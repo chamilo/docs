@@ -329,6 +329,41 @@ Enable the learner view, which allows a teacher or admin to see a course as a le
 
 *Default: `true`*
 
+### `tool_access_rules` **v3.1**
+
+**Course tool access rules**
+
+An optional JSON array of additional access conditions for the Forum tool in selected courses. It is disabled by default. This is a platform policy, not a per-forum or teacher-editable setting.
+
+1. In [User Profiling](../users/user-profiling.md), create a dedicated user extra field with an internal name beginning with `tool_access_`. Disable **Can change** and **Visible to self**; keep it private and manage values administratively. Do not expose it through registration or profile settings on any Access URL.
+2. Set the field's value for the intended users. For example, create an Integer field with the label `tool_access_level` and assign values according to your organization's access policy.
+3. Under **Administration > Configuration settings > Course**, enter the rule below, replacing `13` with the actual numeric course ID and using the exact internal field label you created.
+
+```json
+[
+  {
+    "course_id": 13,
+    "tool": "forum",
+    "field": "tool_access_level",
+    "operator": "gte",
+    "value": 2
+  }
+]
+```
+
+| Operator | Meaning | Accepted field types |
+|----------|---------|----------------------|
+| `eq`, `neq` | Equal, not equal | Integer, text, radio, single-select |
+| `gt`, `gte`, `lt`, `lte` | Greater than, at least, less than, at most | Integer only |
+
+Use JSON numbers (without quotes) for integer values and JSON strings for text and choice values. String comparisons are exact, using the stored field value rather than its display label. All rules for a course must match. Missing, empty, invalid or ambiguous field values deny access, including for `neq`. Fields that no longer meet the trust requirements also deny access. The rule applies by course ID, including its session and group contexts; it does not replace normal enrolment, role or forum privacy checks. Platform administrators are exempt from this additional restriction; teachers are not automatically exempt.
+
+Test matching and non-matching users, users without a value, the course navigation and direct links. Confirm that matching a rule does not give a user access to a course or private forum they could not otherwise access. The current implementation covers forums, not all course tools. Additional integrations and alternative access paths require separate validation.
+
+To disable these additional restrictions, save an empty array (`[]`) or clear the setting. Invalid rules are rejected in the settings form; malformed configuration supplied outside the form restricts forum access until corrected.
+
+*Default: `[]`*
+
 ## Retired course interface settings
 
 Chamilo 3.1 hides the following legacy controls from the course settings administration form. Existing stored values may still be present for compatibility; do not rely on them to configure the modern interface.

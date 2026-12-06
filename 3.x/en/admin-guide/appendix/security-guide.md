@@ -60,6 +60,12 @@ Configure strong password requirements in [Security Settings](../platform-settin
 * Consider enabling password expiration for compliance-driven environments.
 * Educate users about choosing strong, unique passwords.
 
+### Temporary passwords and mandatory 2FA (Chamilo 3.1)
+
+Use the [Security Settings](../platform-settings/security-settings.md) to require renewal of administrator-issued local passwords, optionally with a validity period, and to require TOTP authentication for selected platform roles. These policies are independent; a user who must renew a temporary password completes the password change before any required new authenticator enrolment.
+
+Roll out the policies on a test portal first. Verify sign-in, password renewal, expiration, enrolment, recovery codes and administrator-assisted recovery. Keep an authorized recovery procedure available and verify integrations and Access URL configurations separately before enforcing the policies in production. Do not treat an exemption from role-based enforcement as a way to remove an already configured authenticator.
+
 ## Rate Limiting and Brute-Force Protection
 
 ### Application Level
