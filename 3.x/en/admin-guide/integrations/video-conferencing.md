@@ -76,6 +76,41 @@ Chamilo can also integrate with **Zoom** for video conferencing.
 
 When Zoom is configured, teachers can create and launch Zoom meetings from within their course. Learners join through the Chamilo interface.
 
+### Microsoft Teams
+
+Chamilo 3.1 includes an optional Microsoft Teams plugin. It uses Microsoft Graph to create and manage online meetings on behalf of organizers. Course conferences are available when the course tool is enabled; personal and global conferences can be enabled separately.
+
+#### Microsoft Entra application setup
+
+1. Register an application in Microsoft Entra ID and obtain its tenant ID, application (client) ID and client secret.
+2. Configure the following Microsoft Graph permissions:
+   * Application: `OnlineMeetings.ReadWrite.All` and `User.Read.All`.
+   * Delegated: `User.Read`.
+3. Grant administrator consent for the application permissions. Configure a Microsoft Teams application access policy authorizing the application to manage online meetings for the intended organizer accounts.
+4. Register a **Web** redirect URI for each Chamilo host using the plugin: `https://YOUR-CHAMILO-HOST/conference/teams-auth/callback`.
+
+See [Microsoft's application access policy documentation](https://learn.microsoft.com/en-us/graph/cloud-communication-online-meeting-application-access-policy) for the policy setup. Keep the client secret on the server and do not include it in invitations or screenshots.
+
+#### Chamilo configuration
+
+1. Ensure that the platform database is up to date (see [Upgrading Chamilo](../installation/upgrading.md)).
+2. In **Administration > Plugins**, install Microsoft Teams and open its configuration.
+3. Enter the tenant ID, client ID and client secret. Choose whether to enable personal and global conferences and set the default visibility of the course tool.
+4. Save the configuration and enable the plugin. Verify that the Microsoft Teams course tool and the enabled conference scopes are available to the intended users.
+5. Before operational use, test creation, joining as an organizer and as an authorized learner, and cancellation on a test portal with your own Microsoft tenant.
+
+Course teachers manage meetings in their authorized course context. Personal conferences are managed by their owner; global conferences are managed by platform administrators. Chamilo checks access to the relevant course, session, group and portal when processing meeting requests. Microsoft Teams applies its own guest, anonymous participation and lobby policies.
+
+Application credentials are used for meeting management. Organizers complete a Microsoft sign-in when joining a meeting, and Chamilo verifies their identity. Other authorized participants are redirected to Teams, where the tenant's policies determine whether a Microsoft account is required. Chamilo does not persist delegated access or refresh tokens from the organizer join flow.
+
+#### Calendar and lifecycle
+
+The course Agenda integration is internal to Chamilo and does not require the `Calendars.ReadWrite` Graph permission. Invitations and exported ICS calendar files use a protected Chamilo meeting link. Editing and cancelling a meeting updates its linked course Agenda entry when one exists.
+
+Disabling or uninstalling the plugin removes its course-tool links through the standard plugin lifecycle. Historical meeting records are retained. Recording import, transcripts and attendance artifact synchronization are not included in this initial integration.
+
+See [Microsoft Teams for teachers](../../teacher-guide/collaboration-and-communication/video-conferencing.md#microsoft-teams) for the meeting workflow.
+
 ## Choosing Between BBB and Zoom
 
 | Feature | BigBlueButton | Zoom |
