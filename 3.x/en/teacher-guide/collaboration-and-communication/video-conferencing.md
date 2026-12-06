@@ -1,8 +1,8 @@
 # Video Conferencing
 
-Chamilo integrates with video conferencing platforms to let you run live sessions directly from your course. Supported platforms include **BigBlueButton** and **Zoom**.
+Chamilo integrates with video conferencing platforms to let you run live sessions directly from your course. Supported platforms include **BigBlueButton**, **Zoom** and **Microsoft Teams**.
 
-For a direct call between two individual users in the **floating platform chat**, see [One-to-One Video Calls](../../student-guide/video-calls.md). That WebRTC feature is separate from scheduled course meetings and does not require a BigBlueButton or Zoom meeting.
+For a direct call between two individual users in the **floating platform chat**, see [One-to-One Video Calls](../../student-guide/video-calls.md). That WebRTC feature is separate from scheduled course meetings and does not require a BigBlueButton, Zoom or Microsoft Teams meeting.
 
 > Video conferencing must be configured by your platform administrator. If you do not see the video conferencing tool in your course, contact your administrator.
 
@@ -45,6 +45,31 @@ The report is a snapshot of manually imported BBB data, not a live dashboard or 
 ## Zoom Integration
 
 If your platform uses Zoom, meetings are created and managed through Zoom's interface. Chamilo provides the integration point for launching and joining meetings from within the course.
+
+## Microsoft Teams
+
+If your administrator has enabled the Microsoft Teams plugin, open **Microsoft Teams** from the course homepage or the course navigation. The meeting list shows upcoming and past conferences, including cancelled meetings.
+
+### Create a course meeting
+
+1. Select **Start meeting** for an immediate meeting or **Schedule meeting** for a future session.
+2. Enter a title. For a scheduled conference, also enter its start and end dates and times. An immediate meeting is created with a one-hour duration.
+3. Optionally select **Create a course announcement for this meeting** to notify learners or **Add to calendar** to create an entry in the Chamilo course Agenda.
+4. Select **Start meeting** or **Schedule meeting** to create the conference.
+
+The meeting list and details page provide actions according to your permissions and the meeting status. Use **Join meeting** to enter the conference, **Copy meeting link** to share its protected Chamilo link, or **Add to calendar** to download an ICS file. You can edit or cancel eligible meetings. The linked course Agenda entry is updated when the meeting changes; cancellation retains the historical entry but removes its join action.
+
+### Join a meeting
+
+The organizer signs in to Microsoft using the same account used to organize the meeting. Authorized learners can follow the Chamilo meeting link without needing an account in the organizer's Microsoft tenant, subject to Microsoft Teams guest, anonymous participation and lobby policies. Chamilo checks access before redirecting the participant to Teams.
+
+Share the protected Chamilo link, rather than the raw Microsoft Teams meeting URL, so that Chamilo can perform its access checks. If a participant cannot join, check their course or session access and ask the administrator to review the Teams tenant configuration.
+
+### Personal and global conferences
+
+When enabled by the administrator, the platform videoconference menu provides access to Microsoft Teams outside a course. Use **Personal conferences** to manage your own meetings or **Global conferences** to view platform-wide meetings. Only platform administrators manage global meetings.
+
+Microsoft Teams recordings, transcripts and attendance artifacts are not imported by this initial integration. For configuration details, see [Microsoft Teams administration](../../admin-guide/integrations/video-conferencing.md#microsoft-teams).
 
 ## Tips
 
