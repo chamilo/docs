@@ -45,6 +45,10 @@ Click **Add an item** and choose what to add:
 | **Survey** | A link to a survey |
 | **Certificate** | A special page to trigger the generation of a completion certificate or the awarding of skills |
 
+### Adding interactive GeoGebra materials
+
+When editing a document item in the learning path builder, you can insert a public GeoGebra material using the **GeoGebra** toolbar button, if your administrator allows widgets and iframes. See [Interactive GeoGebra materials](math-formulas.md#interactive-geogebra-materials-chamilo-31) for the accepted link format and the steps to insert and test a material.
+
 ### Adding several tests at once
 
 In the Learning Path Editor, choose the destination section (or the root of the learning path), then open **Tests**. Select the checkboxes next to the eligible tests, or use **Select all**. Click **Add** to insert them in the displayed resource order into the chosen section.
@@ -134,6 +138,18 @@ To import a SCORM package:
 | **Authoring** (advanced) | A label recording which tool created the package. The default (`Scorm`) is fine for most packages. |
 
 For eligible SCORM-based certifications, Chamilo can issue a certificate automatically when the learner reaches 100% progress. See [Automatic certificates on SCORM completion](../tracking-and-reporting/certificates-and-skills.md#automatic-certificates-on-scorm-completion) for the required assessment configuration.
+
+### Exporting a SCORM package for offline preview (Chamilo 3.1)
+
+If you have permission to export an imported SCORM learning path, open its actions in the **Learning paths** list and select **Export as SCORM (offline)**. This downloads a copy of the SCORM ZIP with an additional HTML navigation page based on the package manifest.
+
+1. Extract the downloaded `-offline.zip` archive into a folder on your computer. Keep the folder structure intact.
+2. Open the added `index.html` in your browser. If the original package already contains that filename, the added page is named `chamilo-offline.html` (or `chamilo-offline-2.html`, etc., if needed). Look for the page whose browser title ends in **Offline learning path**.
+3. Select items in the table of contents to preview the local content. Nested chapters and local resources are retained where supported.
+
+{% hint style="info" %}
+This is a content preview, not an offline SCORM player. Scripts are disabled in the preview, so interactive activities, external resources and features requiring an LMS may not work. Progress, grades and certificates are not recorded or synchronized. Use the normal **Export as SCORM** action to download the original package for reuse in an LMS. The offline export does not modify the stored package and does not convert native Chamilo learning paths into SCORM.
+{% endhint %}
 
 ### CMI5 / xAPI packages
 
