@@ -39,6 +39,12 @@ Some learning path items aren't built directly in Chamilo, but imported as a **S
 
 For a SCORM path that is configured as the only certifying activity, Chamilo can issue the certificate as soon as you reach 100% progress and meet all certification requirements, even if the assessment tool is hidden. You do not need to reload the learning path just to trigger issuance.
 
+### Reading aids in C-Studio content
+
+If a learning path item uses the updated C-Studio player, open its accessibility panel and find **Reading aids**. Select **Colored lines** to distinguish successive visual lines of text or **Word spacing** to increase the space between words. You can combine them or switch either option off again.
+
+The choices affect how you see the lesson, not its content or your score. Your browser remembers your choices when local storage is available. If Colored lines is unavailable in your browser, you can still use Word spacing.
+
 ## Notifying your teacher
 
 If your course is configured for completion notifications, the learning path list includes **I have finished the lessons, notify the teacher**. Once you have completed all relevant learning paths and met their minimum learning times, click the button to send a message to your course teachers (or course coaches in a session). A successful notification shows **Message Sent**. If the button is disabled, check your progress and required learning time. If no teacher is available to receive it, contact your course administrator.

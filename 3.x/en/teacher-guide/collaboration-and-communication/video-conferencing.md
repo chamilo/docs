@@ -28,6 +28,20 @@ If your platform uses the BigBlueButton plugin, the meeting itself runs in BigBl
 * **Calendar integration** — Scheduled meetings are surfaced in the course agenda
 * **Course / group / global rooms** — Run a single course-wide room, separate group rooms, or a platform-wide room
 
+### Group conferences
+
+If group conferences are enabled for your course, a separate option controls whether learners may start conferences in their own groups. Learners cannot start a group meeting simply because group conferences exist. If course settings are disabled by your administrator, the portal settings control these options. See [BigBlueButton configuration](../../admin-guide/integrations/video-conferencing.md#advanced-course-settings).
+
+### Learning analytics
+
+After a BigBlueButton meeting has ended, open **Learning analytics** from its entry in the Video conference tool. The report becomes available after a platform administrator imports the original post-events JSON for that meeting.
+
+The report shows meeting dates and duration, attendee names as reported by BBB, moderator status, and participant duration. Depending on the data supplied by BBB, it also shows messages, talk events, raised hands, reactions, poll votes and talk time. A dash means the metric was not available; it is not the same as zero.
+
+Use **Download analytics JSON** to save the normalized report. Only administrators can import or remove reports. Access is limited to authorized teachers and session coaches in the matching course, session and group context. Starting a group conference as a learner does not give access to analytics.
+
+The report is a snapshot of manually imported BBB data, not a live dashboard or a substitute for the Attendance tool. If no report is available, ask your administrator to check the meeting identifiers and import the report.
+
 ## Zoom Integration
 
 If your platform uses Zoom, meetings are created and managed through Zoom's interface. Chamilo provides the integration point for launching and joining meetings from within the course.
