@@ -93,6 +93,36 @@ Click on a user's name in the user list to edit their account. You can modify:
 * Expiration date
 * Extra profile fields
 
+### Issuing temporary passwords (Chamilo 3.1)
+
+Configure **Require password change after administrator reset** and **Temporary password validity (hours)** under [Security Settings](../platform-settings/security-settings.md). Both are disabled by default.
+
+1. Create a user with local platform authentication, or edit an existing user's account and select the password reset option. The reset may generate a password or allow an administrator to set one manually, depending on the platform settings.
+2. Supply the issued password securely to the user. If a positive validity period is configured, tell the user when it expires.
+3. The user signs in and chooses a new, different password before accessing normal platform features. A positive validity period requires renewal even when the separate renewal switch is off.
+4. If the temporary password expires before renewal, issue a new one or direct the user to the enabled self-service reset process.
+
+Supported CSV creation and password-update imports also apply the policy when issuing a local password. Editing unrelated profile information does not mark an existing password temporary. Accounts authenticated only by an external identity provider must use that provider's password management process.
+
+### Resetting two-factor authentication (Chamilo 3.1)
+
+If a user loses their authenticator and cannot use a recovery code, verify their identity using your organization's support procedure before resetting 2FA.
+
+1. Open the user's edit page and select **Reset 2FA** (shown only to administrators permitted to reset that account).
+2. If the user must register a new authenticator, select **Require re-enrolment**. This option requires 2FA to be enabled on the platform.
+3. Confirm **Reset 2FA**. The previous authenticator, recovery codes and remember-me tokens are removed. Role-based requirements still apply; forced re-enrolment requires immediate verified setup without a grace period.
+4. Ask the user to sign in, enrol again if required, and store new recovery codes securely.
+
+Administrators cannot reset their own 2FA through this action or perform it while impersonating another user. Only a global administrator may reset another administrator's 2FA, subject to the usual user-edit permissions.
+
+For authorized server operators, the LMS also provides a command from the Chamilo application root (not this documentation repository):
+
+```bash
+php bin/console chamilo:2fa:reset example-user --yes --force-reenrolment
+```
+
+Replace `example-user` with the verified account username. Omit `--force-reenrolment` only if an immediate new enrolment is not explicitly required; existing role policies can still require it. This command changes the user's authentication credentials. Use it only after confirming the target and the intended reset. See [Two-Factor Authentication](../../student-guide/account-and-security/two-factor-authentication.md) for the user workflow.
+
 ## Deleting a User
 
 When deleting users (usually teachers) who have created content on the platform, the system might prevent you from deleting the users permanently, and will show a warning message explaining the user is still attached to some of the resources. If you confirm the deletion, the system will not delete the content itself but attach it to a neutral user (we call it the "Fallback user") for data consistency reasons.

@@ -30,6 +30,36 @@ Add fields in the password update page to enable 2FA using a TOTP authenticator 
 
 *Default: `false`*
 
+### `2fa_force_roles` **v3.1**
+
+**Require 2FA for these roles**
+
+Requires users with selected platform roles to enrol in TOTP authentication before accessing the platform. First enable `2fa_enable`. Leave this field empty to keep role-based enforcement disabled (voluntarily enabled 2FA still applies).
+
+Example configuration:
+
+```json
+{
+  "roles": ["ADMIN", "GLOBAL_ADMIN"],
+  "include_inherited_roles": true,
+  "grace_period_days": 0,
+  "enforce_for_sso": false,
+  "exempt_usernames": []
+}
+```
+
+* `roles`: a non-empty list of valid platform roles, with or without the `ROLE_` prefix (for example `ADMIN`, `TEACHER`, `STUDENT`). Temporary and course-context roles are not used for this policy. A simple JSON array of role names is also accepted.
+* `include_inherited_roles`: include roles inherited through the role hierarchy (default `true`). Set to `false` to match only the user's direct platform roles.
+* `grace_period_days`: allow unenrolled matching users to postpone setup for 0–90 days, starting when the requirement is first recorded for them on that Access URL. The default `0` requires immediate setup.
+* `enforce_for_sso`: apply the role requirement to recognized SSO logins too (default `false`). Test the authentication integration before enabling this option.
+* `exempt_usernames`: exact usernames exempt from the role policy (default empty). Use only for explicitly approved accounts; an exemption does not disable an existing authenticator or override forced re-enrolment after an administrative reset.
+
+The settings form validates the JSON and rejects role enforcement if 2FA is disabled. To remove the role policy, clear the field rather than saving an empty JSON array. Check the policy for each Access URL, especially for inherited roles and service accounts. Test on a staging portal with a recovery procedure available before requiring 2FA for administrators.
+
+See [Two-Factor Authentication](../../student-guide/account-and-security/two-factor-authentication.md) for enrolment and recovery codes, and [Managing Users](../users/managing-users.md) for administrative recovery. The initial implementation is not a guarantee of compatibility with every SSO, API or MCP client; validate those paths separately.
+
+*Default: empty*
+
 ### `access_to_personal_file_for_all`
 
 **Access to personal file for all**
@@ -165,6 +195,16 @@ Comma-separated list of e-mail addresses to notify when a file integrity scan de
 **Filter terms**
 
 Give a list of terms, one by line, to be filtered out of web pages and e-mails. These terms will be replaced by ***.
+
+### `force_password_change_after_admin_reset` **v3.1**
+
+**Require password change after administrator reset**
+
+Requires a user to replace a local password issued by an administrator through supported user creation, reset or CSV import workflows. The user must choose a different password before using normal platform features. Existing passwords are not retroactively marked temporary merely by enabling this setting.
+
+With `temporary_password_ttl_hours` set to `0`, the password does not expire under this policy, but renewal remains mandatory. With a positive validity period, renewal is mandatory even if this switch is disabled. This is separate from first-login renewal and periodic password rotation.
+
+*Default: `false`*
 
 ### `force_renew_password_at_first_login`
 
@@ -328,6 +368,18 @@ X-XSS-Protection sets the configuration for the cross-site scripting filter buil
 
 *Default: `1; mode=block`*
 
+
+### `temporary_password_ttl_hours` **v3.1**
+
+**Temporary password validity (hours)**
+
+Validity period for newly issued administrative local passwords. Enter a whole number from `0` to `8760`. A positive value makes the password temporary and requires renewal before that deadline. `0` disables expiry; the separate `force_password_change_after_admin_reset` setting can still require renewal.
+
+For example, enter `24` to give a user 24 hours from password issuance to replace it. Expired temporary passwords are rejected at login. Users must request a password reset (if enabled) or contact an administrator for a new password. Normal platform access and API token issuance are restricted while renewal is pending.
+
+This policy applies to supported administrative password writes, not every authentication or integration path. See [Managing Users](../users/managing-users.md) for the administrative workflow. Changing the settings does not retroactively change the expiry stored on existing temporary credentials.
+
+*Default: `0`*
 
 ### `user_reset_password`
 

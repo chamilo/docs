@@ -19,6 +19,12 @@ What happens next depends on how your administrator has configured this feature:
 
 If you use external authentication (single sign-on through your institution), password resets aren't handled by Chamilo at all — use your institution's own "forgot password" process instead.
 
+## Administrator-issued temporary passwords (Chamilo 3.1)
+
+Your administrator may issue a temporary password when creating or resetting your account. Sign in before its expiration (if a validity period applies). Chamilo asks you to choose a different password before you can use the platform normally. Enter the current temporary password and your new password twice, following the password requirements shown on the form.
+
+If your temporary password has expired, request a password reset using the process above if available, or contact your administrator for a replacement. If your role also requires [Two-Factor Authentication](two-factor-authentication.md), complete any required new enrolment after changing your temporary password.
+
 ## While You're Signed In
 
 You can change your password anytime, without waiting to forget it:
