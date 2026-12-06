@@ -22,6 +22,10 @@ Each provider can be configured for different types of AI tasks:
 * **Video** — Used for AI video generation (where supported)
 * **Document** — Used for AI document analysis
 
+{% hint style="info" %}
+The exercise generator's **Test from document** tab can use a course PDF with any provider that has a text service. If the provider cannot read PDF files itself, Chamilo reads the text of the PDF on the server with the `pdftotext` tool (package `poppler-utils`, also used by the document search index). Install it on the web server, otherwise the tab is hidden for those providers.
+{% endhint %}
+
 ## Configuration Steps
 
 ### 1. Obtain API Keys
