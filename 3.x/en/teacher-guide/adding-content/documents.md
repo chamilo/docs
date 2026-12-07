@@ -40,6 +40,10 @@ The rich-text editor (TinyMCE) provides word-processor-like features including:
 * Links to other resources
 * HTML source editing for advanced users
 
+### Interactive GeoGebra materials
+
+To include an interactive graph or geometry activity in a web page, use the **GeoGebra** toolbar button when available. See [Interactive GeoGebra materials](math-formulas.md#interactive-geogebra-materials-chamilo-31) for the supported URL format, configuration and insertion steps.
+
 ### AI media generation
 
 When AI helpers are enabled on the platform, you can ask the AI to generate an **image** or a **short video** to illustrate a paragraph in the document you are editing. Select a paragraph, open the **Generate AI media** dialog, and the AI will produce a media item that you can review and insert. The dialog respects course-level permissions and only appears in courses where AI media generation is allowed.
@@ -79,6 +83,19 @@ For each file or folder, you can:
 | **Move** | <img src="../../.gitbook/assets/icons/mdi-folder-move.svg" alt="Move" data-size="line"> | Move to a different folder |
 
 Replacing a file is an important feature when you use documents to build learning paths, as replacing the document will allow the document to be refreshed without learners loosing the progress saved for that document.
+
+### Alternative media formats (Chamilo 3.1)
+
+For supported video, audio and image documents, you can offer multiple versions of the same media file, for example a smaller video for learners with slower connections. Chamilo keeps the original file and stores the additional versions under the same document.
+
+1. Open the media document from the Documents list.
+2. Expand **Alternative formats** in the document view (available to users with edit permission).
+3. Enter a descriptive **Format label**, such as `360p - low bandwidth`, and use **Choose file** to select a compatible version that you have prepared.
+4. Click **Upload format**. The **Format** selector lists the original and available versions with their sizes. Select a version to check that it displays or plays correctly.
+
+Alternatives must belong to the same media family as the original: video for video, audio for audio, or image for image. Supported examples include MP4 and WebM video, MP3 and Ogg audio, and JPEG, PNG and WebP images. Normal file validation, permissions and storage limits apply. Delete an unwanted alternative from the management section; remove all alternative formats before replacing the original file.
+
+Learners can use the **Format** selector in the document view to choose a suitable version. The player attempts to retain the playback position, volume and playback speed when switching audio or video versions. Use equivalent content in each version so that changing formats does not change the lesson itself. Chamilo does not transcode files automatically or switch quality based on network speed.
 
 ### Bulk Actions
 

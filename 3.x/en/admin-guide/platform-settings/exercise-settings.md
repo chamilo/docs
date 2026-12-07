@@ -309,7 +309,7 @@ When enabled, teachers cannot delete tests nor questions, change tests visibilit
 
 **Global pending tests list**
 
-Enable to display to the final user a page with the list of pending tests across all courses.
+Show a **Pending corrections** button at the top of the **My courses** page, for teachers, session administrators and administrators. It opens the list of the test attempts waiting for a correction across all their courses. The same list can also be reached from the main menu with the `pending_corrections` entry of [Main menu entries](display-settings.md#show_tabs), independently of this setting.
 
 *Default: `false`*
 

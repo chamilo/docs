@@ -68,6 +68,14 @@ Extra fields appear:
 * In user imports (you can include extra field values in CSV imports)
 * In exports and reports (filter or group by extra field values)
 
+## Fields for course tool access (Chamilo 3.1)
+
+For administrator-managed forum access rules, create dedicated user fields whose internal labels start with `tool_access_` (for example `tool_access_level`). Use Integer, Text, Radio or a single-select Dropdown field, depending on the rule. Do not reuse existing self-service profile fields.
+
+Disable **Can change** and **Visible to self**, keep these fields private, and assign values through authorized administrative workflows. Do not expose the fields through registration, conditions shown to users or profile visibility overrides on any Access URL. If the field is no longer trusted or its stored value is missing or invalid, a user will not satisfy the rule.
+
+See [Course Settings](../platform-settings/course-settings.md) for the JSON configuration and supported operators. Ordinary profile fields do not become access rules just because they exist.
+
 ## Tips
 
 * **Plan before creating** — Define what information you need before creating fields, as changing field types after data has been entered can be problematic

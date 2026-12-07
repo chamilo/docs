@@ -25,6 +25,19 @@ Look for the **AI Generator** section within the learning path creation interfac
 3. Click **Generate**
 4. The AI produces a learning path with one document item per page and, optionally, a quiz item after each one
 
+## Generating Audio Narration
+
+When a speech provider has been configured by the administrator, the AI Generator offers **Generate audio narration for each page**.
+
+1. Configure the learning path topic and choose at most five content pages.
+2. Open the advanced settings, tick **Generate audio narration for each page** and select an **Audio provider**.
+3. Generate the learning path using the usual workflow. Chamilo converts the readable text of each generated document page into speech (1–4096 characters per page), then stores the audio as a course document attached to that learning path item.
+4. Open the saved path and check each page in the learner view. The audio player shows **AI-generated narration** for these tracks. Review the pronunciation and accuracy as well as the written content.
+
+Text and optional quizzes are preserved. The narration is created for generated document pages, not quiz items or existing SCORM packages. If an audio request fails after the learning path is saved, generation stops and Chamilo reports how many tracks were generated and how many are missing. The text path and successful tracks remain available; do not recreate the entire path blindly, as that may incur additional charges or duplicate content.
+
+Page text is sent to the selected audio provider; make sure it is appropriate to share. For provider configuration and usage accounting, see [Audio narration for learning paths](../../admin-guide/integrations/ai-configuration.md#audio-narration-for-learning-paths).
+
 ## Reviewing and Customizing
 
 The generated learning path is a **starting point**. You should:

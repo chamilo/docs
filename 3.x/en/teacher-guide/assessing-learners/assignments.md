@@ -169,6 +169,24 @@ Open **Users without submission** from the assignment detail to review learners 
 
 A selection is required for the selective action. Check the recipient list before confirming; sending a reminder is an actual email operation, not just a preview. See [selective reminders PR #9386](https://github.com/chamilo/chamilo-lms/pull/9386).
 
+## Pending assignments across your courses
+
+**Pending assignments** lists, in one table, the work learners sent in all the courses you correct, so that you can see what is left to correct without opening each course. It shows the course, the assignment, the learner, the submission, its score, the date it was sent, whether it has been reviewed, and whether a correction was uploaded.
+
+* Filter the list by **Course** and by **Status** (**All**, **Not reviewed**, **Reviewed**), then click **Search**. Click a column header to sort by it.
+* **Preview** opens the submitted file in a new tab. An HTML file is shown in the correction dialog instead, as in the assignment tool.
+* **Correct and rate** opens the same correction dialog as in the assignment tool, without leaving the list: add a comment, a score or a corrected file, and choose whether to notify the learner. The list is refreshed when you send it.
+* **Download** downloads the submitted file, when there is one.
+
+The list holds the work of:
+
+* the courses where you are a teacher: the work sent in the course itself and, when the administrator enabled `assignment_base_course_teacher_access_to_all_session`, the work sent in every session of the course;
+* the course of a session where you are the course coach, and every course of a session where you are the general coach.
+
+A course where you are only a learner never appears. Platform administrators see the work of every course of the portal. Learners cannot open the list.
+
+Depending on how the administrator configured the portal, you reach the list in one of two ways. Either use the **Pending assignments** entry under **My courses** in the main menu, or use the **Pending assignments** button at the top of the **My courses** page. Both are hidden by default; see [Display settings](../../admin-guide/platform-settings/display-settings.md#show_tabs) and [Assignment settings](../../admin-guide/platform-settings/work-settings.md#my_courses_show_pending_work). The list replaces the former `main/work/pending.php` page, whose address now redirects to it.
+
 ## Tips
 
 * **Be specific in instructions** — Clearly describe what learners should submit, the expected format, and evaluation criteria

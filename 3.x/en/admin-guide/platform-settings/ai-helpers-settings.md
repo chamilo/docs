@@ -2,7 +2,7 @@
 
 Configuration of the AI helpers (text generation, image generation, video generation, AI tutor, AI grading). Each provider can be enabled per task type. See also [AI Configuration](../integrations/ai-configuration.md).
 
-Access these settings under **Administration > Configuration settings > AI Helpers**. This category contains **15 settings**, listed below with the title and comment shipped in the platform's settings fixtures (`SettingsCurrentFixtures.php`).
+Access these settings under **Administration > Configuration settings > AI Helpers**. This category contains **24 settings**, listed below with the title and comment shipped in the platform's settings fixtures (`SettingsCurrentFixtures.php`).
 
 > The variable name in code is shown in monospace. Use it when scripting via the API or when you need to change those settings at a global level by editing [`config/settings_override.yaml`](https://github.com/chamilo/chamilo-lms/wiki/Configurations#configsettings_overridesyaml).
 
@@ -86,6 +86,78 @@ Automatically grades open-ended answers using AI.
 
 *Default: `false`*
 
+### `student_success_self_service`
+
+**Enable learner self-service analysis**
+
+Allow learners to request their own study advice when explicitly enabled in the course.
+
+*Default: `false`*
+
+### `student_success_self_service_max_requests`
+
+**Maximum learner analyses**
+
+Completed analyses per learner and course/session context in the quota period (0–1000). Zero means unlimited. Deleting an analysis does not restore its quota.
+
+*Default: `3`*
+
+### `student_success_self_service_period`
+
+**Learner analysis quota period**
+
+Calendar day, week (starting Monday), or month, using the portal time zone.
+
+*Default: `week`*
+
+### `student_success_self_service_cooldown_minutes`
+
+**Learner analysis cooldown minutes**
+
+Minimum elapsed minutes between completed analyses (0–525600). Zero disables this waiting period.
+
+*Default: `60`*
+
+### `student_success_self_service_monthly_token_budget`
+
+**Learner analysis monthly token budget**
+
+Per-portal monthly token budget (0–999999999). Usage may be estimated; zero means unlimited for this budget, not for other provider limits.
+
+*Default: `0`*
+
+### `student_success_self_service_young_learner_mode`
+
+**Learner analysis audience**
+
+Choose automatic (`auto`), always (`always`) or never (`never`) use of a young learner prompt. Automatic mode uses simpler language for learners below the threshold or whose age is unknown.
+
+*Default: `auto`*
+
+### `student_success_self_service_young_learner_age`
+
+**Learner analysis age threshold**
+
+Age threshold from 1 to 18 years, used in automatic mode.
+
+*Default: `16`*
+
+### `student_success_self_service_share_with_teachers`
+
+**Share learner analyses with teachers**
+
+Allow authorized teachers to read analyses created with sharing enabled. Previously private analyses do not become visible when sharing is enabled.
+
+*Default: `false`*
+
+### `student_success_self_service_retention_days`
+
+**Learner analysis retention days**
+
+Days to retain analysis content (0–36500). Zero means keep content until deleted. Schedule the cleanup command for automatic expiry.
+
+*Default: `365`*
+
 ### `task_grader`
 
 **Assignments grader**
@@ -130,3 +202,4 @@ Allows teachers to generate translations for all active platform languages in on
 
 *Default: `true`*
 
+For the activation workflow, usage report and retention command, see [Learner self-service Student Success Coach](../integrations/ai-configuration.md#learner-self-service-student-success-coach).

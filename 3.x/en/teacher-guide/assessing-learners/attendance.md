@@ -52,6 +52,21 @@ The attendance tool shows:
 * Each learner's attendance percentage (present sessions / total sessions)
 * Color-coded indicators for easy scanning
 
+### Exporting attendance reports with signatures (Chamilo 3.1)
+
+If the administrator enables **Attendance signing** (`attendance.enable_sign_attendance_sheet`) in [Attendance Settings](../../admin-guide/platform-settings/attendance-settings.md), signatures can be collected for attendance dates. Open the attendance sheet, use the signature action for the appropriate learner and date, draw the signature in the dialog and save it.
+
+To download the report:
+
+1. Open the attendance sheet in the relevant course, session or group using an account with permission to manage it.
+2. Click **Export to PDF**. Wait for the processing message to finish and open the downloaded PDF.
+3. The report includes the existing attendance statuses and totals, with each available valid signature displayed beneath the status for the corresponding learner and date. Unsigned entries retain their attendance status without an image.
+4. Use **Go back** to return to the attendance list in the same course context.
+
+For sheets with signatures and many dates, the PDF groups dates into blocks of up to four columns, repeating the learner information for readability. Without valid signatures, the ordinary report layout is retained. If signing is disabled, signatures are not included. **Export to Excel** remains available for the usual attendance data.
+
+The signature PDF enhancement applies to the modern course attendance report; the legacy HR reporting export retains its previous behavior. Handle exported signatures as personal data and share them only with authorized recipients.
+
 ## Extra
 
 Attendances have a few extended features that are not visible straight away:

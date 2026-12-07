@@ -8,6 +8,7 @@ Sessions are one of Chamilo's most powerful features. They allow you to deliver 
 * **[Session Categories](session-categories.md)** — Organize sessions into categories
 * **[Careers and Promotions](careers-and-promotions.md)** — Define career paths and promotion workflows
 * **[Classes](classes.md)** — Manage learner classes for bulk enrollment
+* **[Session Admin Dashboard](session-admin-dashboard.md)** — Find a course of the URL and register a learner to it
 
 ## Understanding Sessions
 

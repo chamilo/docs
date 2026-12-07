@@ -32,6 +32,10 @@ Only tools your teacher has made visible to learners appear in your grid — you
 | Portfolio | <img src="../../.gitbook/assets/icons/mdi-briefcase.svg" alt="Portfolio" data-size="line"> | Build a personal collection of work to showcase or submit | [Portfolio](../../teacher-guide/additional-tools/portfolio.md) |
 | Reporting | <img src="../../.gitbook/assets/icons/mdi-chart-box.svg" alt="Reporting" data-size="line"> | Nothing, for you — see below | — |
 
+## Choosing a media format
+
+When you open a video, audio file or image in **Documents**, a **Format** selector may appear if your teacher has uploaded alternative versions. Select a smaller version when your connection is slow, or the original if you prefer. File sizes are shown in the selector. When changing audio or video versions, Chamilo attempts to keep your playback position and player settings. If no selector is shown, the document has no alternative versions available to you.
+
 ## Tools You Won't See — and One That Won't Work
 
 A few entries exist only for teachers and course administrators to configure the course itself — course settings, course maintenance (backup/import/export), the course homepage editor, and (on most platforms) the Blog tool live in a "More actions" menu that only appears to people with edit rights on the course. As a learner, you won't see this menu at all.

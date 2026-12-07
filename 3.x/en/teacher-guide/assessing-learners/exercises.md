@@ -122,6 +122,7 @@ Chamilo offers a rich set of question types organized into several categories:
 * **Matching** — Learner connects items from two columns
 * **Matching (draggable)** — Same concept, but with a drag-and-drop interface
 * **Draggable** — Drag items into the correct positions
+* **Select words** — Classify individual words in a passage into one or more teacher-defined groups (one group per word)
 
 ### Open-Ended
 
@@ -164,6 +165,32 @@ Chamilo offers a rich set of question types organized into several categories:
 4. Optionally add a comment for each answer and question feedback, then save.
 
 Learners answer using the usual single-choice exercise interface. The question can be reused through the question bank and retains its simplified editor when duplicated or edited in Chamilo. Internally it uses the existing single-answer question engine; preservation of the simplified editor after QTI export and reimport is not guaranteed. See [PR #9673](https://github.com/chamilo/chamilo-lms/pull/9673).
+
+### Creating a Select words question (Chamilo 3.1)
+
+Choose **Select words** in the question type selector. This question is useful for identifying nouns, verbs, vocabulary categories or other features of a text.
+
+1. Enter the question instructions.
+2. In **Word groups**, enter one category per line (between 1 and 8 groups), such as `Noun` and `Verb`.
+3. In **Text to classify**, enter a plain-text passage containing between 2 and 300 words. Words are separated by whitespace; punctuation remains part of the word as displayed.
+4. Choose a group, then click the words that belong to it. Click a marked word again to clear its selection. Leave distractors unmarked. At least one word must be marked.
+5. Set a positive **Score** and click **Save the question**. Preview the question before making the exercise available.
+
+Editing the passage or group list clears the word selections, so mark the correct words again before saving. Each correctly classified target contributes toward the question's maximum score. A missed or misclassified target earns no credit, and marking a distractor deducts the equivalent of one correct target, down to zero. Leaving a distractor unmarked does not earn extra points. The question is graded automatically.
+
+Use the modern question editor to edit this type. Internally it uses the matching question engine; do not assume another LMS will preserve the word-selection interface when exporting and reimporting questions.
+
+### Using Scratch projects in open questions (Chamilo 3.1)
+
+Scratch projects can be used as examples and learner submissions in the existing **Free answer (essay)** question type. No separate Scratch question type is required.
+
+1. Create an open question and describe the project the learner should make.
+2. In **Enrich question**, add a public Scratch project link as a hyperlink or on its own line, using a URL of the form `https://scratch.mit.edu/projects/123456789/` (replace the example ID with your actual project ID).
+3. Ask learners to share their project on Scratch and paste its public project URL as their answer. Save the question.
+4. When reviewing a submitted project in an individual attempt or **Grade by question**, select **Preview Scratch project** to load the interactive preview, or **Open in Scratch** to open the original project.
+5. Grade the answer manually using the usual score and feedback controls.
+
+The in-page preview requires both **Allow insertion of widgets** (`editor.enabled_insertHtml`) and **Allow iframes in HTML Editor** (`editor.enable_iframe_inclusion`) in [Editor Settings](../../admin-guide/platform-settings/editor-settings.md). If embedding is disabled, the link to Scratch remains available. Projects must be publicly accessible, and the browser must be able to reach Scratch. Chamilo stores the submitted link; it does not host the Scratch project or automatically grade its behavior.
 
 ### Removing several questions from an exercise
 

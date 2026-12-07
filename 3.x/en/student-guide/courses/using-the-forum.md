@@ -25,9 +25,19 @@ Threads can be shown **flat**, **threaded**, or **nested**, depending on the for
 
 Some courses ask you to contribute your own answer before seeing the other participants' responses. In this mode, the first post in a topic remains visible and Chamilo displays **Post your contribution to see the replies of the other participants.** Once you post your contribution, the other replies become available. If the forum is moderated, your contribution may still need a teacher's approval before it appears to others.
 
-Your teacher may also enable a **Participation: X of Y posts** progress bar. This tracks how many messages you have posted in that topic toward a target, including posts awaiting approval. Reaching the target is not a prerequisite for viewing other replies: one contribution is enough to unlock them when that rule applies.
+Your teacher may also enable a **Participation: X of Y posts** progress bar. This tracks how many messages you have posted in that topic toward a target, including posts awaiting approval. Reaching the target is not a prerequisite for viewing other replies: one contribution is enough to unlock them in an ordinary participation-gated forum.
 
 A topic may show its forum category's title and description above the posts. Select **Read more** to expand a shortened description.
+
+## Question and answer forums (Chamilo 3.1)
+
+A question and answer forum uses a different rule from the participation setting above. Your teacher starts a topic with a question, and you reply to that question rather than creating your own topic.
+
+1. Read the question and post your own answer. You can see your own contribution, but not the other learners' replies yet.
+2. Chamilo shows when the other replies will become available: 30 minutes after your first answer to that topic.
+3. If your teacher permits editing and the forum is still open, you can revise your own answer during that interval. Once the interval ends, use **Refresh** to read the other available replies. You can no longer edit your posts. You cannot delete your own answers in this mode.
+
+Posting again does not restart the waiting period. Moderation and the forum's closing date still apply.
 
 ## Staying Notified
 
@@ -36,6 +46,10 @@ Look for a **Notify me** toggle on a forum or on an individual topic to subscrib
 ## Group and Scored Forums
 
 A forum may be tied to a specific course **group** rather than the whole course — if so, only that group's members (or, depending on configuration, any course member) can read and post in it. Some threads are also **graded**: your teacher sets a maximum score for participation in that thread, which can count toward your course grade. A small number of threads may even be **peer-scored**, where your score depends partly on ratings from at least two other learners.
+
+## When the Forum tool is unavailable (Chamilo 3.1)
+
+Your platform administrator may restrict access to the Forum tool for a course based on administrator-managed information in your user account. If you cannot see or open the forum although you are enrolled, contact your teacher or platform administrator. You cannot change those access-control fields yourself. Ordinary course permissions and group restrictions still apply.
 
 ## Tips
 

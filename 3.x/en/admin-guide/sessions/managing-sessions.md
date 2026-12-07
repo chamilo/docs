@@ -66,6 +66,10 @@ The list shows sent counts and **Needs review** for enrollment-relative deliveri
 
 For automatic processing, schedule the existing [scheduled announcements command](../platform-settings/crons-settings.md#scheduled-announcements).
 
+## Recurring Training Follow-ups
+
+Administrators can configure recurring plain-text reminders for eligible learners in sessions, based on incomplete learning paths or missing issued certificates. This portal-level job is disabled by default and must be scheduled separately from announcements. See [Recurring Training Follow-up Emails](../platform-settings/crons-settings.md#recurring-training-follow-up-emails) for settings, template placeholders and safe preview commands.
+
 ## Enrolling Users
 
 ![The session enrollment interface for adding individual users, classes, or importing via CSV](../../.gitbook/assets/admin-session-enrollment.png)

@@ -27,6 +27,7 @@ Content-Type: application/json
   "firstname": "Jane",
   "lastname": "Doe",
   "password": "S3cret!pass",
+  "officialCode": "HR-000123",
   "sendEmail": true,
   "extraFields": { "my_user_field": "value" }
 }
@@ -38,6 +39,7 @@ Content-Type: application/json
 | `email` | Yes | A valid e-mail address. Several accounts may share the same address, unless `checkEmailDuplicates` is `true`. |
 | `firstname`, `lastname` | No | First and last name. |
 | `password` | No | Initial password. When it is empty and `sendEmail` is `true`, the e-mail contains a link to set a password instead. |
+| `officialCode` | No | The official code of the user (for example a staff or student number from your HR or school system), 40 characters at most. |
 | `locale` | No | Interface language, e.g. `fr_FR`. Defaults to the platform language. |
 | `timezone` | No | Defaults to the platform timezone. |
 | `status` | No | `5` (learner) by default; `1` for a teacher. |
@@ -63,7 +65,21 @@ When the **Login is email** setting is enabled, the username is the e-mail addre
 | `403` | | The caller is neither an administrator nor a session administrator |
 | `409` | `{"error": "username_already_exists"}` | The username is already used |
 | `409` | `{"error": "email_already_exists"}` | `checkEmailDuplicates` is `true` and the e-mail address is already used |
-| `422` | | Missing `username` or `email`, or invalid e-mail address |
+| `422` | | Missing `username` or `email`, invalid e-mail address, or `officialCode` longer than 40 characters |
+
+## Changing the official code later
+
+The official code is returned in the `officialCode` field of `GET /api/users/{id}`. An administrator changes it with:
+
+```http
+PATCH /api/users/42
+Authorization: Bearer <token>
+Content-Type: application/merge-patch+json
+
+{"officialCode": "HR-000456"}
+```
+
+`POST /api/users` accepts the same field when an administrator creates a user directly. Only administrators can write it: users editing their own account through the API keep the official code they were given, because it often identifies them in imports and single sign-on. A code longer than 40 characters is refused with `422`.
 
 ## Implementation
 
