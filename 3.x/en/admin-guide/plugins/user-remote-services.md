@@ -18,10 +18,13 @@ Open the plugin's administration page from the **Plugins** block of the administ
 
 1. Under **Add remote service**, enter the **Service title**: the label of the menu entry.
 2. Enter the **Service web site location (URL)**, which must start with `http://` or `https://`.
-3. Under **Roles**, check the roles that may see the service. Leave every role unchecked to show it to all logged-in users.
-4. Click **Add service to menu bar**.
+3. Under **Icon**, click the icon shown before the title in the menu. The globe is selected by default.
+4. Under **Roles**, check the roles that may see the service. Leave every role unchecked to show it to all logged-in users.
+5. Click **Add service to menu bar**.
 
-The **Current services** table lists each service with its roles, or **All users** when it has none.
+The **Current services** table lists each service with its icon and its roles, or **All users** when it has none.
+
+To change the icon of a service, click **Change icon** in its row, click another icon, then click **Save icon**. The icons come from a fixed list; a service added before this option existed keeps the globe until you change it.
 
 ## Choosing Who Sees a Service
 
