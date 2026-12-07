@@ -9,6 +9,12 @@ Not every Chamilo platform allows visitors to sign themselves up — a school or
 * Ask your institution or platform administrator to create an account for you, or
 * Ask your teacher for a **course invitation** — a one-time link sent to your e-mail address that lets you register directly, even on a platform where general registration is closed, and immediately subscribes you to that teacher's course once you finish. See [What the Invited Person Sees](../../teacher-guide/assessing-learners/subscribing-users.md#what-the-invited-person-sees) for how this looks from your side.
 
+## Where the Form Lives
+
+The registration form is served at **`/register`** on your platform (for example `https://your-platform.example/register`). The **Sign up** button on the login page leads there. Older links keep working: `/registration` and `main/auth/registration.php` (including links in invitation e-mails and direct course links) both redirect to `/register` and keep their parameters, so a course invitation link still pre-fills and locks the invited e-mail address.
+
+A visitor who is already signed in and follows a registration link for a course is sent straight to that course instead of seeing the form.
+
 ## Filling In the Registration Form
 
 If self-registration is enabled, click **Sign up** on the login page. The form asks for some combination of the following, depending on what your administrator has configured:
@@ -16,7 +22,8 @@ If self-registration is enabled, click **Sign up** on the login page. The form a
 * E-mail address and/or username
 * First and last name
 * Password (with a strength indicator as you type)
-* Phone number, language, official code, or date of birth
+* Phone number, language, official code, date of birth, or address
+* For some platforms, rich-text profile sections (competences, diplomas, what you can teach, personal open area)
 * Additional profile fields specific to your platform
 
 You don't need to worry if your form looks different from this list — administrators can show, hide, or require individual fields.
