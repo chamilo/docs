@@ -296,6 +296,7 @@
     * [Session Duplication](developer-guide/api/session-duplication.md)
     * [Session Promotion](developer-guide/api/session-promotion.md)
     * [Session Student Enrollment](developer-guide/api/session-students.md)
+    * [Session Coaches](developer-guide/api/session-coaches.md)
     * [Class Subscriptions](developer-guide/api/class-subscriptions.md)
     * [Course Administration](developer-guide/api/course-administration.md)
     * [Course Copy](developer-guide/api/course-copy.md)
