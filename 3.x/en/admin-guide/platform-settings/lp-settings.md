@@ -32,6 +32,8 @@ Normally, all .htaccess files are filtered and removed when importing content in
 
 Enable to copy the directory structure of SCORM packages when restoring a course (from the course maintenance tool).
 
+When this setting is disabled, the SCORM learning paths of a course backup or course copy are not created, since they could not be played without their package. See [Course Import and Export](../courses/course-import-export.md#scorm-learning-paths).
+
 *Default: `false`*
 
 
