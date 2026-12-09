@@ -40,6 +40,16 @@ The rich-text editor (TinyMCE) provides word-processor-like features including:
 * Links to other resources
 * HTML source editing for advanced users
 
+### Saving in fullscreen mode (Chamilo 3.1)
+
+When creating or editing an HTML document, enter fullscreen mode using the fullscreen button in the TinyMCE toolbar. The editor displays a **Save** button while in fullscreen mode. Enter the document title and complete any required fields before entering fullscreen, then use this button to save without first returning to the normal view. Outside fullscreen, use the document form's regular **Save** button.
+
+### Interactive image maps (Chamilo 3.1)
+
+If the administrator has enabled image maps, insert an image in the HTML document, select it and click **Image map** in the editor toolbar. In the image map editor, define a rectangular, circular or polygonal area, enter its destination URL and alternative text, and save the area. Repeat for any additional areas. Save the image map and then save the document itself.
+
+Use a preview or the learner view to check the links. The clickable areas scale with the displayed image. When image map authoring is disabled, existing image maps are retained; the authoring button is no longer available.
+
 ### Interactive GeoGebra materials
 
 To include an interactive graph or geometry activity in a web page, use the **GeoGebra** toolbar button when available. See [Interactive GeoGebra materials](math-formulas.md#interactive-geogebra-materials-chamilo-31) for the supported URL format, configuration and insertion steps.
