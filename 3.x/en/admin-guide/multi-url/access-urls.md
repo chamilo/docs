@@ -41,6 +41,8 @@ Multi-URL must be enabled in the Chamilo configuration (typically in the environ
 * **Courses** — Assign courses to specific access URLs
 * **Sessions** — Assign sessions to specific access URLs
 
+A user created from **Administration > Users > Add a user**, or with **Create new user** on the session admin registration page, gets access to the URL they were created on. If users log in through the **login-only URL**, enable **Give new users access to the login-only URL** (`registration.on_user_creation_automatically_add_access_to_login_only_url`, in **Administration > Settings > Registration**, off by default). New users created from those two pages then also get access to the login-only URL, with the same authentication method they have on their own URL, so they can log in there.
+
 ### Per-URL Settings
 
 Each access URL can have its own:
