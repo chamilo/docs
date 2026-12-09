@@ -80,6 +80,8 @@ Activate the button to insert Google maps. Activation is not fully realized if n
 
 Activate the button to insert Image maps. This allows you to associate URLs to areas of an image, creating hotspots.
 
+In Chamilo 3.1, the TinyMCE **Image map** button opens an editor for rectangular, circular and polygonal hotspots. Disabling this setting hides the authoring tool without removing existing image maps from saved content. See [Interactive image maps](../../teacher-guide/adding-content/documents.md#interactive-image-maps-chamilo-31) for authoring instructions.
+
 ### `enabled_insertHtml`
 
 **Allow insertion of widgets**
