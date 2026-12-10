@@ -93,6 +93,8 @@ This is separate from group privacy, question and answer forums and participatio
 
 When learners open a forum discussion **from a Learning Path step**, its replies are displayed **newest first**. In the threaded and nested views, the opening post stays at the top and the latest replies come right under it, each reply followed by its own replies, also newest first — so learners see their reply right after posting it. A post without parent in the thread is shown as a reply to the opening post. Ordinary forum navigation outside the learning path retains its normal ordering. The forum page hides redundant **Back to threads** and **Back to learning path** actions in this embedded context; learners should use the learning path player's navigation to move to another step.
 
+A learning path of the base course used in a session can open threads of the base course. Learners of the session can only read them when the administrator enables **Show the base course forum threads in sessions** (`share_forums_in_sessions`, see [Forums Settings](../../admin-guide/platform-settings/forum-settings.md)). Their replies are then only seen in their session, and you manage these threads from the base course only.
+
 If learners open the same discussion from the regular **Forums** tool, they use the normal forum navigation and chronological post order. This contextual behavior was corrected in [PR #9163](https://github.com/chamilo/chamilo-lms/pull/9163).
 
 ## Notifications

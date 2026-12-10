@@ -2,7 +2,7 @@
 
 Behaviour of the course **Forums** tool.
 
-Access these settings under **Administration > Configuration settings > Forums**. This category contains **16 settings**, listed below with the title and comment shipped in the platform's settings fixtures (`SettingsCurrentFixtures.php`).
+Access these settings under **Administration > Configuration settings > Forums**. This category contains **17 settings**, listed below with the title and comment shipped in the platform's settings fixtures (`SettingsCurrentFixtures.php`).
 
 > The variable name in code is shown in monospace. Use it when scripting via the API or when you need to change those settings at a global level by editing [`config/settings_override.yaml`](https://github.com/chamilo/chamilo-lms/wiki/Configurations#configsettings_overridesyaml).
 
@@ -83,6 +83,25 @@ Set the course ID (numerical) of a course reserverd to use as a global forum. Th
 **Hide forum post review language**
 
 Hide the possibility to assign a language to a forum post review.
+
+*Default: `false`*
+
+### `share_forums_in_sessions`
+
+**Show the base course forum threads in sessions**
+
+Inside a session, also show the threads of the base course forums and the messages posted in them from the base course. Learners can reply to them: a reply posted from a session is only seen in that session. Those threads can only be edited, deleted, locked, moved or graded from the base course.
+
+Without this setting, a thread only shows in the context it was created in: the base course, or one session. Enable it when a learning path of the base course, used in sessions, contains steps that open threads of the base course: without it, learners of a session get an error on those steps.
+
+With the setting enabled, from a session:
+
+* The thread list shows the threads of the base course and the threads of the session, never those of other sessions.
+* A thread of the base course shows its messages posted from the base course, and the messages posted from the current session. The base course and the other sessions do not see the replies of a session, and the reply count and last message of a thread only count the messages seen in the current context.
+* Learners reply to the threads of the base course and subscribe to their notifications. Only the members of the session are notified of a reply posted from the session.
+* Session coaches moderate the messages posted from their session (hide, approve, reject, move, edit, delete) but not those of the base course, which they do not see while hidden. The threads of the base course themselves are only managed from the base course.
+
+This replaces the course setting **Share forums in sessions** of Chamilo 1.11, which also showed the threads and replies of every other session.
 
 *Default: `false`*
 
