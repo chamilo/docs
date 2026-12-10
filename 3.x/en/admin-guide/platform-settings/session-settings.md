@@ -124,7 +124,11 @@ When this option is not enabled (default), session administrators can only see t
 
 **Allow session-to-session copy for teachers**
 
-Enable this option to let teachers copy their content from one course in a session to a course in another session. By default, this option is only available to platform administrators.
+Enable this option to let session coaches copy the content of a course in a session to the same course in another session.
+
+The coach opens the course inside the session and selects **Course maintenance** in the course tools menu. The **Copy from course in session to another session** tab lists the other sessions that contain this course and that the coach coaches, as general coach of the session or as coach of this course. Only the items of the session are copied.
+
+When this option is disabled, coaches do not see **Course maintenance**, and only platform administrators can copy content between sessions.
 
 *Default: `false`*
 
