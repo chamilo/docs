@@ -182,3 +182,21 @@ Remove the option 'never expires' when creating/editing a user account.
 *Default: `false`*
 
 
+
+### `user_temp_password` **v3**
+
+**Temporary passwords**
+
+When enabled, the **Register student** page of the session admin dashboard shows a **Temporary password** column with a **Generate** button that creates a temporary password for a learner: an 8-character code that the learner uses once, with their username, instead of their usual password. Logins made with a code are listed in **Security > Login attempts**.
+
+*Default: `false`*
+
+See [Session Admin Dashboard](../sessions/session-admin-dashboard.md#giving-a-learner-a-temporary-password) for how it works.
+
+### `user_temp_password_limit` **v3**
+
+**Temporary password lifetime (seconds)**
+
+The number of seconds a temporary password (`user_temp_password`) can be used after it is generated. Empty or 0 means 1800 seconds (30 minutes).
+
+*Default: `1800`*

@@ -17,6 +17,7 @@ From the administration panel, click **Security > Login attempts**.
 * **Attempts by hour (last 7 days)** — Time-of-day distribution, useful for spotting automated/scripted attempts
 * **Unique IPs per day (last 30 days)** — How many distinct IPs attempted logins each day
 * **Failed login attempts table** — Every failed attempt, with date, IP address, and username tried
+* **Logins with a temporary password** — The last 100 logins made with a temporary password given from the session admin dashboard instead of the user's own password, with date, IP address and username (see [Session Admin Dashboard](../sessions/session-admin-dashboard.md#giving-a-learner-a-temporary-password)). The username, IP and date filters do not apply to this table.
 
 Use the **Username**, **IP**, and date-range fields above the charts to filter the report.
 
