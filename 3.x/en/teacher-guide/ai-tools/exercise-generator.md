@@ -18,7 +18,7 @@ Look for the **AI Generator** button or section within the exercise creation int
 The generator offers two modes, available as tabs:
 
 * **Test from topic** — Generate questions from a textual topic description
-* **Test from document** — Generate questions from a course document (only available when a document-capable provider is configured). When this mode is used, the topic field becomes optional and is treated as an extra hint.
+* **Test from document** — Generate questions from one document of the course (a PDF or a plain text file). When this mode is used, the topic field becomes optional and is treated as an extra hint. See [Generating questions from a PDF](#generating-questions-from-a-pdf).
 
 1. Open the AI Generator form within an exercise and pick the mode
 2. Configure the generation parameters:
@@ -29,6 +29,21 @@ The generator offers two modes, available as tabs:
    * **AI provider** — Select which AI provider to use (only shown when more than one is configured)
 3. Click **Generate**
 4. The AI produces a set of questions with answer options and correct answers marked. When AI disclosure is enabled, generated questions are prefixed with **\[AI-assisted\]**.
+
+## Generating questions from a PDF
+
+In the **Test from document** tab, select one of the PDF or text documents of the course, then generate the questions as usual. The questions are based only on the content of that document.
+
+Depending on the AI provider configured by your administrator, the PDF is handled in one of two ways:
+
+* If the provider can read PDF files itself, the whole file is sent to it.
+* Otherwise, Chamilo reads the text of the PDF on the server and sends only that text to the provider, exactly as it does for a text file. In this case:
+  * only the first 50 pages are read, and only the first 20,000 characters of text are used, so for a long document, select a shorter extract;
+  * a **scanned PDF** (pages that are pictures of text) contains no text to read: you get the message "No text could be found in this PDF". Use a PDF exported from a word processor, or run it through an OCR tool first;
+  * an **encrypted or protected PDF** cannot be read: you get the message "This PDF is encrypted or protected". Save an unprotected copy and upload that one;
+  * the documents of a session are only offered when you are working in that session.
+
+If the **Test from document** tab does not appear, ask your administrator to check that the PDF text reader (the `pdftotext` tool, from the poppler-utils package) is installed on the server.
 
 ## Reviewing and Editing
 
