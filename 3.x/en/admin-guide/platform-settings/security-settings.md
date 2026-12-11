@@ -248,6 +248,16 @@ Enables the Chamilo MCP endpoint and the personal MCP API key interface. When di
 
 *Default: `false`*
 
+### `open_badges3_self_service` **v3.1**
+
+**Allow learners to request Open Badges 3.0**
+
+Allow learners to request signed credentials for their own eligible acquired skills. Set to `true` (Yes) on each portal that opts in. Secondary portals must have their own enabled setting and the main portal must permit local changes. The periodic signing command provisions new opted-in issuers and processes requests; changing this setting alone does not start a scheduled task. Disabling it blocks learner issuance but does not revoke existing credentials or stop maintenance of existing managed issuers.
+
+See [Open Badges 3.0](../skills/open-badges-3.md) for signing keys, cron configuration and troubleshooting.
+
+*Default: `false`*
+
 ### `password_requirements`
 
 **Minimal password syntax requirements**
