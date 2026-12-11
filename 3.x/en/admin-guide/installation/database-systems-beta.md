@@ -15,7 +15,7 @@ Chamilo is developed and supported on MySQL and MariaDB. The installation wizard
 In step 4 of the wizard (Database settings), pick the system in the **Database system** list.
 
 * **MySQL / MariaDB**: host, port, user, password and database name, as before.
-* **SQLite (beta)**: no server. Give the path of the database file, relative to the Chamilo directory. It must be inside the `var/` directory (an absolute path is accepted if it is inside `var/` too; default `var/data/chamilo.sqlite`), is created if it does not exist, and must not already contain an installed Chamilo. The web server must be able to write in that directory.
+* **SQLite (beta)**: no server. Give the path of the database file, relative to the Chamilo directory. It must be inside the `var/` directory (an absolute path is accepted if it is inside `var/` too; default `var/data/chamilo.sqlite`), is created if it does not exist, and must not already contain an installed Chamilo. The web server must be able to write in that directory. Move the file out of the project after installing: see [Hardening the SQLite file](#hardening-the-sqlite-file).
 * **PostgreSQL (beta)**: host, port (default 5432), user, password and database name. The database is created when the user has the `CREATEDB` privilege; otherwise create it beforehand and enter its name. The `citext` extension must be available (see [Case-insensitive text](#case-insensitive-text-postgresql-and-sqlite)).
 
 Changing the system to PostgreSQL switches the port from 3306 to 5432 (and back) if you had not changed it. Press **Check database connection**. A missing PHP extension is reported there, with the package to install; restart the web server after installing it. The requirements step (step 2) also lists the SQLite and PostgreSQL extensions, as warnings only.
@@ -54,6 +54,37 @@ MySQL and MariaDB compare text with the `utf8mb4_unicode_ci` collation: `Admin` 
 * **SQLite:** the same columns are declared `COLLATE NOCASE`, so equality and unique indexes ignore the case. This only covers the ASCII letters (`A-Z`): `É` and `é` remain different, and so are the `LIKE` comparisons of SQLite on non-ASCII text.
 * **Accents:** `utf8mb4_unicode_ci` also ignores accents (`e` equals `é`, `José` is found with `jose`). `citext` and `NOCASE` do **not**: only the case is ignored. A search for `jose` does not find `José` on PostgreSQL or SQLite. (The `unaccent` extension of PostgreSQL could be added later; it is not used.)
 * Nothing changes on MySQL/MariaDB: the generated schema is identical.
+
+## Hardening the SQLite file
+
+The wizard only accepts a database file inside the `var/` directory (default `var/data/chamilo.sqlite`). This is deliberate: the wizard runs without authentication, so it must not be able to create a file anywhere on the server. The file is not served over HTTP (the web root is `public/`), but `var/` is the directory the web server may write to, and the database holds everything, including the password hashes. After installing, move it to a directory of its own outside the Chamilo directory:
+
+1. Create the directory and give it to the web server user only. SQLite needs write access to the *directory*, not only to the file, because it creates temporary journal files (`-journal`, `-wal`, `-shm`) next to the database:
+
+   ```bash
+   sudo mkdir -p /var/lib/chamilo
+   sudo chown www-data:www-data /var/lib/chamilo
+   sudo chmod 700 /var/lib/chamilo
+   ```
+
+   Replace `www-data` with the user your web server or PHP-FPM pool runs as.
+2. Stop the web server, so that nobody writes to the database during the move, then move the file and every file next to it:
+
+   ```bash
+   sudo mv /var/www/chamilo/var/data/chamilo.sqlite* /var/lib/chamilo/
+   sudo chmod 600 /var/lib/chamilo/chamilo.sqlite
+   ```
+3. Edit the `DATABASE_URL` line of `.env` (or wherever you set it: `SetEnv` in the virtual host, a PHP-FPM `env[]` or a systemd unit) to use the absolute path. The URL starts with `sqlite:///` followed by the path, which begins with its own slash, hence four slashes:
+
+   ```
+   DATABASE_URL='sqlite:////var/lib/chamilo/chamilo.sqlite'
+   ```
+4. Clear the application cache and restart the web server. If PHP uses `open_basedir`, add the new directory to it.
+5. Check that the platform works, then make sure no copy of the database remains in `var/data/`.
+
+Back the file up as carefully as a database dump. Copy it while the web server is stopped, or use `sqlite3 chamilo.sqlite ".backup backup.sqlite"`: a plain copy of a database that is being written to can be inconsistent.
+
+The same advice is in the security hardening guide shipped with Chamilo (`public/documentation/security.html`, section "Placing the SQLite database file (beta)").
 
 ## Plugins
 
