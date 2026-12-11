@@ -221,3 +221,13 @@ php bin/console app:send-training-follow-ups --portal=PORTAL_ID --send
 | `--send` | Send eligible reminders if explicitly enabled for the portal |
 
 The command reports checked, due, sent, failed and skipped counts. Delivery attempts are tracked per portal and course-session enrollment to prevent repeated delivery within the interval. Failed deliveries are eligible again after the interval; unresolved delivery claims are not automatically retried because the mail transport may already have accepted them. Investigate logs and unresolved claims before rerunning. A sent status does not guarantee delivery to the mailbox.
+
+## Open Badges 3.0 signing and maintenance
+
+The `security.open_badges3_self_service` setting allows learners to request signed badges and opts a portal into automatic issuer provisioning. Schedule the following Symfony command under the dedicated signing operator account, once per installation:
+
+```bash
+php bin/console chamilo:open-badges3:work --apply
+```
+
+A one-minute interval is recommended. The command provisions new opted-in issuers, reuses their private keys, processes pending operations and refreshes signed revocation status lists. It is not a setting in the Cron Jobs category and is not started automatically by Chamilo. See [Open Badges 3.0](../skills/open-badges-3.md#configure-the-scheduled-command-cron) for the complete crontab example, permissions, backups and existing issuer adoption.

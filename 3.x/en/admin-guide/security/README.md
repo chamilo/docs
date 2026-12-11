@@ -19,6 +19,10 @@ From the administration panel, the **Security** block appears alongside the othe
 * **[File Integrity](file-integrity.md)** *(new in Chamilo 3.0)* — Detect unexpected additions, modifications, deletions, or permission changes in the installed files
 * **[Antivirus Upload Scanning](antivirus-upload-scanning.md)** *(new in Chamilo 3.1)* — Review clean scans, detections and scan errors, with status filtering and CSV export
 
+## Open Badges 3.0
+
+The **Open Badges 3.0** link opens issuer management, credential issuance and revocation history for the current portal. See [Open Badges 3.0](../skills/open-badges-3.md) for the setting, digital signing keys and scheduled command.
+
 ## Additional Confidential Reporting Workflow
 
 [Confidential Reporting](confidential-reporting.md) is an optional, permission-controlled reporting and investigation feature. It is separate from the administrator monitoring tools listed above.

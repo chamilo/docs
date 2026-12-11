@@ -187,6 +187,7 @@
     * [Skills Ranking](admin-guide/skills/skills-ranking.md)
     * [Skills and Assessments](admin-guide/skills/skills-assessments.md)
     * [Open Badges 2.0](admin-guide/skills/open-badges-2.md)
+    * [Open Badges 3.0](admin-guide/skills/open-badges-3.md)
   * [System](admin-guide/system/README.md)
     * [System Tools](admin-guide/system/system-tools.md)
     * [Configuration Diagnostics Export](admin-guide/system/configuration-diagnostics.md)
