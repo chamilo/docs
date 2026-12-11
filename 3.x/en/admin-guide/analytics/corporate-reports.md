@@ -32,4 +32,4 @@ Use the **Start date** and **End date** filters to choose the weeks shown; only 
 
 ## Special Exports
 
-**Analytics > Special exports** is a bulk-export tool, not a report: it zips up course documents platform-wide, or for a selected subset of courses (including their session-specific documents). This is a heavy operation on a platform with a lot of course content — it's best run outside peak hours.
+**Analytics > Special exports** is a bulk-export tool, not a report: it zips up course documents platform-wide, or for a selected subset of courses (including their session-specific documents). This is a heavy operation on a platform with a lot of course content — it's best run outside peak hours. See [Special Exports](special-exports.md) for the full description.

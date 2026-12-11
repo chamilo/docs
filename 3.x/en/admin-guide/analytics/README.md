@@ -14,6 +14,7 @@ From the administration panel, the **Analytics** block appears alongside the oth
 * **[Reports Catalog](reports-catalog.md)** — Browse every registered report, who can access it, and why
 * **[Learning Analytics](learning-analytics.md)** — The classic tracking dashboard: user, course, and session drill-downs with time-spent and score averages
 * **[Corporate Reports](corporate-reports.md)** — Quarterly summaries, teacher time tracking, and HR-oriented course/user reporting
+* **[Special Exports](special-exports.md)** — One zip file with the documents of your courses and sessions
 * **[Tickets](tickets.md)** — Jump straight to the support ticket list
 
 ## Who Can Access It
