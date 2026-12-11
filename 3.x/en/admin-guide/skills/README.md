@@ -16,6 +16,8 @@ From the administration panel, the **Skills** block appears alongside the other 
 * **[Skills Wheel](skills-wheel.md)** — A zoomable visual map of the whole skill tree
 * **[Skills Ranking](skills-ranking.md)** — A leaderboard of users by skills acquired
 * **[Skills and Assessments](skills-assessments.md)** — Link gradebook categories to the skills they award
+* **[Open Badges 2.0](open-badges-2.md)** — Configure hosted badge assertions and verification
+* **[Open Badges 3.0](open-badges-3.md)** — Configure digital signatures, learner issuance and scheduled processing
 
 ## Related Settings
 
