@@ -7,7 +7,7 @@ Kysymysvaihtoehtojen arviointi <img src="/.gitbook/assets/icons/mdi-calculator-v
 Kun ominaisuus on käytössä, kurssin **Kokeet**-työkalun luettelossa kunkin kokeen viereen ilmestyy ylimääräinen kuvake. Sitä napsauttamalla avautuu pieni lomake, jossa valitaan yksi seuraavista:
 
 * **Ei kaavaa** — Chamilon normaali pisteytys (oletus)
-* **Laske kysymysten pisteet uudelleen** — Jakaa vaihtoehtojen painotukset uudelleen ilman rangaistusta
+* **Laske kysymysten pisteet uudelleen** — Sama tulos kuin **Ei kaavaa**: Chamilon normaali pisteytys ilman rangaistusta. Kysymysten ja vastausten pisteitä ei lasketa uudelleen
 * **Onnistumiset − Epäonnistumiset**
 * **Onnistumiset − Epäonnistumiset / 2**
 * **Onnistumiset − Epäonnistumiset / 3**

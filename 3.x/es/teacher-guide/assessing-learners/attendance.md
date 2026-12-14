@@ -61,6 +61,6 @@ Las asistencias tienen algunas funciones ampliadas que no son visibles de inmedi
 
 ## Consejos
 
-* **Vincular con el progreso del curso** — Utilice los datos de asistencia junto con la herramienta Progreso del curso para correlacionar la presencia con la cobertura de los temas
+* **Vincular con la programación didáctica** — Utilice los datos de asistencia junto con la herramienta Programación didáctica para correlacionar la presencia con la cobertura de los temas
 * **Exportar datos** — Exporte la hoja de asistencia para los registros administrativos
 * **Establecer expectativas** — Si la asistencia es obligatoria, comunique la política con claridad en la introducción del curso o en los anuncios

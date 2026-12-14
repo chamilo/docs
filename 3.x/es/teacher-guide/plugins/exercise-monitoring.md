@@ -8,7 +8,7 @@ Abra la configuración de la prueba y marque la opción **Supervisión de ejerci
 
 ## Revisar las capturas
 
-[inferred] Las fotografías capturadas se revisan a través de la pantalla de informes añadida por el complemento **[Exercise Focused](exercise-focused.md)**, junto al cual se desarrolló este complemento — si su plataforma solo tiene habilitada la Supervisión de ejercicios y no Exercise Focused, consulte a su administrador cómo deben revisarse las fotografías capturadas en su instalación.
+[inferred] Las fotografías capturadas se revisan a través de la pantalla de informes añadida por el complemento **[Enfoque en el Ejercicio](exercise-focused.md)**, junto al cual se desarrolló este complemento — si su plataforma solo tiene habilitada la Supervisión de ejercicios y no Enfoque en el Ejercicio, consulte a su administrador cómo deben revisarse las fotografías capturadas en su instalación.
 
 ## Aspectos que debe conocer
 

@@ -7,7 +7,7 @@ Evaluatie van vraagopties <img src="../../.gitbook/assets/icons/mdi-calculator-v
 Zodra de functie is ingeschakeld, verschijnt er een extra pictogram naast elke toets in de lijst van het hulpmiddel **Toetsen** van de cursus. Als u erop klikt, opent een klein formulier waarin u een van de volgende opties kiest:
 
 * **Geen formule** — normale scoring van Chamilo (standaard)
-* **Vraagscores herberekenen** — herverdeelt de weging van opties zonder strafpunten
+* **Vraagscores herberekenen** — zelfde resultaat als **Geen formule**: normale scoring van Chamilo, zonder strafpunten. De scores van vragen en antwoorden worden niet herberekend
 * **Successen − Mislukkingen**
 * **Successen − Mislukkingen / 2**
 * **Successen − Mislukkingen / 3**

@@ -7,7 +7,7 @@ Evaluasi Opsi Pertanyaan <img src="/.gitbook/assets/icons/mdi-calculator-variant
 Setelah diaktifkan, ikon tambahan muncul di samping setiap tes dalam daftar alat **Tes** kursus. Mengkliknya membuka formulir kecil tempat Anda memilih salah satu dari:
 
 * **Tanpa rumus** — penskoran normal Chamilo (bawaan)
-* **Hitung ulang skor pertanyaan** — Mendistribusikan ulang bobot opsi tanpa penalti
+* **Hitung ulang skor pertanyaan** — Hasilnya sama dengan **Tanpa rumus**: penskoran normal Chamilo tanpa penalti. Skor pertanyaan dan jawaban tidak dihitung ulang
 * **Keberhasilan − Kegagalan**
 * **Keberhasilan − Kegagalan / 2**
 * **Keberhasilan − Kegagalan / 3**

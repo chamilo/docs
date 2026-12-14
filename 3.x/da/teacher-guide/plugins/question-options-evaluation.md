@@ -7,7 +7,7 @@ Evaluering af spørgsmålsindstillinger <img src="/.gitbook/assets/icons/mdi-cal
 Når funktionen er aktiveret, vises et ekstra ikon ved siden af hver test i kursets liste over **Tests**. Når du klikker på det, åbnes en lille formular, hvor du vælger én af:
 
 * **Ingen formel** — Chamilos normale scoring (standard)
-* **Genberegn spørgsmålsscores** — Omfordeler vægtning af indstillinger uden straf
+* **Genberegn spørgsmålsscores** — Samme resultat som **Ingen formel**: Chamilos normale scoring uden straf. Point for spørgsmål og svar genberegnes ikke
 * **Succeser − Fejl**
 * **Succeser − Fejl / 2**
 * **Succeser − Fejl / 3**
