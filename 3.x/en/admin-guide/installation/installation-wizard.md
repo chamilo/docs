@@ -80,6 +80,7 @@ These admin details will also be used by Chamilo to populate the support contact
 | Field | Description |
 |-------|-------------|
 | **Language** | The default interface language |
+| **Default timezone** | The time zone of the portal. It is preselected from the server's PHP `date.timezone` setting (if it is empty, the server's default time zone, usually UTC), and you can type to search the list. It also becomes the administrator's own time zone |
 | **Portal name** | The name of your platform (e.g., "My Organization LMS") |
 | **Company short name** | Your organization's abbreviated name |
 | **Company URL** | Your organization's website |
@@ -91,7 +92,7 @@ These admin details will also be used by Chamilo to populate the support contact
 
 The email settings section lets you configure the mail transport (SMTP, Amazon SES, Mailjet, etc.) and test email delivery. See [Email Configuration](email-configuration.md) for details.
 
-All these settings can be changed later from the administration panel.
+All these settings can be changed later from the administration panel. For the time zone, go to **Administration > Settings > Platform > Default timezone**.
 
 ## Step 6: Last Check Before Install
 
