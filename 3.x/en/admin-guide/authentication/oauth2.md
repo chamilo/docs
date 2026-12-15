@@ -141,6 +141,47 @@ php bin/console cache:clear && php bin/console cache:warmup
 
 Log out of Chamilo. The configured provider's button should appear on the login page. Test with a dedicated account before rolling out to all users.
 
+## Linking logins to existing accounts
+
+Chamilo links a provider login to a Chamilo account by the provider's permanent user id, not by the username or the e-mail. It stores that id in a user extra field:
+
+| Provider | Extra field | Provider id |
+|---|---|---|
+| Keycloak | `keycloak_id` | `sub` claim |
+| Facebook | `facebook_id` | Facebook user id |
+| Generic OAuth2 | `oauth2_id` | value at `responseResourceOwnerId` |
+| Azure / Entra ID | `azure_uid` | Entra object id |
+
+The first login of a new person creates the account (when provisioning is enabled) and stores the id.
+
+A login reaches an account that already exists only in one of these cases:
+
+* The account holds the same provider id.
+* The account is enrolled in that provider (Administration > Users > Edit > Authentication methods) and holds no provider id yet. The first login then stores the id.
+
+For the generic provider, `allow_existing_user_match_by_username: true` also links an account that is not enrolled, if it belongs to the current access URL, has no password login (`platform`) and no `oauth2_id`. The login then enrolls the account in the provider on that URL. Enable it only when the provider's usernames are trusted.
+
+For Facebook, the e-mail finds the account. An empty e-mail finds no account. If several accounts share the e-mail, only the one enrolled in Facebook is linked; if more than one is enrolled, the login fails.
+
+A login never adds a provider to an account that is not enrolled in it, nor an account to an access URL: on a multi-URL platform, the account must belong to the URL and be enrolled in the provider on that URL. If the username or e-mail of the login belongs to an account that cannot be linked, the login fails with "This account is not linked to this login method", and the account is not changed.
+
+If the username changes at the provider and the new username belongs to another account, the linked account keeps its current username.
+
+The same applies to LDAP logins: an existing account is never added to the current access URL.
+
+### Storing the ids of existing accounts
+
+To link accounts before their first login, export the ids from the provider and run:
+
+```bash
+php bin/console chamilo:oauth2:bind-subject-ids keycloak users.csv --dry-run
+php bin/console chamilo:oauth2:bind-subject-ids keycloak users.csv
+```
+
+The provider is `keycloak`, `facebook` or `generic`. The CSV file has no header and one `username,provider id` row per account. The command never changes an account that already holds another id, nor an id that already belongs to another account: it lists them for a manual decision.
+
+For Azure, use `php bin/console app:azure-backfill-user-uid`, which reads the directory through Microsoft Graph.
+
 ## Tips
 
 * Keep the standard login form enabled so administrators can always log in if OAuth2 has issues. If you set `force_redirect`, learn the `?skipForcedRedirect=1` URL instead: it is the only way back to that form.
