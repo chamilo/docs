@@ -1,6 +1,6 @@
 # Azure Entra ID
 
-Microsoft rebranded Azure Active Directory (Azure AD) as **Microsoft Entra ID** in 2023 — they're the same service, and Chamilo's code and configuration still refer to it as `azure`. This page covers the Azure-specific parts of the integration: app registration, group-based role mapping, certificate authentication, and the dedicated user/group sync commands. For the configuration keys shared by every provider (`enabled`, `title`, `allow_create_new_users`, and so on) and the general `authentication.yaml` structure, see [OAuth2](oauth2.md).
+Microsoft rebranded Azure Active Directory (Azure AD) as **Microsoft Entra ID** in 2023 — they're the same service, and Chamilo's code and configuration still refer to it as `azure`. This page covers the Azure-specific parts of the integration: app registration, group-based role mapping, certificate authentication, and the dedicated user/group sync commands. For the configuration keys shared by every provider (`enabled`, `title`, `force_as_login_method`, and so on) and the general `authentication.yaml` structure, see [OAuth2](oauth2.md).
 
 ## Registering Chamilo in Microsoft Entra ID
 
@@ -40,9 +40,11 @@ authentication:
         path_authorize: "/<tenant-id>/oauth2/v2.0/authorize"
         path_token: "/<tenant-id>/oauth2/v2.0/token"
         url_api: "https://graph.microsoft.com"
-        allow_create_new_users: true
-        allow_update_user_info: true
+        provisioning: true
+        update_users: true
 ```
+
+Azure does not read the shared `allow_create_new_users` and `allow_update_user_info` keys. It uses `provisioning` to create an account on the first login, and `update_users` to update the account data on each login.
 
 ### Multi-tenant vs. single-tenant
 
