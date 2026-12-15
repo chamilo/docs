@@ -214,6 +214,7 @@
     * [BuyCourses Public and Promotional Plans](admin-guide/plugins/buycourses-public-plans.md)
     * [User Remote Services](admin-guide/plugins/user-remote-services.md)
     * [CampusConnect](admin-guide/plugins/campusconnect.md)
+    * [Slack](admin-guide/plugins/slack.md)
   * [Health Check](admin-guide/health-check.md)
   * [Other Admin Blocks](admin-guide/other-admin-blocks/README.md)
     * [Chamilo.org Links](admin-guide/other-admin-blocks/chamilo-org-links.md)
