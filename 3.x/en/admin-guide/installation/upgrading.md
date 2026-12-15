@@ -341,6 +341,16 @@ The changes include:
 
 **After deploying code containing these fixes**, run a staging regression check: create and display formatted HTML content; save and resume a learning path; verify that learners can read only their own authorized exercise annotations; check permitted social and course links; and open representative CSV exports in a spreadsheet tool to confirm that user-controlled text is not interpreted as a formula. Include teacher, learner and administrator roles where relevant. Keep existing authentication, access controls and outbound-network restrictions in place. These checks help catch regressions but do not substitute for a security review.
 
+### Linking of SSO logins to existing accounts
+
+Chamilo 2.0.x, and Chamilo 3.0 up to 3.0.2, could link an OAuth2 login (Azure Entra ID, Keycloak, Facebook or generic OAuth2) to an existing Chamilo account by matching its email address or username. Users can often choose or change these details at the provider. Later 3.x versions bind each account to the provider's fixed user ID instead: an email or username sent by the provider only reaches an account that already uses that provider and is not bound yet.
+
+When you upgrade:
+
+1. Check your provider settings. Users must not be able to register themselves or edit their email address unless you intend it, and an Azure application must be single-tenant, with `tenant` set to your directory ID. See [OAuth2](../authentication/oauth2.md) and [Azure Entra ID](../authentication/azure-entra-id.md).
+2. Check that the email of each SSO user in Chamilo matches the one at the provider.
+3. Store the provider's user ID of existing accounts. For Keycloak, Facebook and generic OAuth2, export a CSV file with one `username,subject_id` row per account, without a header, and run `php bin/console chamilo:oauth2:bind-subject-ids <provider> <file>`. For Azure, run `php bin/console app:azure-backfill-user-uid`. Both commands accept `--dry-run`.
+
 ### Predictable passwords of SSO and SCIM users
 
 Before Chamilo 3.0.2, some accounts provisioned or updated by an external identity system had a fixed, publicly guessable password. Anyone who knew the username could sign in with the regular login form if the account kept the `platform` authentication source.
