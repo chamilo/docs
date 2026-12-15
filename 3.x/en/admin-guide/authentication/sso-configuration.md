@@ -43,6 +43,6 @@ Check the role mapping configuration for the provider. New users default to the 
 
 ### Users exist in the provider but cannot access Chamilo
 
-* If `allow_create_new_users` is false, the user must already have a Chamilo account whose email or username matches the provider's data.
+* If `allow_create_new_users` is false, the user must already have a Chamilo account. Once bound, Chamilo recognises it by the provider's fixed user ID. Before that, an email or username sent by the provider only reaches an account that already uses that provider as authentication source and is not bound to another ID yet. To bind existing accounts in bulk, see [Linking of SSO logins to existing accounts](../installation/upgrading.md#linking-of-sso-logins-to-existing-accounts).
 * Check that the user is not deactivated in Chamilo.
 * For Azure, review `existing_user_verification_order` to understand how Chamilo matches incoming users to existing accounts.

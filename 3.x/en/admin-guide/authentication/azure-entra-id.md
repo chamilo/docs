@@ -46,11 +46,7 @@ authentication:
 
 ### Multi-tenant vs. single-tenant
 
-The `tenant` value must match how the app registration's "supported account types" were set:
-
-* A specific tenant GUID — single-tenant, only that organization's accounts can sign in
-* `organizations` — any Entra ID tenant
-* `common` — any Entra ID tenant plus personal Microsoft accounts
+Register a **single-tenant** application and set `tenant` to your directory (tenant) GUID or domain, so that only your organization's accounts can sign in. Chamilo refuses logins when `tenant` is empty or set to `common`, `organizations` or `consumers`, which would let accounts from any Entra ID tenant, or personal Microsoft accounts, sign in.
 
 ## Required User Attributes
 
@@ -78,7 +74,7 @@ Set `existing_user_verification_order` to a comma-separated list of the digits `
 | `2` | Extra field `azure_id` == Entra `mailNickname` |
 | `3` | Extra field `azure_uid` == Entra object ID |
 
-Positions are tried in the order listed; the first active (not soft-deleted) match wins. An invalid or empty value defaults to `1,2,3`. If none of the configured positions match — which is always the case the very first time a given user logs in, since those extra fields are only populated *after* a successful login — Chamilo falls back to matching Chamilo's own `email` field against Entra `mail`, then `username` against `userPrincipalName`, regardless of what you configured.
+Positions are tried in the order listed; the first active (not soft-deleted) match wins. An invalid or empty value defaults to `1,2,3`. If none of the configured positions match — which is always the case the very first time a given user logs in, since those extra fields are only populated *after* a successful login — Chamilo falls back to matching Chamilo's own `email` field against Entra `mail`, then `username` against `userPrincipalName`, regardless of what you configured. These matches rely on your own tenant's directory, which is why a single tenant is required. Once an account is matched, its object ID is stored and is used from then on.
 
 ## Group-Based Role Mapping
 

@@ -143,5 +143,6 @@ Log out of Chamilo. The configured provider's button should appear on the login 
 
 ## Tips
 
+* Chamilo 3.0.2 and earlier could link SSO logins to existing accounts by email or username. If you upgraded, see [Linking of SSO logins to existing accounts](../installation/upgrading.md#linking-of-sso-logins-to-existing-accounts).
 * Keep the standard login form enabled so administrators can always log in if OAuth2 has issues. If you set `force_redirect`, learn the `?skipForcedRedirect=1` URL instead: it is the only way back to that form.
 * Role assignment defaults to student; use group mapping (Azure) to promote users to teacher or admin roles automatically — see [Azure Entra ID](azure-entra-id.md) for details on that and on matching incoming users to existing accounts.
