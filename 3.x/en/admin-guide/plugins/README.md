@@ -16,3 +16,4 @@ If a plugin you've activated doesn't show up here, that's expected — it means 
 * **[BuyCourses Payments and Recurring Services](buycourses.md)** — Configure payment gateways, renewals, service payment history and purchase-attempt reminders
 * **[User Remote Services](user-remote-services.md)** — Show external services in the sidebar menu, by role, with signed user links
 * **[CampusConnect](campusconnect.md)** — Pilot ECS course exchange, academic assignments and remote enrolment requests
+* **[Slack](slack.md)** — Send course announcements, assignments, forum posts, grades and reminders to a Slack workspace
