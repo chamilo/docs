@@ -43,6 +43,6 @@ Check the role mapping configuration for the provider. New users default to the 
 
 ### Users exist in the provider but cannot access Chamilo
 
-* If `allow_create_new_users` is false, the user must already have a Chamilo account whose email or username matches the provider's data.
+* If `allow_create_new_users` is false, the user must already have a Chamilo account whose email matches the verified email at the provider. See [Secure your identity provider setup](oauth2.md#secure-your-identity-provider-setup).
 * Check that the user is not deactivated in Chamilo.
 * For Azure, review `existing_user_verification_order` to understand how Chamilo matches incoming users to existing accounts.
