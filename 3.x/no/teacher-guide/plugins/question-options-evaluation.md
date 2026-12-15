@@ -7,7 +7,7 @@ Evaluering av spørsmålsalternativer <img src="/.gitbook/assets/icons/mdi-calcu
 Når funksjonen er aktivert, vises et ekstra ikon ved siden av hver test i kursets **Tester**-verktøyliste. Når du klikker på det, åpnes et lite skjema der du velger én av:
 
 * **Ingen formel** — Chamilos vanlige poengsetting (standard)
-* **Beregn spørsmålspoeng på nytt** — Omfordeler vekting av alternativer uten straff
+* **Beregn spørsmålspoeng på nytt** — Samme resultat som **Ingen formel**: Chamilos vanlige poengsetting uten straff. Poengene for spørsmål og svar beregnes ikke på nytt
 * **Riktige − Feil**
 * **Riktige − Feil / 2**
 * **Riktige − Feil / 3**

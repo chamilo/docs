@@ -7,7 +7,7 @@ Evaluación de opciones de pregunta <img src="../../.gitbook/assets/icons/mdi-ca
 Una vez activada, aparece un icono adicional junto a cada ejercicio en la lista de la herramienta **Ejercicios** del curso. Al hacer clic en él se abre un pequeño formulario en el que se elige una de las siguientes opciones:
 
 * **Sin fórmula** — puntuación normal de Chamilo (predeterminada)
-* **Recalcular las puntuaciones de las preguntas** — redistribuye la ponderación de las opciones sin aplicar una penalización
+* **Mantener solo normalización de puntuación por defecto** — mismo resultado que **Sin fórmula**: puntuación normal de Chamilo, sin penalización. No se recalculan las puntuaciones de las preguntas ni de las respuestas
 * **Aciertos − Fallos**
 * **Aciertos − Fallos / 2**
 * **Aciertos − Fallos / 3**

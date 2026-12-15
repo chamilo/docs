@@ -6,4 +6,4 @@ Además de las herramientas principales de contenido, evaluación y colaboració
 * **[Cuaderno](notebook.md)** — Una herramienta personal de toma de notas para los estudiantes
 * **[Buzón](dropbox.md)** — Una herramienta sencilla de intercambio de archivos entre usted y sus estudiantes
 * **[Portafolio](portfolio.md)** — Permita que los estudiantes construyan y muestren un portafolio de su trabajo
-* **[Progreso del curso](course-progress.md)** — Defina secciones temáticas y haga el seguimiento de la impartición del curso
+* **[Programación didáctica](course-progress.md)** — Defina secciones temáticas y haga el seguimiento de la impartición del curso

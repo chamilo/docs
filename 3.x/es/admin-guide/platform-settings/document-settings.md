@@ -193,9 +193,9 @@ Esta función está habilitada de forma predeterminada, pero en caso de abuso po
 
 ### `thematic_pdf_orientation`
 
-**Orientación del PDF para el progreso del curso**
+**Orientación del PDF para el avance temático**
 
-En la herramienta de progreso del curso, puede imprimir un PDF de los distintos elementos. Establezca ‘portrait’ o ‘landscape’ (términos técnicos) para cambiarla.
+En la herramienta Programación didáctica, puede imprimir un PDF de los distintos elementos. Establezca ‘portrait’ o ‘landscape’ (términos técnicos) para cambiarla.
 
 *Predeterminado: `landscape`*
 

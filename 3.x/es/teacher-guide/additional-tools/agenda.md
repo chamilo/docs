@@ -14,7 +14,7 @@ Abra la herramienta **Agenda** <img src="../../.gitbook/assets/icons/mdi-calenda
 
 ## Creación de un evento
 
-1. Haga clic en **Añadir evento** <img src="../../.gitbook/assets/icons/mdi-calendar-plus.svg" alt="Añadir evento" data-size="line">
+1. Haga clic en **Añadir un nuevo evento** <img src="../../.gitbook/assets/icons/mdi-calendar-plus.svg" alt="Añadir un nuevo evento" data-size="line">
 2. Complete los datos del evento:
    * **Título** — Un nombre breve para el evento
    * **Fecha y hora de inicio**
