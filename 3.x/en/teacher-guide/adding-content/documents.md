@@ -86,13 +86,37 @@ For each file or folder, you can:
 | Action | Icon | Description |
 |--------|------|-------------|
 | **Edit** | <img src="../../.gitbook/assets/icons/mdi-pencil.svg" alt="Edit" data-size="line"> | Rename the file or edit its content (for web pages) |
-| **Delete** | <img src="../../.gitbook/assets/icons/mdi-delete.svg" alt="Delete" data-size="line"> | Remove the file or folder |
+| **Delete** | <img src="../../.gitbook/assets/icons/mdi-delete.svg" alt="Delete" data-size="line"> | Move the file or folder to the course recycle bin |
 | **Download** | <img src="../../.gitbook/assets/icons/mdi-download-box.svg" alt="Download" data-size="line"> | Download the file to your computer |
 | **Visibility** | <img src="../../.gitbook/assets/icons/mdi-eye.svg" alt="Visibility" data-size="line"> | Hide or show the file to learners |
 | **Replace** | <img src="../../.gitbook/assets/icons/mdi-file-replace.svg" alt="Replace" data-size="line"> | Replace the file with an updated version |
 | **Move** | <img src="../../.gitbook/assets/icons/mdi-folder-move.svg" alt="Move" data-size="line"> | Move to a different folder |
 
 Replacing a file is an important feature when you use documents to build learning paths, as replacing the document will allow the document to be refreshed without learners loosing the progress saved for that document.
+
+### Recycle bin
+
+Deleting a document or a folder moves it to the course **Recycle bin** <img src="../../.gitbook/assets/icons/mdi-delete.svg" alt="Recycle bin" data-size="line">. This is the same recycle bin used for learning paths and exercises. The file stays on the platform until it is deleted permanently.
+
+Open **Recycle bin** in the documents toolbar. The button shows only the icon. Point at the icon to see the name **Recycle bin**. The button is available when you can edit the course, and it is hidden in student view.
+
+The list shows **Title**, **Type** and **Deleted at**. A folder has the type **Folder**. An empty bin says **No deleted documents**. Above the list, Chamilo shows **Deleted documents can be restored until they are permanently removed.**
+
+**Restore** <img src="../../.gitbook/assets/icons/mdi-refresh.svg" alt="Restore" data-size="line"> puts the item back in its original folder. A folder comes back with the files and folders inside it. Chamilo asks **Restore this document and its contents?** Confirm to continue. If the original folder is gone, or if that folder is still in the recycle bin, the item returns to the root of the course documents.
+
+**Delete permanently** <img src="../../.gitbook/assets/icons/mdi-delete.svg" alt="Delete permanently" data-size="line"> removes the item and its file, including thumbnails and resized copies. If another resource still uses that file, Chamilo keeps the file. Chamilo asks **Are you sure you want to delete this item?** Confirm to continue.
+
+While a document is in the recycle bin, only these people can open it:
+
+* course teachers
+* session coaches who can edit the course
+* platform administrators
+
+Learners cannot open it. Files inside a deleted folder follow the same rule. Documents deleted before this recycle bin existed do not appear in the list.
+
+An administrator sets how long items stay in the bin. See [Recycle bins](../assessing-learners/recycle-bins.md#retention-and-cleanup-administrators).
+
+See [documents recycle bin PR #9979](https://github.com/chamilo/chamilo-lms/pull/9979).
 
 ### Alternative media formats (Chamilo 3.1)
 
@@ -109,7 +133,7 @@ Learners can use the **Format** selector in the document view to choose a suitab
 
 ### Bulk Actions
 
-Select multiple files using checkboxes, then use the toolbar to delete or download all selected items at once.
+Select multiple files using checkboxes, then use the toolbar to delete or download all selected items at once. Delete moves the selected items to the [recycle bin](#recycle-bin).
 
 #### Moving several documents at once
 
@@ -133,4 +157,4 @@ If you use cloud storage (Azure Blob, AWS S3, or Google Cloud) for your files, t
 * **Use descriptive file names** — Help learners find what they need with clear, meaningful names
 * **Hide work-in-progress** — Use the visibility toggle to hide documents you are still preparing
 * **Link from learning paths** — Reference documents within your learning paths to create guided learning sequences
-* **Check the disk quota** — If your course has a storage limit, remove outdated files to free up space
+* **Check the disk quota** — If your course has a storage limit, use **Delete permanently** in the **Recycle bin** to free space. A normal delete only moves the file to the bin
