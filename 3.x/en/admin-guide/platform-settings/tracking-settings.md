@@ -104,11 +104,25 @@ See [session time cap PR #9445](https://github.com/chamilo/chamilo-lms/pull/9445
 
 **Recycle bin retention (hours)**
 
-Minimum age of deleted exercise attempts and learning-path progress before permanent purge is allowed. The cleanup command `chamilo:recycle-bin:purge` previews by default; permanent cleanup requires `--execute`. The setting does not by itself schedule automatic cleanup.
+Minimum age of deleted exercise attempts, learning-path progress and course documents before permanent purge is allowed. If this setting is unset, Chamilo uses 720 hours.
+
+Preview expired items, including documents, without deleting them:
+
+```bash
+php bin/console chamilo:recycle-bin:purge
+```
+
+Permanent cleanup requires `--execute`:
+
+```bash
+php bin/console chamilo:recycle-bin:purge --execute
+```
+
+The command also accepts `--hours`, `--scan-limit`, `--after-lp-id`, `--after-exercise-id` and `--after-document-id`. `--after-document-id` resumes the document scan after that archive id. The setting does not by itself schedule automatic cleanup.
 
 *Default: `720` hours (30 days)*
 
-See [exercise and LP recycle bins PR #9383](https://github.com/chamilo/chamilo-lms/pull/9383).
+See [Recycle bins](../../teacher-guide/assessing-learners/recycle-bins.md#retention-and-cleanup-administrators), [exercise and LP recycle bins PR #9383](https://github.com/chamilo/chamilo-lms/pull/9383) and [documents recycle bin PR #9979](https://github.com/chamilo/chamilo-lms/pull/9979).
 
 ### `display_session_subscription_column`
 
