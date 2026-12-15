@@ -7,7 +7,7 @@ Chamilo 3.0 introduit des outils alimentés par l'IA qui vous aident à créer d
 ## Outils d'IA disponibles
 
 * **[Tuteur IA](ai-tutor.md)** — Un chatbot IA avec lequel les apprenants peuvent interagir pour des questions liées au cours
-* **[Coach IA de réussite des apprenants](student-success.md)** — Analyser l'activité d'un apprenant dans le cours et générer des recommandations étayées par des preuves pour l'enseignant
+* **[Tuteur IA de réussite des apprenants](student-success.md)** — Analyser l'activité d'un apprenant dans le cours et générer des recommandations étayées par des preuves pour l'enseignant
 * **[Générateur d'exercices](exercise-generator.md)** — Générer automatiquement des questions de quiz à partir du contenu de votre cours ou d'une description de sujet
 * **[Générateur de parcours d'apprentissage](learning-path-generator.md)** — Créer des séquences d'apprentissage structurées à partir d'un sujet ou d'un ensemble d'objectifs
 * **[Boîte à outils IA](toolbox-ai.md)** — Générer des applications SCORM interactives versionnées à partir des consignes de l'enseignant
@@ -23,7 +23,7 @@ Lorsque les outils d'IA sont activés, ils apparaissent dans les contextes perti
 * Le **Générateur d'exercices** apparaît lors de la création ou de la modification d'exercices, ainsi que comme action rapide sur les documents dans l'outil Documents
 * Le **Générateur de parcours d'apprentissage** apparaît lors de la création de parcours d'apprentissage
 * La **Boîte à outils IA** est un outil de cours permettant de générer, versionner, publier et suivre des applications SCORM interactives
-* Le **Coach IA de réussite des apprenants** apparaît dans la liste des apprenants de la zone de rapports du cours lorsque l'analyseur de cours est activé
+* Le **Tuteur IA de réussite des apprenants** apparaît dans la liste des apprenants de la zone de rapports du cours lorsque l'analyseur de cours est activé
 * L'option **Notation assistée par l'IA** apparaît dans le flux de correction des travaux
 * Le **Tuteur IA** est disponible pour les apprenants au sein du cours
 * Le **Générateur de termes de glossaire** apparaît dans la barre d'outils de l'outil Glossaire

@@ -34,7 +34,7 @@ Chaque appel s'exécute en tant qu'utilisateur connecté ; un outil ne voit et n
 | Illustrer un paragraphe de document | Insérer une image ou une vidéo existante avant ou après un paragraphe d'un document |
 | Trouver l'activité récente du forum du cours | Trouver les messages de forum récents et visibles liés à un sujet |
 | Examiner la qualité du cours | Analyser les parcours d'apprentissage, documents, tests, devoirs et enquêtes d'un cours, et renvoyer des recommandations d'amélioration |
-| Générer un retour Student Success | Exécuter la même analyse du coach IA Student Success, filtrée pour la confidentialité, disponible depuis les rapports de cours pour un apprenant dans un cours géré |
+| Générer un retour Student Success | Exécuter la même analyse du tuteur IA Student Success, filtrée pour la confidentialité, disponible depuis les rapports de cours pour un apprenant dans un cours géré |
 
 Cette liste est sélectionnée par l'équipe principale de Chamilo et n'est pas extensible par les utilisateurs depuis la plateforme — les enseignants ne peuvent pas ajouter leurs propres outils.
 

@@ -7,7 +7,7 @@ Chamilo 3.0 introduce herramientas impulsadas por IA que le ayudan a crear conte
 ## Herramientas de IA disponibles
 
 * **[Tutor de IA](ai-tutor.md)** — Un chatbot de IA con el que los estudiantes pueden interactuar para formular preguntas relacionadas con el curso
-* **[Coach de IA para el éxito del estudiante](student-success.md)** — Analiza la actividad de un estudiante en el curso y genera recomendaciones fundamentadas en evidencias para el docente
+* **[Tutor de IA para el éxito del estudiante](student-success.md)** — Analiza la actividad de un estudiante en el curso y genera recomendaciones fundamentadas en evidencias para el docente
 * **[Generador de ejercicios](exercise-generator.md)** — Genera automáticamente preguntas de cuestionario a partir del contenido del curso o de la descripción de un tema
 * **[Generador de itinerarios de aprendizaje](learning-path-generator.md)** — Crea secuencias de aprendizaje estructuradas a partir de un tema o de un conjunto de objetivos
 * **[Caja de herramientas de IA](toolbox-ai.md)** — Genera aplicaciones SCORM interactivas versionadas a partir de las instrucciones del docente
@@ -23,7 +23,7 @@ Cuando las herramientas de IA están habilitadas, aparecen en los contextos pert
 * El **Generador de ejercicios** aparece al crear o editar ejercicios, y también como una acción rápida en los documentos de la herramienta Documentos
 * El **Generador de itinerarios de aprendizaje** aparece al crear itinerarios de aprendizaje
 * La **Caja de herramientas de IA** es una herramienta del curso para generar, versionar, publicar y hacer seguimiento de aplicaciones SCORM interactivas
-* El **Coach de IA para el éxito del estudiante** aparece en la lista de estudiantes del área de informes del curso cuando el analizador del curso está habilitado
+* El **Tutor de IA para el éxito del estudiante** aparece en la lista de estudiantes del área de informes del curso cuando el analizador del curso está habilitado
 * La opción de **Calificación con IA** aparece en el flujo de trabajo de corrección de tareas
 * El **Tutor de IA** está disponible para los estudiantes dentro del curso
 * El **Generador de términos del glosario** aparece en la barra de herramientas de la herramienta Glosario

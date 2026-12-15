@@ -202,4 +202,4 @@ Allows teachers to generate translations for all active platform languages in on
 
 *Default: `true`*
 
-For the activation workflow, usage report and retention command, see [Learner self-service Student Success Coach](../integrations/ai-configuration.md#learner-self-service-student-success-coach).
+For the activation workflow, usage report and retention command, see [Learner self-service Student Success Tutor](../integrations/ai-configuration.md#learner-self-service-student-success-tutor).

@@ -34,7 +34,7 @@ Cada llamada se ejecuta como el usuario conectado, de modo que una herramienta s
 | Illustrate document paragraph | Inserta una imagen o un vídeo existente antes o después de un párrafo de un documento |
 | Find recent course forum activity | Busca publicaciones recientes y visibles del foro relacionadas con un tema |
 | Review course quality | Analiza los itinerarios de aprendizaje, documentos, tests, tareas y encuestas de un curso, y devuelve recomendaciones de mejora |
-| Generate Student Success feedback | Ejecuta el mismo análisis del Student Success AI Coach, filtrado por privacidad, disponible en los informes del curso para un estudiante de un curso gestionado |
+| Generate Student Success feedback | Ejecuta el mismo análisis del Tutor de IA para el éxito del estudiante, filtrado por privacidad, disponible en los informes del curso para un estudiante de un curso gestionado |
 
 Esta lista la selecciona el equipo principal de Chamilo y no es extensible por el usuario desde la plataforma: el profesorado no puede añadir sus propias herramientas.
 

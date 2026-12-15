@@ -37,7 +37,7 @@ Every call runs as the connected user, so a tool only ever sees and modifies cou
 | Illustrate document paragraph | Insert an existing image or video before or after a paragraph in a document |
 | Find recent course forum activity | Find recent, visible forum posts related to a topic |
 | Review course quality | Analyze a course's learning paths, documents, tests, assignments, and surveys, and return improvement recommendations |
-| Generate Student Success feedback | Run the same privacy-filtered Student Success AI Coach analysis available from course reporting for a learner in a managed course |
+| Generate Student Success feedback | Run the same privacy-filtered Student Success AI Tutor analysis available from course reporting for a learner in a managed course |
 
 This list is curated by the Chamilo core team, not user-extensible from within the platform — teachers cannot add their own tools.
 

@@ -13,7 +13,7 @@ This documentation is organized into four guides, each tailored to a specific au
 
 Chamilo 3.0 is a major release focused on AI-assisted teaching, security hardening, and a fully modernized plugin ecosystem:
 
-* **AI-powered teaching tools** — A course quality analyzer, an AI tutor that answers platform questions, a Student Success Coach with per-learner recommendations, AI-generated course illustrations and quick tests, and AI-assisted grading
+* **AI-powered teaching tools** — A course quality analyzer, an AI tutor that answers platform questions, a Student Success Tutor with per-learner recommendations, AI-generated course illustrations and quick tests, and AI-assisted grading
 * **Model Context Protocol (MCP) server** — Lets AI clients create and manage courses, tests, learning paths, surveys, and more directly
 * **Security hardening** — Native File Integrity Monitoring plus dozens of access-control fixes across courses, sessions, and the API
 * **Full plugin ecosystem modernization** — Every plugin from 1.11.x re-enabled, with a redesigned plugins management interface
