@@ -13,7 +13,7 @@ Cette documentation est organisée en quatre guides, chacun destiné à un publi
 
 Chamilo 3.0 est une version majeure axée sur l'enseignement assisté par l'IA, le renforcement de la sécurité et la modernisation complète de l'écosystème de plugins :
 
-* **Outils d'enseignement assistés par l'IA** — Un analyseur de qualité des cours, un tuteur IA capable de répondre aux questions sur l'utilisation de la plateforme, un coach IA de réussite des apprenants avec des recommandations personnalisées, la génération par IA d'illustrations de cours et de tests rapides, ainsi qu'une correction assistée par l'IA
+* **Outils d'enseignement assistés par l'IA** — Un analyseur de qualité des cours, un tuteur IA capable de répondre aux questions sur l'utilisation de la plateforme, un tuteur IA de réussite des apprenants avec des recommandations personnalisées, la génération par IA d'illustrations de cours et de tests rapides, ainsi qu'une correction assistée par l'IA
 * **Serveur Model Context Protocol (MCP)** — Permet aux clients IA de créer et gérer directement des cours, des tests, des parcours d'apprentissage, des enquêtes, et plus encore
 * **Renforcement de la sécurité** — Surveillance native de l'intégrité des fichiers, ainsi que des dizaines de corrections de contrôle d'accès sur les cours, les sessions et l'API
 * **Modernisation complète de l'écosystème de plugins** — Tous les plugins de la version 1.11.x réactivés, avec une interface de gestion des plugins repensée

@@ -49,7 +49,7 @@
     * [Certificates and Skills](teacher-guide/tracking-and-reporting/certificates-and-skills.md)
   * [AI Tools](teacher-guide/ai-tools/README.md)
     * [AI Tutor](teacher-guide/ai-tools/ai-tutor.md)
-    * [Student Success AI Coach](teacher-guide/ai-tools/student-success.md)
+    * [Student Success AI Tutor](teacher-guide/ai-tools/student-success.md)
     * [Exercise Generator](teacher-guide/ai-tools/exercise-generator.md)
     * [Learning Path Generator](teacher-guide/ai-tools/learning-path-generator.md)
     * [AI Toolbox](teacher-guide/ai-tools/toolbox-ai.md)

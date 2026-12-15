@@ -38,11 +38,11 @@ A couple of related figures live inside the course itself rather than here:
 * The **Assessments** (gradebook) tool shows your own score for that course, and sometimes your ranking, best score, and the class average, if your teacher has enabled that level of detail.
 * From your gradebook results, you may also find an **Export badges** option for any skills you've earned.
 
-## My Learning Coach
+## My Learning Tutor
 
-If your institution and teacher have enabled personal Student Success analyses, the course homepage offers **My learning coach**. This is separate from the My Progress report and from the teacher's AI coach.
+If your institution and teacher have enabled personal Student Success analyses, the course homepage offers **My learning tutor**. This is separate from the My Progress report and from the teacher's AI tutor.
 
-1. Open **My learning coach** from the course homepage.
+1. Open **My learning tutor** from the course homepage.
 2. Read the **Privacy notice**, tick **I understand** and click **Continue**. The notice tells you whether teachers can see your new analyses and how long content is retained when scheduled cleanup is enabled.
 3. Check your remaining analyses and click **Analyse my progress**.
 4. Read the summary, strengths, suggested next steps and study tips. Some sections may be empty when there is not enough evidence.
@@ -50,7 +50,7 @@ If your institution and teacher have enabled personal Student Success analyses, 
 
 The advice uses a sample of your activity counts and learning path progress. It does not send your name, email, files, individual scores, answers or teacher instructions in the learner analysis. It is not a test score, a prediction or a replacement for your teacher. AI can make mistakes; ask your teacher if the advice does not seem appropriate.
 
-If the coach entry is missing, your institution or teacher may not have enabled the feature. If the analysis page says the course is not prepared, ask your teacher to prepare it. Requests are also paused during an active test and may be temporarily blocked by a waiting period, request limit or provider budget. Check the message shown on the page before trying again.
+If the tutor entry is missing, your institution or teacher may not have enabled the feature. If the analysis page says the course is not prepared, ask your teacher to prepare it. Requests are also paused during an active test and may be temporarily blocked by a waiting period, request limit or provider budget. Check the message shown on the page before trying again.
 
 ## Tips
 
