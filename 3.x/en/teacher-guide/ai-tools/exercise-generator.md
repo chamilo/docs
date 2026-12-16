@@ -18,7 +18,7 @@ Look for the **AI Generator** button or section within the exercise creation int
 The generator offers two modes, available as tabs:
 
 * **Test from topic** — Generate questions from a textual topic description
-* **Test from document** — Generate questions from a course document (only available when a document-capable provider is configured). When this mode is used, the topic field becomes optional and is treated as an extra hint.
+* **Test from document** — Generate questions from a course document, PDF or text file (available with any configured text provider; how a PDF is read — by the provider or by Chamilo extracting its text — depends on the platform's *PDF processing order* setting. When Chamilo extracts the text, scanned or password-protected PDFs cannot be used and only the first pages of long PDFs are taken into account). When this mode is used, the topic field becomes optional and is treated as an extra hint.
 
 1. Open the AI Generator form within an exercise and pick the mode
 2. Configure the generation parameters:
