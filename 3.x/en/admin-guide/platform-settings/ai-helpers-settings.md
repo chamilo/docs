@@ -2,7 +2,7 @@
 
 Configuration of the AI helpers (text generation, image generation, video generation, AI tutor, AI grading). Each provider can be enabled per task type. See also [AI Configuration](../integrations/ai-configuration.md).
 
-Access these settings under **Administration > Configuration settings > AI Helpers**. This category contains **24 settings**, listed below with the title and comment shipped in the platform's settings fixtures (`SettingsCurrentFixtures.php`).
+Access these settings under **Administration > Configuration settings > AI Helpers**. This category contains **25 settings**, listed below with the title and comment shipped in the platform's settings fixtures (`SettingsCurrentFixtures.php`).
 
 > The variable name in code is shown in monospace. Use it when scripting via the API or when you need to change those settings at a global level by editing [`config/settings_override.yaml`](https://github.com/chamilo/chamilo-lms/wiki/Configurations#configsettings_overridesyaml).
 
@@ -85,6 +85,22 @@ Generates personalized learning paths using AI suggestions.
 Automatically grades open-ended answers using AI.
 
 *Default: `false`*
+
+### `pdf_processing_order`
+
+**PDF processing order**
+
+Order in which the AI helpers try to read a PDF document (for example in the **Test from document** tab of the test generator). Three methods exist:
+
+* **Provider document API** — the PDF is uploaded to a dedicated document service of the provider (the `document_process` block of the provider configuration; available for OpenAI, Grok and DeepSeek).
+* **Provider text API** — the PDF is attached to the message sent to the provider's normal text service (available for Claude, Gemini and Mistral).
+* **Local PDF parser** — Chamilo extracts the text of the PDF on the server and sends only that text to the provider's text service. It works with every provider and needs no extra software, but it cannot read scanned pages, images, charts or protected PDFs, and only the first pages of a long PDF are used.
+
+Letting the provider read the PDF is usually better, because the provider also sees images, tables and scanned pages, but it costs more and sends the whole file to the provider. A method the chosen provider does not support, or that fails, is skipped and the next one is tried.
+
+The document API uploads the whole file, and some providers keep that copy: see [Data protection and external AI providers](../integrations/ai-configuration.md#data-protection-and-external-ai-providers) before leaving it first in the order.
+
+*Default: `Provider document API > Provider text API > Local PDF parser`*
 
 ### `student_success_self_service`
 
