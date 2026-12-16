@@ -1,6 +1,6 @@
 # Azure Entra ID
 
-Microsoft rebranded Azure Active Directory (Azure AD) as **Microsoft Entra ID** in 2023 — they're the same service, and Chamilo's code and configuration still refer to it as `azure`. This page covers the Azure-specific parts of the integration: app registration, group-based role mapping, certificate authentication, and the dedicated user/group sync commands. For the configuration keys shared by every provider (`enabled`, `title`, `allow_create_new_users`, and so on) and the general `authentication.yaml` structure, see [OAuth2](oauth2.md).
+Microsoft rebranded Azure Active Directory (Azure AD) as **Microsoft Entra ID** in 2023 — they're the same service, and Chamilo's code and configuration still refer to it as `azure`. This page covers the Azure-specific parts of the integration: app registration, group-based role mapping, certificate authentication, and the dedicated user/group sync commands. For the configuration keys shared by every provider (`enabled`, `title`, `force_as_login_method`, and so on) and the general `authentication.yaml` structure, see [OAuth2](oauth2.md).
 
 ## Registering Chamilo in Microsoft Entra ID
 
@@ -40,17 +40,15 @@ authentication:
         path_authorize: "/<tenant-id>/oauth2/v2.0/authorize"
         path_token: "/<tenant-id>/oauth2/v2.0/token"
         url_api: "https://graph.microsoft.com"
-        allow_create_new_users: true
-        allow_update_user_info: true
+        provisioning: true
+        update_users: true
 ```
+
+Azure does not read the shared `allow_create_new_users` and `allow_update_user_info` keys. It uses `provisioning` to create an account on the first login, and `update_users` to update the account data on each login.
 
 ### Multi-tenant vs. single-tenant
 
-The `tenant` value must match how the app registration's "supported account types" were set:
-
-* A specific tenant GUID — single-tenant, only that organization's accounts can sign in
-* `organizations` — any Entra ID tenant
-* `common` — any Entra ID tenant plus personal Microsoft accounts
+The `tenant` value must be the tenant id (GUID) or a verified domain of your organization. Chamilo rejects Azure logins when `tenant` is empty, `common`, `organizations` or `consumers`, or when `url_login` or `path_authorize` names one of these endpoints: those endpoints accept accounts from any directory, whose e-mail Chamilo cannot trust.
 
 ## Required User Attributes
 
@@ -79,6 +77,12 @@ Set `existing_user_verification_order` to a comma-separated list of the digits `
 | `3` | Extra field `azure_uid` == Entra object ID |
 
 Positions are tried in the order listed; the first active (not soft-deleted) match wins. An invalid or empty value defaults to `1,2,3`. If none of the configured positions match — which is always the case the very first time a given user logs in, since those extra fields are only populated *after* a successful login — Chamilo falls back to matching Chamilo's own `email` field against Entra `mail`, then `username` against `userPrincipalName`, regardless of what you configured.
+
+The object id (`azure_uid`) is stored on every login, also when `update_users` is off.
+
+An existing account found this way gets the Azure login method only on an access URL it already belongs to. On another access URL, the login fails and the account is not changed: on a multi-URL platform, subscribe the account to the URL first. The user synchronization command (`app:azure-sync-users`) skips such an account with a warning.
+
+An object id belongs to one account. If the login finds an account by e-mail or `mailNickname` while another account holds the object id, the login fails.
 
 ## Group-Based Role Mapping
 
