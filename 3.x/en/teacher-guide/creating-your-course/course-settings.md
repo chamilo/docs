@@ -119,6 +119,17 @@ This section only appears if your administrator has enabled AI tools on the plat
 
 These features are explained in the **AI Tools** section of this guide.
 
+### Videoconference
+
+This section appears when the BigBlueButton plugin is enabled on your platform, unless your administrator has disabled the course settings of the plugin (in which case the portal settings apply to every course). It contains the options of the videoconference for this course:
+
+* **Record and store sessions** — Record the conferences of this course and list the recordings in the course
+* **Allow conference in groups** — Give each group of the course its own conference room. Only shown if the administrator allows conferences in course groups
+* **Force record generation at the end of the meeting** — Generate the recording when the meeting ends. Only shown if the administrator allows the regeneration of recordings
+* **Allow students to start conference in their groups.** — Let the learners start the conference of a group they are a member of, instead of waiting for a teacher. This only has an effect when conferences in groups are allowed
+
+As long as you have not saved an option for this course, it follows the default value set by the administrator, and the box shows that value. See [Group conferences](../collaboration-and-communication/video-conferencing.md#group-conferences) for what learners see.
+
 ### External Tools (LTI)
 
 If enabled on your platform, Learning Tools Integration allows you to integrate external, compatible activities to this course, as individual icons on the course homepage. Discussing LTI is out of the scope of this guide, but this is a powerful integration system for teachers.

@@ -39,6 +39,10 @@ You can manage group membership in several ways:
 
 To manually manage members, click on a group name, then use the **Members** section to add or remove learners.
 
+### Groups in a session
+
+When the course is used in a session, a learner who is subscribed to the course only through the session enters the groups they are a member of from inside the session, even when the course itself is **Private**: they do not need to be subscribed to the course outside the session. They cannot open the group from outside the session, nor a group they are not a member of.
+
 ## Group Tutors
 
 You can assign **tutors** to groups. A tutor is typically a learner or assistant who helps manage the group's work. Tutors may have additional permissions within the group, such as moderating the group forum.
