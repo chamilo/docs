@@ -25,6 +25,10 @@ If the learning path contains a native Chamilo video item, reopen it to continue
 
 Some native learning path document items include an audio track labeled **AI-generated narration**. Use the audio player's controls to listen to the page while reading it. The audio has been generated and saved by your teacher, so you do not need an AI account to play it. Not every page has narration. If the narration differs from the written material or seems incorrect, ask your teacher.
 
+## Confirming that you have finished a step
+
+Some steps show an **I have completed this step** button under their content. Opening such a step does not mark it as completed: when you have finished it, click the button. The step then gets its check mark, your progress is updated and the message **You have indicated that you have completed this step.** replaces the button. This cannot be undone, so only click it once you have really finished the step.
+
 ## Locked Items and Prerequisites
 
 Some items may appear **locked** until you meet a prerequisite your teacher set — typically finishing an earlier item, or reaching a minimum score on a test earlier in the path. If you can't open a step, check whether an earlier one is still incomplete.
