@@ -202,6 +202,8 @@ When a PDF is read through a provider's **document API**, the whole file is uplo
 | DeepSeek | Document API (`/files`) | DeepSeek documents **no delete call**. Parsed files stay stored and listed in your account, and Chamilo cannot remove them. |
 | Claude, Gemini, Mistral | Provider text API | The PDF travels inside the request. Chamilo uploads no separate file, so there is nothing to clean up, but the provider's request retention policy still applies. |
 
+For OpenAI and Grok, Chamilo also asks the provider not to store the response (`store: false`), because their Responses APIs otherwise keep the prompt and the answer, which quote the document, for about 30 days. This does not switch off the provider's own abuse-monitoring logs; those follow its data-retention terms.
+
 If you do not want course documents to remain with a provider, set the **PDF processing order** (AI Helpers settings) so that the **Local PDF parser** comes first: only the extracted text is sent, and no file is uploaded. The local parser cannot read images, charts or scanned pages. You can also leave the `document_process` block out of the configuration of providers that keep uploaded files (today only DeepSeek), so Chamilo never uses their document API.
 
 ## Cost Considerations
