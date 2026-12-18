@@ -104,7 +104,7 @@
     * [Cloud Storage](admin-guide/installation/cloud-storage.md)
     * [Email Configuration](admin-guide/installation/email-configuration.md)
     * [Upgrading](admin-guide/installation/upgrading.md)
-    * [Database Systems (SQLite and PostgreSQL, Beta)](admin-guide/installation/database-systems-beta.md)
+    * [Database Systems (SQLite, PostgreSQL, SQL Server and Oracle, Beta)](admin-guide/installation/database-systems-beta.md)
     * [Migration Data Issue Reports](admin-guide/installation/migration-data-issues.md)
   * [Users](admin-guide/users/README.md)
     * [User Roles](admin-guide/users/user-roles.md)

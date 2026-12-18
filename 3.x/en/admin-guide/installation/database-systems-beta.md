@@ -1,14 +1,16 @@
-# Database systems (SQLite and PostgreSQL, beta)
+# Database systems (SQLite, PostgreSQL, SQL Server and Oracle, beta)
 
-Chamilo is developed and supported on MySQL and MariaDB. The installation wizard also offers two **experimental** systems, so that fresh installations can be tried on them:
+Chamilo is developed and supported on MySQL and MariaDB. The installation wizard also offers two **experimental** systems (SQLite and PostgreSQL), so that fresh installations can be tried on them. Two more, SQL Server and Oracle, are **experimental** too but are *not* offered by the wizard (see [SQL Server and Oracle](#sql-server-and-oracle-beta)):
 
 | System | Status | PHP extension (Debian/Ubuntu package) |
 |---|---|---|
 | MySQL / MariaDB | supported, default | `pdo_mysql` (`php-mysql`) |
 | SQLite (beta) | experimental | `pdo_sqlite` (`php-sqlite3`) |
 | PostgreSQL (beta) | experimental | `pdo_pgsql` (`php-pgsql`) |
+| SQL Server (beta) | experimental, not in the wizard | `pdo_sqlsrv` |
+| Oracle (beta) | experimental, not in the wizard | `oci8` |
 
-> Support for SQLite and PostgreSQL is experimental: do not use it in production. Upgrades from earlier versions are only available on MySQL/MariaDB.
+> Support for SQLite, PostgreSQL, SQL Server and Oracle is experimental: do not use it in production. Upgrades from earlier versions are only available on MySQL/MariaDB.
 
 ## Choosing the system
 
@@ -86,6 +88,35 @@ Back the file up as carefully as a database dump. Copy it while the web server i
 
 The same advice is in the security hardening guide shipped with Chamilo (`public/documentation/security.html`, section "Placing the SQLite database file (beta)").
 
+## SQL Server and Oracle (beta)
+
+These two systems are beta and **not offered by the web installer**: there is no way to choose them in the wizard, and there is no migration path from an existing MySQL/MariaDB installation. The wizard cannot create the schema for them, so they are for administrators who set up the connection themselves and are comfortable with the limits below. As on the other beta systems, the migration files are written for MySQL/MariaDB and are not run on them.
+
+Chamilo reads the system from the scheme of `DATABASE_URL` (see [How `DATABASE_URL` is read](#how-database_url-is-read)); the Doctrine DBAL documentation describes the URL format of each driver. What was checked in the code:
+
+* **SQL Server**: the scheme `mssql://` selects the `pdo_sqlsrv` driver, for example `mssql://user:password@host:1433/chamilo`.
+* **Oracle**: the scheme `oci8://` selects the `oci8` driver. With a host, DBAL reads the database name as an Oracle SID unless the `service` parameter is set; to connect to a service name, add it to the URL, for example `oci8://user:password@host:1521/FREEPDB1?service=true`. These two URLs are built from the driver's rules, not from an installation guide: test the connection before relying on them.
+
+### SQL Server
+
+* **Tested on** SQL Server 2022 (Developer edition), with the PHP driver `pdo_sqlsrv` and the Microsoft ODBC Driver 18 for SQL Server. Driver 18 encrypts the connection by default: with a self-signed certificate, the `TrustServerCertificate` option is needed. Chamilo's own test setup sets it in `config/packages/` under `doctrine.dbal.options` (`TrustServerCertificate: 'yes'`). Prefer a certificate your servers trust in production.
+* **Delete cascades are emulated.** SQL Server refuses a foreign key that may cause cycles or multiple cascade paths, and the platform has more of them than it accepts. Chamilo therefore declares those keys without a cascade action and creates `INSTEAD OF DELETE` triggers that remove (or set to NULL) the child rows, as `ON DELETE CASCADE` and `ON DELETE SET NULL` do elsewhere.
+* **The triggers are written when the schema is created.** A table, or a foreign key, added later to an installation that already exists does not get its trigger automatically: it has to be written by hand (the docblock of `SqlServerCascadeTriggers` explains how). Keep this in mind for custom tables and for upgrades that add tables.
+* **Reserved table names.** The tables `user` and `session` are quoted by Chamilo before the SQL reaches the server, including in the raw SQL of the legacy pages.
+
+### Oracle
+
+* **Oracle Database 12.2 or later is required.** Identifiers can have 128 bytes from 12.2; Chamilo's Oracle platform reports that limit. Older versions (30-byte identifiers) do not work.
+* **Tested on** Oracle AI Database 26ai Free, with the PHP extension `oci8` built against Oracle Instant Client.
+* **Empty strings are NULL.** Oracle stores an empty string as NULL. Chamilo reads a NULL back from a text column as an empty string, so the two are treated alike on this system.
+* **Session settings.** Chamilo sets the Oracle session up to behave like MySQL (ISO date formats, `.` as decimal separator, comparisons and `LIKE` that ignore case and accents).
+
+### Limits of SQL Server and Oracle
+
+* Only the GET pages of the platform and the project's own automated test suite have been exercised. Not every write path has been tested.
+* The raw SQL of the legacy pages (written for MySQL/MariaDB) is rewritten on the fly. A custom plugin that carries its own raw MySQL SQL may fail on these systems.
+* Some reports use features that are not available on SQL Server: for example, the distinct, ordered list of values (`GROUP_CONCAT(DISTINCT ...)`) has no equivalent there, because `STRING_AGG()` has no `DISTINCT`, and Chamilo refuses to emulate it rather than return duplicates.
+
 ## Plugins
 
 The installers of all the plugins create their tables with the same portable schema code, so plugins can be installed and uninstalled on PostgreSQL and SQLite too (the MySQL/MariaDB tables are unchanged). The plugin tests on PostgreSQL are not complete yet: treat plugins as beta as well.
@@ -93,7 +124,7 @@ The installers of all the plugins create their tables with the same portable sch
 ## Other limits
 
 * SQLite accepts one writer at a time: use it to try Chamilo, not for a platform with concurrent users.
-* PostgreSQL and SQLite are only for new installations.
+* PostgreSQL, SQLite, SQL Server and Oracle are only for new installations.
 
 ## Differences in the schema on SQLite and PostgreSQL
 
