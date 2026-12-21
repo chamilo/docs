@@ -17,7 +17,7 @@ The two filters combine: with a title and a category, a course must match both t
 
 On the **Register student** page, search for the learner, then use the button on their row:
 
-* **Send course invitation** — the learner has no session with this course yet. Chamilo creates a new session with the course and the learner, open from now for one week, and sends the invitation e-mail.
+* **Send course invitation** — the learner has no session with this course yet. Chamilo creates a new session with the course and the learner, open from now for one week, and sends the invitation e-mail. The session is named after the learner's last name and first name, followed by the course title (for example *Doe John Introduction to safety*). If a session with that title already exists, a number is added, such as *#1*.
 * **Resend invitation** — the learner already follows this course in a session of this URL. Instead of creating another session, Chamilo restarts that session as if the invitation were sent now: it opens now and closes one week later (for learners, for the dates shown, and for coaches alike), and the invitation e-mail is sent again. When the learner has several such sessions, the most recent one is restarted.
 
 Resending changes the dates of the whole session, for every user in it. Any session administrator who can open the dashboard can resend an invitation for any session of the URL, as with the other actions of the dashboard.
