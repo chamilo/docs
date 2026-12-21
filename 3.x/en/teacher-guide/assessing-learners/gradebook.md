@@ -59,6 +59,8 @@ The assessment shows a table with:
 
 You can sort by any column to quickly identify top performers or struggling learners.
 
+In the **list view**, learners who reached the minimum certification score are highlighted in green. When your administrator enables `gradebook_highlight_manual_validation`, learners who clicked **I have completed this step** in at least one [manual validation item](../adding-content/learning-paths.md#manual-validation-items) of a learning path of the course (and of the session, when the course is viewed in a session) are highlighted in yellow instead, and a legend above the table explains it. All attempts count, and the highlight does not depend on the score.
+
 ### Score Distribution Charts
 
 Below the table, and on the **Graphical view** page, the assessment draws one bar

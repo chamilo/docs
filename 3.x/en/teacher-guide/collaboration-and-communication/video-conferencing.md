@@ -32,6 +32,10 @@ If your platform uses the BigBlueButton plugin, the meeting itself runs in BigBl
 
 If group conferences are enabled for your course, a separate option controls whether learners may start conferences in their own groups. Learners cannot start a group meeting simply because group conferences exist. If course settings are disabled by your administrator, the portal settings control these options. See [BigBlueButton configuration](../../admin-guide/integrations/video-conferencing.md#advanced-course-settings).
 
+You set both options in the **Videoconference** section of the [course settings](../creating-your-course/course-settings.md#videoconference): **Allow conference in groups** and **Allow students to start conference in their groups.**
+
+When both are enabled, a learner opens the videoconference tool of the course and selects one of their groups in the **Groups** list. The **Enter the videoconference** button appears below the list, and starts the conference of that group if it is not running yet. The list only shows the groups the learner is a member of. This also works in a session: a learner of the course in a session enters the conference of their group from inside that session.
+
 ### Learning analytics
 
 After a BigBlueButton meeting has ended, open **Learning analytics** from its entry in the Video conference tool. The report becomes available after a platform administrator imports the original post-events JSON for that meeting.

@@ -143,6 +143,15 @@ Reduce gradebook load time by hiding the results table (but still giving access 
 *Default: `false`*
 
 
+### `gradebook_highlight_manual_validation`
+
+**Highlight learners who completed a manual validation item**
+
+In the list view of the assessments, highlight in yellow the learners who clicked the button of at least one manual validation item of a learning path of the course. A legend above the table explains the colour. See [Manual validation items](../../teacher-guide/adding-content/learning-paths.md#manual-validation-items).
+
+*Default: `false`*
+
+
 ### `gradebook_locking_enabled`
 
 **Enable locking of assessments by teachers**
