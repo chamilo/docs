@@ -24,6 +24,8 @@ php bin/console cache:warmup
 
 External login buttons appear on the login page after the cache is refreshed.
 
+> **Warning:** Before you enable an external provider, read [Secure your identity provider setup](oauth2.md#secure-your-identity-provider-setup). A badly configured provider can let users sign in to someone else's account.
+
 ## Supported methods
 
 * **[OAuth2](oauth2.md)** — Azure AD, Keycloak, Facebook, and generic OAuth2 providers
