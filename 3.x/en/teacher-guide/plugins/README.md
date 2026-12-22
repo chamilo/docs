@@ -23,6 +23,7 @@ This section documents the plugins that change something a **teacher** interacts
 
 * **Videoconferencing (BigBlueButton)** and **Zoom Videoconferencing** — Run live video sessions from your course; covered in [Video Conferencing](../collaboration-and-communication/video-conferencing.md)
 * **[Notify in Course Home](notify-in-course-home.md)** — Show a one-time popup notice to everyone who visits your course homepage
+* **[Slack](slack.md)** — Post your course's announcements, assignments and forum posts to a Slack channel, and choose that channel per course
 
 ## Certificates & Compliance
 

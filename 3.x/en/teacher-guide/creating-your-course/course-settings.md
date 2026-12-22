@@ -130,6 +130,10 @@ This section appears when the BigBlueButton plugin is enabled on your platform, 
 
 As long as you have not saved an option for this course, it follows the default value set by the administrator, and the box shows that value. See [Group conferences](../collaboration-and-communication/video-conferencing.md#group-conferences) for what learners see.
 
+### Slack
+
+This section appears when the Slack plugin is enabled on your platform with a bot token. **Slack channel** is the ID of the channel your course's announcements, assignments, forum posts and deadline reminders are posted to. Leave it empty to use the platform's channel. See [Slack](../plugins/slack.md).
+
 ### External Tools (LTI)
 
 If enabled on your platform, Learning Tools Integration allows you to integrate external, compatible activities to this course, as individual icons on the course homepage. Discussing LTI is out of the scope of this guide, but this is a powerful integration system for teachers.
