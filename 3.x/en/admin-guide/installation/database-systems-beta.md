@@ -1,37 +1,45 @@
 # Database systems (SQLite, PostgreSQL, SQL Server and Oracle, beta)
 
-Chamilo is developed and supported on MySQL and MariaDB. The installation wizard also offers two **experimental** systems (SQLite and PostgreSQL), so that fresh installations can be tried on them. Two more, SQL Server and Oracle, are **experimental** too but are *not* offered by the wizard (see [SQL Server and Oracle](#sql-server-and-oracle-beta)):
+Chamilo is developed and supported on MySQL and MariaDB. The installation wizard also offers four **experimental** systems (SQLite, PostgreSQL, SQL Server and Oracle), so that fresh installations can be tried on them. Only the systems whose PHP extension is loaded on the server are offered (see [SQL Server and Oracle](#sql-server-and-oracle-beta) for what they need):
 
 | System | Status | PHP extension (Debian/Ubuntu package) |
 |---|---|---|
 | MySQL / MariaDB | supported, default | `pdo_mysql` (`php-mysql`) |
 | SQLite (beta) | experimental | `pdo_sqlite` (`php-sqlite3`) |
 | PostgreSQL (beta) | experimental | `pdo_pgsql` (`php-pgsql`) |
-| SQL Server (beta) | experimental, not in the wizard | `pdo_sqlsrv` |
-| Oracle (beta) | experimental, not in the wizard | `oci8` |
+| SQL Server (beta) | experimental | `pdo_sqlsrv` (PECL, with the Microsoft ODBC Driver 18 for SQL Server) |
+| Oracle (beta) | experimental | `oci8` (PECL, with Oracle Instant Client) |
 
-> Support for SQLite, PostgreSQL, SQL Server and Oracle is experimental: do not use it in production. Upgrades from earlier versions are only available on MySQL/MariaDB.
+> Support for SQLite, PostgreSQL, SQL Server and Oracle is experimental: do not use it in production. Upgrades from earlier versions are only available on MySQL/MariaDB, and **the plugins are not supported on the experimental systems**.
 
 ## Choosing the system
 
-In step 4 of the wizard (Database settings), pick the system in the **Database system** list.
+Step 2 of the wizard (Requirements) lists the **PHP extensions for the database** in their own group, under a separator: one per system (MySQL / MariaDB, PostgreSQL, SQL Server, Oracle and SQLite). A missing extension is only a warning, **but at least one of them must be available**: if none is, the wizard shows an error and does not let you go on.
+
+In step 4 (Database settings), pick the system in the **Database system** list. The list only offers the systems whose PHP extension is loaded on the server.
 
 * **MySQL / MariaDB**: host, port, user, password and database name, as before.
 * **SQLite (beta)**: no server. Give the path of the database file, relative to the Chamilo directory. It must be inside the `var/` directory (an absolute path is accepted if it is inside `var/` too; default `var/data/chamilo.sqlite`), is created if it does not exist, and must not already contain an installed Chamilo. The web server must be able to write in that directory. Move the file out of the project after installing: see [Hardening the SQLite file](#hardening-the-sqlite-file).
 * **PostgreSQL (beta)**: host, port (default 5432), user, password and database name. The database is created when the user has the `CREATEDB` privilege; otherwise create it beforehand and enter its name. The `citext` extension must be available (see [Case-insensitive text](#case-insensitive-text-postgresql-and-sqlite)).
+* **SQL Server (beta)**: host, port (default 1433), user, password and database name. The database is created when the user is allowed to; otherwise create it beforehand. Tick **Trust the server certificate** when the server signs its own certificate (the default of the container images): the ODBC Driver 18 refuses such a connection otherwise. The database **must be empty**.
+* **Oracle (beta)**: host, port (default 1521), user, password and the **service name** (for example `FREEPDB1`). Oracle has no `CREATE DATABASE` for a web application: the user is the owner of the schema, and both the user and the service must exist beforehand. The schema **must be empty**.
 
-Changing the system to PostgreSQL switches the port from 3306 to 5432 (and back) if you had not changed it. Press **Check database connection**. A missing PHP extension is reported there, with the package to install; restart the web server after installing it. The requirements step (step 2) also lists the SQLite and PostgreSQL extensions, as warnings only.
+SQL Server and Oracle are never emptied by the wizard: if the database already has tables, the installation stops and nothing is erased (the other systems keep dropping what an earlier installation left, as before).
+
+Changing the system switches the port to the default of the new system (3306, 5432, 1433 or 1521) if you had not changed it. Press **Check database connection**. A missing PHP extension is reported there, with what to install; restart the web server after installing it.
 
 ## What the wizard writes
 
-MySQL/MariaDB keeps the `DATABASE_HOST`, `DATABASE_PORT`, `DATABASE_NAME`, `DATABASE_USER` and `DATABASE_PASSWORD` variables of `.env`. For SQLite and PostgreSQL the wizard also writes a `DATABASE_URL` line, which takes precedence:
+MySQL/MariaDB keeps the `DATABASE_HOST`, `DATABASE_PORT`, `DATABASE_NAME`, `DATABASE_USER` and `DATABASE_PASSWORD` variables of `.env`. For the other systems the wizard also writes a `DATABASE_URL` line, which takes precedence:
 
 ```
 DATABASE_URL='sqlite:////var/www/chamilo/var/data/chamilo.sqlite'
 DATABASE_URL='postgresql://user:password@127.0.0.1:5432/chamilo?serverVersion=16&charset=utf8'
+DATABASE_URL='pdo-sqlsrv://user:password@127.0.0.1:1433/chamilo?trustServerCertificate=1'
+DATABASE_URL='oci8://user:password@127.0.0.1:1521/FREEPDB1?service=true&charset=AL32UTF8'
 ```
 
-The user and password are URL-encoded. For PostgreSQL the `serverVersion` is the major version detected on the server (for example `16`). The schema of a new SQLite or PostgreSQL installation is created from the entities, and all migrations are recorded as executed: the migration files are written for MySQL/MariaDB and are not run on these systems.
+The user and password are URL-encoded. For PostgreSQL the `serverVersion` is the major version detected on the server (for example `16`). `trustServerCertificate=1` is written only when the box was ticked. The schema of a new installation on these systems is created from the entities, and all migrations are recorded as executed: the migration files are written for MySQL/MariaDB and are not run on them.
 
 ## How `DATABASE_URL` is read
 
@@ -90,12 +98,21 @@ The same advice is in the security hardening guide shipped with Chamilo (`public
 
 ## SQL Server and Oracle (beta)
 
-These two systems are beta and **not offered by the web installer**: there is no way to choose them in the wizard, and there is no migration path from an existing MySQL/MariaDB installation. The wizard cannot create the schema for them, so they are for administrators who set up the connection themselves and are comfortable with the limits below. As on the other beta systems, the migration files are written for MySQL/MariaDB and are not run on them.
+These two systems are beta. The web installer offers them for a **new installation only** (when their PHP extension is loaded, see [Choosing the system](#choosing-the-system)): there is no migration path from an existing MySQL/MariaDB installation, and an upgrade is only possible on MySQL/MariaDB. As on the other beta systems, the migration files are written for MySQL/MariaDB and are not run on them.
 
-Chamilo reads the system from the scheme of `DATABASE_URL` (see [How `DATABASE_URL` is read](#how-database_url-is-read)); the Doctrine DBAL documentation describes the URL format of each driver. What was checked in the code:
+Both PHP extensions come from PECL and need a vendor library, which is why no distribution package exists:
 
-* **SQL Server**: the scheme `mssql://` selects the `pdo_sqlsrv` driver, for example `mssql://user:password@host:1433/chamilo`.
-* **Oracle**: the scheme `oci8://` selects the `oci8` driver. With a host, DBAL reads the database name as an Oracle SID unless the `service` parameter is set; to connect to a service name, add it to the URL, for example `oci8://user:password@host:1521/FREEPDB1?service=true`. These two URLs are built from the driver's rules, not from an installation guide: test the connection before relying on them.
+* **SQL Server**: install the Microsoft ODBC Driver 18 for SQL Server, then the `sqlsrv` and `pdo_sqlsrv` extensions (`pecl install pdo_sqlsrv`), and enable `pdo_sqlsrv`.
+* **Oracle**: install Oracle Instant Client (the Basic package, and the SDK to build the extension), then `pecl install oci8`, and enable `oci8`. Storing the sessions in the database (`SESSION_STORED_IN_DB=true`) also needs `pdo_oci`, which is built from the PHP sources; it is not needed otherwise.
+
+Restart the web server after enabling an extension, and the requirements step will show it as available.
+
+Creating the schema takes much longer on Oracle than on the other systems (several minutes against less than a minute on SQL Server): the last step of the wizard stays on "Please wait, this could take a while..." until it ends.
+
+An administrator who writes the connection by hand can still do so: Chamilo reads the system from the scheme of `DATABASE_URL` (see [How `DATABASE_URL` is read](#how-database_url-is-read)); the Doctrine DBAL documentation describes the URL format of each driver. What was checked in the code:
+
+* **SQL Server**: the scheme `pdo-sqlsrv://` (or `mssql://`) selects the `pdo_sqlsrv` driver, for example `pdo-sqlsrv://user:password@host:1433/chamilo`. Add `?trustServerCertificate=1` to trust a self-signed certificate.
+* **Oracle**: the scheme `oci8://` selects the `oci8` driver. With a host, DBAL reads the database name as an Oracle SID unless the `service` parameter is set; to connect to a service name, add it to the URL, for example `oci8://user:password@host:1521/FREEPDB1?service=true`. The wizard writes these two forms, and both were used to install and run a portal.
 
 ### SQL Server
 
@@ -119,7 +136,7 @@ Chamilo reads the system from the scheme of `DATABASE_URL` (see [How `DATABASE_U
 
 ## Plugins
 
-The installers of all the plugins create their tables with the same portable schema code, so plugins can be installed and uninstalled on PostgreSQL and SQLite too (the MySQL/MariaDB tables are unchanged). The plugin tests on PostgreSQL are not complete yet: treat plugins as beta as well.
+The installers of all the plugins create their tables with the same portable schema code, so plugins can be installed and uninstalled on PostgreSQL and SQLite too (the MySQL/MariaDB tables are unchanged). The plugin tests on PostgreSQL are not complete yet: treat plugins as beta as well. **On SQL Server and Oracle the plugins are not supported yet.**
 
 ## Other limits
 
