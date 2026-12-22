@@ -41,6 +41,13 @@ Multi-URL must be enabled in the Chamilo configuration (typically in the environ
 * **Courses** — Assign courses to specific access URLs
 * **Sessions** — Assign sessions to specific access URLs
 
+To assign or remove many users at once, open the **Edit users and URLs** page of the multi-URL management and use one of its two CSV buttons:
+
+* **Assign users to URLs from CSV** — Adds each user to the URL given on the same line. Existing assignments are kept.
+* **Remove users from URLs with a CSV file** — Removes each user from the URL given on the same line. Only existing assignments are removed, after a confirmation.
+
+The CSV file is comma-separated, with two columns: the username and the URL, for example `jdoe,https://campus.example.com/`. A first line `username,url` is optional. A URL without `http` at the start gets `https://`, and a missing final `/` is added. After the upload, a report gives the result of each line, for example a user or a URL that was not found. Both pages are reserved to global administrators.
+
 A user created from **Administration > Users > Add a user**, or with **Create new user** on the session admin registration page, gets access to the URL they were created on. If users log in through the **login-only URL**, enable **Give new users access to the login-only URL** (`registration.on_user_creation_automatically_add_access_to_login_only_url`, in **Administration > Settings > Registration**, off by default). New users created from those two pages then also get access to the login-only URL, with the same authentication method they have on their own URL, so they can log in there.
 
 ### Per-URL Settings
