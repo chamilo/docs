@@ -89,6 +89,32 @@ Regardless of scope, the following stay reserved to an **unrestricted** Global A
 
 A scoped administrator can still manage everything *assigned to* the URLs in their subtree — users, courses, sessions, branding, and settings — just not the access URL entries themselves.
 
+## Keeping Only the Users and Sessions of One URL
+
+To reduce a multi-URL platform to the users and sessions of a single access URL (for example, to move one URL to its own installation), two console commands delete everything that is not attached to that URL. Run them from the Chamilo application root, on a database you have backed up: the deletions cannot be undone.
+
+| Command | Deletes | Keeps |
+|---|---|---|
+| `chamilo:delete-sessions-outside-access-url` | Every session that is not attached to the URL, sessions attached to no URL included, with their subscriptions, their tracking and the content created inside them | The courses and their base content, and the user accounts |
+| `chamilo:delete-users-outside-access-url` | Every account that is not subscribed to the URL, whatever its status and role, administrators included | The accounts given with `--keep-username`, the anonymous user and the fallback user |
+
+Both commands take the URL to keep with `--url`, written as in the Access URLs list (the trailing slash is optional). `--keep-username` can be repeated, once per account to keep; the command stops if one of these usernames does not exist, so that a typo never leaves the account to delete.
+
+Like the [repair commands](../maintenance/repair-commands.md), they are read-only by default. A first run shows how many sessions or accounts would be deleted, with a sample, and lists in full the administrator accounts that would be deleted. Run the command again with `--apply --expected-count=N`, where N is the number reported by the first run:
+
+```bash
+php bin/console chamilo:delete-sessions-outside-access-url --url=https://campus.example.com/
+php bin/console chamilo:delete-sessions-outside-access-url --url=https://campus.example.com/ --apply --expected-count=433
+
+php bin/console chamilo:delete-users-outside-access-url --url=https://campus.example.com/ \
+  --keep-username=admin --keep-username=support
+php bin/console chamilo:delete-users-outside-access-url --url=https://campus.example.com/ \
+  --keep-username=admin --keep-username=support --apply --expected-count=942
+```
+
+* **No course is deleted.** Deleting an account is the same as **Delete permanently** in the user list: the account's resources are handed over to the fallback user. An account that is the only teacher of a course is not deleted; the command lists it at the end.
+* **A session can be skipped.** A session that a sequence (prerequisites) depends on is not deleted, and neither is one that is still in the database after the deletion. The command lists them at the end and ends with an error.
+
 ## Tips
 
 * **Decide early** — If choosing a multi-URL setup, you should do that at the start of your Chamilo project as it requires leaving the first URL relatively empty of content. Enabling multi-URL afterwards is more challenging (requires manual databases changes).
