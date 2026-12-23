@@ -11,7 +11,7 @@ These roles control access to platform-wide features:
 | **Learner (Student)** | The default role. Can enroll in courses, access learning content, submit assignments, and take exercises. |
 | **Teacher (Trainer)** | Can create and manage courses, add content, grade students, and view course-level reports. |
 | **Sessions Administrator** | Can create and manage sessions (i.e. time-based course packages), enroll users in sessions, and assign tutors. Cannot access general platform settings. |
-| **Human Resources Manager (HRM)** | Can view tracking and reporting data for assigned users. Used for supervisors who need to monitor employee training but not manage content nor the platform. |
+| **Human Resources Manager (HRM)** | Can view tracking and reporting data for assigned users. Used for supervisors who need to monitor employee training but not manage content nor the platform. HRMs can also edit and change the password of the learner and teacher accounts they follow, but not of administrators or other manager roles (session, question or HR managers). |
 | **Portal Administrator** | Full access to all platform administration features. Can manage users, courses, sessions, plugins, and all settings. |
 | **Global Administrator** | Same as Portal Administrator but with access across all access URLs in a multi-URL (i.e. multi-tenant) setup — or, if registered on a non-root URL, scoped to just that URL's branch. See [Subtree Administrators](../multi-url/access-urls.md#subtree-administrators). |
 | **Anonymous** | A special role for visitors who are not logged in. Can access public courses and content if enabled. |
