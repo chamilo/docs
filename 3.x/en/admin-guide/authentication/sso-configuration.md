@@ -8,6 +8,28 @@ You can enable more than one authentication method at the same time. Each enable
 
 Keep the standard form enabled so platform administrators can always log in, even if an external provider is misconfigured.
 
+## A login page for one method
+
+You can give an authentication method its own page with the `route` option in `config/authentication.yaml`. That page shows the home page with only this method: a page for an OAuth2 provider or CAS shows only its button, without the username/password form. The method then no longer appears on the standard login page, which keeps the other methods.
+
+For example, to offer Azure sign-in to managers on `https://campus.example.com/gestionnaire` only:
+
+```yaml
+            oauth2:
+                azure:
+                    enabled: true
+                    title: 'Azure'
+                    route: 'gestionnaire'
+```
+
+* The option exists for every OAuth2 provider, `cas` and `ldap`. On an LDAP page the form signs in through LDAP only.
+* The route is a single path segment of letters, digits, `-` and `_`. Leading and trailing slashes are ignored.
+* Choose a path that no page of the platform uses, such as `login` or `courses`: the existing page wins and the method page never appears.
+* When two methods declare the same route, the first one in the file keeps it.
+* `force_as_login_method` and `force_redirect` are ignored for a method that has a route, since the standard login page no longer offers it.
+* Leave `route` empty, or remove it, to keep the method on the standard login page.
+* Clear the cache after changing `config/authentication.yaml`.
+
 ## Authentication priority
 
 When multiple methods are active, the system checks credentials in this order:
