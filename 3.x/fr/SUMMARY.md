@@ -46,7 +46,7 @@
     * [Certificats et compétences](teacher-guide/tracking-and-reporting/certificates-and-skills.md)
   * [Outils d'IA](teacher-guide/ai-tools/README.md)
     * [Tuteur IA](teacher-guide/ai-tools/ai-tutor.md)
-    * [Coach IA de réussite des étudiants](teacher-guide/ai-tools/student-success.md)
+    * [Tuteur IA de réussite des étudiants](teacher-guide/ai-tools/student-success.md)
     * [Générateur d'exercices](teacher-guide/ai-tools/exercise-generator.md)
     * [Générateur de parcours d'apprentissage](teacher-guide/ai-tools/learning-path-generator.md)
     * [Boîte à outils IA](teacher-guide/ai-tools/toolbox-ai.md)

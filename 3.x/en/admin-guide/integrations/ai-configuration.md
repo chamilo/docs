@@ -148,22 +148,22 @@ Each audio configuration requires a valid provider API key, a voice and a positi
 
 Teachers can select a separate audio provider for up to five generated pages, each containing at most 4096 characters of readable text. The page text is sent to that provider, so review the institution's data-sharing policy before enabling the service. See [Learning Path Generator](../../teacher-guide/ai-tools/learning-path-generator.md#generating-audio-narration).
 
-## Learner self-service Student Success Coach
+## Learner self-service Student Success Tutor
 
-The initial Chamilo 3.1 learner mode is separate from the existing teacher-oriented coach. Enable it explicitly in each participating portal and course:
+The initial Chamilo 3.1 learner mode is separate from the existing teacher-oriented tutor. Enable it explicitly in each participating portal and course:
 
 1. In **AI Helpers**, enable AI helpers, **Course analyser** and **Enable learner self-service analysis**. Configure at least one text provider.
 2. Review the [learner self-service settings](../platform-settings/ai-helpers-settings.md#student_success_self_service), particularly request limits, cooldown, monthly token budget, audience, sharing and retention. Self-service and teacher sharing are disabled by default.
 3. In a test course, enable the Course analyser and **Allow learners to request their own Student Success analysis** under AI Helpers in course settings. An authorized teacher must prepare the course before learners can request an analysis.
 4. As an enrolled learner, verify the privacy notice, request an analysis, review history and delete a result. Verify that deletion does not reset the quota. If sharing is enabled, check the authorized teacher's reporting view as well.
 
-See the [teacher workflow](../../teacher-guide/ai-tools/student-success.md#learner-requested-analyses) and [learner workflow](../../student-guide/my-progress.md#my-learning-coach).
+See the [teacher workflow](../../teacher-guide/ai-tools/student-success.md#learner-requested-analyses) and [learner workflow](../../student-guide/my-progress.md#my-learning-tutor).
 
 The learner analysis sends a bounded sample of aggregate activity counts and learning path progress, not individual scores, answers, names, files or teacher instructions. Preparing the course uses the existing teacher-oriented course analysis, which has its own data-sharing considerations. The learner mode uses an audience-appropriate prompt and the learner's language where recognized, falling back to the course language and then English. The privacy notice must be acknowledged; a change to the sharing or retention configuration requires acknowledgement of the updated notice.
 
 ### Usage monitoring and retention
 
-The administrator-only **Learner analysis usage** view reports daily counts for the current portal, grouped by course in UTC. Its admin route is `/admin/ai/student-success-usage`. Select a date range to inspect requests, completed, failed, rejected and pending analyses, learners and token usage. Shorten the range if the result is truncated. Pending or unreported usage can include conservative estimates. A monthly learner-coach token budget is separate from provider limits; the implementation does not calculate monetary costs.
+The administrator-only **Learner analysis usage** view reports daily counts for the current portal, grouped by course in UTC. Its admin route is `/admin/ai/student-success-usage`. Select a date range to inspect requests, completed, failed, rejected and pending analyses, learners and token usage. Shorten the range if the result is truncated. Pending or unreported usage can include conservative estimates. A monthly learner-tutor token budget is separate from provider limits; the implementation does not calculate monetary costs.
 
 The configured retention period only becomes automatic when the cleanup command is scheduled. Run from the LMS repository root, replacing `PORTAL_ID` with the intended access URL identifier:
 
