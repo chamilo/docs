@@ -45,8 +45,11 @@ authentication:
         client_secret: "<client-secret>"
         auth_server_url: "https://keycloak.yourorg.com"
         realm: "your-realm"
-        allow_create_new_users: true
 ```
+
+Keycloak ignores `allow_create_new_users` and `allow_update_user_info`. The first login of a person who has no account always creates one, with the student role. Each login updates the name, the e-mail and the username, but never the role of an existing account.
+
+A new account needs an e-mail address: if Keycloak does not return one, the login stops with a message. An account that is already linked to the Keycloak user can still log in, and keeps its current e-mail.
 
 ### Facebook
 
@@ -186,6 +189,12 @@ php bin/console chamilo:oauth2:bind-subject-ids keycloak users.csv
 The provider is `keycloak`, `facebook` or `generic`. The CSV file has no header and one `username,provider id` row per account. The command never changes an account that already holds another id, nor an id that already belongs to another account: it lists them for a manual decision.
 
 For Azure, use `php bin/console app:azure-backfill-user-uid`, which reads the directory through Microsoft Graph.
+
+## Login records
+
+A login through any OAuth2 provider updates the last login date and the login history, as a password login does. If the user must enter a 2FA code, Chamilo records the login only after the correct code.
+
+The [`prevent_multiple_simultaneous_login`](../platform-settings/security-settings.md) setting also applies to these logins.
 
 ## Tips
 
