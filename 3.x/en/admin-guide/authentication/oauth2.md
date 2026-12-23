@@ -59,9 +59,14 @@ authentication:
         title: "Sign in with Facebook"
         client_id: "<app-id>"
         client_secret: "<app-secret>"
-        graph_api_version: "v20.0"
-        allow_create_new_users: true
+        graph_api_version: "v27.0"
 ```
+
+`graph_api_version` is optional; the default is `v27.0`. Meta retires each version of the Graph API after about two years. If your `authentication.yaml` sets a retired version such as `v20.0`, remove the key or change it to a [version that Meta still supports](https://developers.facebook.com/docs/graph-api/changelog/).
+
+Facebook ignores `allow_create_new_users` and `allow_update_user_info`. The first login of a person who has no account always creates one, with the student role. Each login updates the name, the e-mail and the username, but never the role of an existing account.
+
+A new account needs an e-mail address. If the person does not share it with the app, or has none in their Facebook account, the login stops with a message. An account that is already linked to the Facebook user can still log in, and keeps its current e-mail and username.
 
 ### Generic OAuth2
 
