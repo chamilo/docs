@@ -28,7 +28,7 @@
     * [Hotspot Delineation: Pass Thresholds](teacher-guide/assessing-learners/hotspot-delineation-thresholds.md)
     * [Extended Question Bank](teacher-guide/assessing-learners/extended-question-bank.md)
     * [Hot Potatoes Activities](teacher-guide/assessing-learners/hot-potatoes.md)
-    * [Exercise and LP Recycle Bins](teacher-guide/assessing-learners/recycle-bins.md)
+    * [Exercise, LP and Document Recycle Bins](teacher-guide/assessing-learners/recycle-bins.md)
     * [Assignments](teacher-guide/assessing-learners/assignments.md)
     * [Surveys](teacher-guide/assessing-learners/surveys.md)
     * [Exporting Several Surveys by Class](teacher-guide/assessing-learners/export-by-class.md)
