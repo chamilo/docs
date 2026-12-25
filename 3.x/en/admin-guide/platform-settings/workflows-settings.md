@@ -2,7 +2,7 @@
 
 Cross-cutting workflow toggles — course creation, enrollment validation, assignment workflows, and similar.
 
-Access these settings under **Administration > Configuration settings > Workflows**. This category contains **24 settings**, listed below with the title and comment shipped in the platform's settings fixtures (`SettingsCurrentFixtures.php`).
+Access these settings under **Administration > Configuration settings > Workflows**. This category contains **33 settings**, listed below with the title and comment shipped in the platform's settings fixtures (`SettingsCurrentFixtures.php`).
 
 > The variable name in code is shown in monospace. Use it when scripting via the API or when you need to change those settings at a global level by editing [`config/settings_override.yaml`](https://github.com/chamilo/chamilo-lms/wiki/Configurations#configsettings_overridesyaml).
 
@@ -139,6 +139,87 @@ Give a list of e-mail addresses to whom *all* e-mails sent from the platform wil
 **Extra user field used to search and name sessions**
 
 This setting defines the extra user field key (e.g., "company") that will be used to search for users and to define the name of the session when registering students from /admin-dashboard/register.
+
+### `session_subscription_requests_enabled`
+
+**Enable session subscription requests**
+
+Learners request their subscription to sessions that require it, and their student boss and/or an administrator approve it. Each session chooses its own mode.
+
+*Default: `false`*
+
+
+### `session_subscription_request_without_boss`
+
+**Requests of learners without a student boss**
+
+What happens when a session requires the approval of a student boss and the learner has none.
+
+*Default: `skip`*
+
+
+### `session_subscription_request_max_sessions`
+
+**Maximum sessions per year**
+
+Sessions a learner can take in a year, pending requests included. 0 means no limit.
+
+*Default: `0`*
+
+
+### `session_subscription_request_max_hours`
+
+**Maximum teaching hours per year**
+
+Teaching hours a learner can take in a year, pending requests included. 0 means no limit.
+
+*Default: `0`*
+
+
+### `session_subscription_request_max_cost`
+
+**Maximum cost per year**
+
+Total cost of the sessions a learner can take in a year, pending requests included. 0 means no limit.
+
+*Default: `0`*
+
+
+### `session_subscription_request_year_start`
+
+**First day of the year for yearly limits**
+
+Month and day (MM-DD) on which the yearly limits start again.
+
+*Default: `01-01`*
+
+
+### `session_subscription_request_require_induction`
+
+**Require the induction session**
+
+A learner can only request a session after completing the induction session it names.
+
+*Default: `false`*
+
+
+### `session_subscription_request_link_days`
+
+**Validity of the approval link sent by email, in days**
+
+A student boss can decide on a request from the link in the email during this number of days.
+
+*Default: `14`*
+
+
+### `session_subscription_request_terms`
+
+**Default terms for subscription requests**
+
+Text learners accept when requesting a session that has no terms of its own. Leave empty to ask for no acceptance.
+
+*Default: empty*
+
 
 ### `teacher_can_select_course_template`
 
