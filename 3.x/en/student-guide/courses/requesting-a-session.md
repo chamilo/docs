@@ -1,6 +1,6 @@
 # Requesting a Session
 
-Some sessions need an approval before you can join them. In the sessions catalogue, these sessions have a **Request subscription** button.
+Some sessions need an approval before you can join them. In the sessions catalogue, these sessions have a **Request subscription** button (from v3.1).
 
 1. Click **Request subscription** on the session.
 2. If terms are shown, read them and tick the box to accept them.

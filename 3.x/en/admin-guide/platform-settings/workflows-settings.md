@@ -144,7 +144,7 @@ This setting defines the extra user field key (e.g., "company") that will be use
 
 **Enable session subscription requests**
 
-Learners request their subscription to sessions that require it, and their student boss and/or an administrator approve it. Each session chooses its own mode.
+Learners request their subscription to sessions that require it, and their student boss and/or an administrator approve it. Each session chooses its own mode. (from v3.1)
 
 *Default: `false`*
 
@@ -153,7 +153,7 @@ Learners request their subscription to sessions that require it, and their stude
 
 **Requests of learners without a student boss**
 
-What happens when a session requires the approval of a student boss and the learner has none.
+What happens when a session requires the approval of a student boss and the learner has none. (from v3.1)
 
 *Default: `skip`*
 
@@ -162,7 +162,7 @@ What happens when a session requires the approval of a student boss and the lear
 
 **Maximum sessions per year**
 
-Sessions a learner can take in a year, pending requests included. 0 means no limit.
+Sessions a learner can take in a year, pending requests included. 0 means no limit. (from v3.1)
 
 *Default: `0`*
 
@@ -171,7 +171,7 @@ Sessions a learner can take in a year, pending requests included. 0 means no lim
 
 **Maximum teaching hours per year**
 
-Teaching hours a learner can take in a year, pending requests included. 0 means no limit.
+Teaching hours a learner can take in a year, pending requests included. 0 means no limit. (from v3.1)
 
 *Default: `0`*
 
@@ -180,7 +180,7 @@ Teaching hours a learner can take in a year, pending requests included. 0 means 
 
 **Maximum cost per year**
 
-Total cost of the sessions a learner can take in a year, pending requests included. 0 means no limit.
+Total cost of the sessions a learner can take in a year, pending requests included. 0 means no limit. (from v3.1)
 
 *Default: `0`*
 
@@ -189,7 +189,7 @@ Total cost of the sessions a learner can take in a year, pending requests includ
 
 **First day of the year for yearly limits**
 
-Month and day (MM-DD) on which the yearly limits start again.
+Month and day (MM-DD) on which the yearly limits start again. (from v3.1)
 
 *Default: `01-01`*
 
@@ -198,7 +198,7 @@ Month and day (MM-DD) on which the yearly limits start again.
 
 **Require the induction session**
 
-A learner can only request a session after completing the induction session it names.
+A learner can only request a session after completing the induction session it names. (from v3.1)
 
 *Default: `false`*
 
@@ -207,7 +207,7 @@ A learner can only request a session after completing the induction session it n
 
 **Validity of the approval link sent by email, in days**
 
-A student boss can decide on a request from the link in the email during this number of days.
+A student boss can decide on a request from the link in the email during this number of days. (from v3.1)
 
 *Default: `14`*
 
@@ -216,7 +216,7 @@ A student boss can decide on a request from the link in the email during this nu
 
 **Default terms for subscription requests**
 
-Text learners accept when requesting a session that has no terms of its own. Leave empty to ask for no acceptance.
+Text learners accept when requesting a session that has no terms of its own. Leave empty to ask for no acceptance. (from v3.1)
 
 *Default: empty*
 

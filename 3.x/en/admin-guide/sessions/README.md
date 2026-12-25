@@ -9,7 +9,7 @@ Sessions are one of Chamilo's most powerful features. They allow you to deliver 
 * **[Careers and Promotions](careers-and-promotions.md)** — Define career paths and promotion workflows
 * **[Classes](classes.md)** — Manage learner classes for bulk enrollment
 * **[Session Admin Dashboard](session-admin-dashboard.md)** — Find a course of the URL and register a learner to it
-* **[Session Subscription Requests](subscription-requests.md)** — Let learners ask for a session and have the request approved
+* **[Session Subscription Requests](subscription-requests.md)** — Let learners ask for a session and have the request approved (from v3.1)
 
 ## Understanding Sessions
 

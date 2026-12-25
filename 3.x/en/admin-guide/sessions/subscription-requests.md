@@ -1,6 +1,6 @@
 # Session Subscription Requests
 
-Some sessions need an approval before a learner joins them. With subscription requests, the learner asks for the session in the sessions catalogue, and their student boss, an administrator, or both decide.
+Some sessions need an approval before a learner joins them. With subscription requests, the learner asks for the session in the sessions catalogue, and their student boss, an administrator, or both decide (from v3.1).
 
 The feature applies to sessions only, not to courses taken outside a session. It is disabled by default.
 
