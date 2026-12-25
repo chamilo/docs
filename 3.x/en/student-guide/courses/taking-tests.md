@@ -17,7 +17,7 @@ You may encounter any of a wide range of question types: single or multiple choi
 
 If a **time limit** is set, a countdown timer is shown on screen. When it runs out, your test is submitted automatically with whatever answers you've given so far — so keep an eye on it.
 
-### Select words questions
+### Select words questions **v3.1**
 
 For a **Select words** question, choose a group and click the words in the passage that belong to it. You can choose another group to classify more words. Click a marked word again to clear its selection. Leave words that do not belong to any requested group unmarked. Correct classifications earn points; marking distractors deducts points, down to zero. Read the instructions before moving to the next question.
 
@@ -45,7 +45,7 @@ If your teacher allowed more than one attempt, you'll see an option to start a n
 
 Essay-style, audio, file-upload, and Office-document answers can't be graded automatically — your teacher grades these manually (or with AI assistance, if your platform has AI grading enabled). Your score for these questions may not appear right away; check back after your teacher has had a chance to review them.
 
-### Submitting a Scratch project
+### Submitting a Scratch project **v3.1**
 
 If an open question asks you to submit a Scratch project, create and share your project on Scratch first. Copy its public project link (for example, `https://scratch.mit.edu/projects/123456789/`, using your own project ID) and paste the URL as your answer. Submit the test normally.
 

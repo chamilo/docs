@@ -1,4 +1,4 @@
-# Slack
+# Slack **v3.1**
 
 The Slack plugin sends Chamilo course notifications and reminders to a Slack workspace: new announcements, assignments and forum posts go to a channel, and grades and "you have not finished this course" reminders go to the learner as a direct message. Everything it uses is available on Slack's free plan.
 

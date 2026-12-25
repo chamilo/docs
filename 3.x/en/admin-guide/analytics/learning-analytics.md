@@ -29,7 +29,7 @@ Select a session in the **Session** field, then click **Search**. Until you sele
 * **Administrators** see every session of the current portal.
 * **Human Resources managers** see the sessions they follow.
 * **Session administrators** see the sessions they manage.
-* **Coaches** see the sessions they coach. A course coach only gets the columns of the courses they coach, and the learners of those courses. A general coach of the session sees every course.
+* **Coaches** see the sessions they coach. A course coach only gets the columns of the courses they coach, and the learners of those courses (from v3.1). A general coach of the session sees every course.
 
 ![The Works in session report for a session with two courses: one row per learner, with time spent, first and latest login, then the best score, progress and last sent work date of each course](../../.gitbook/assets/admin-works-in-session-report.png)
 

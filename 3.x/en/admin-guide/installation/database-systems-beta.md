@@ -1,4 +1,4 @@
-# Database systems (SQLite, PostgreSQL, SQL Server and Oracle, beta)
+# Database systems (SQLite, PostgreSQL, SQL Server and Oracle, beta) **v3.1**
 
 Chamilo is developed and supported on MySQL and MariaDB. The installation wizard also offers four **experimental** systems (SQLite, PostgreSQL, SQL Server and Oracle), so that fresh installations can be tried on them. Only the systems whose PHP extension is loaded on the server are offered (see [SQL Server and Oracle](#sql-server-and-oracle-beta) for what they need):
 

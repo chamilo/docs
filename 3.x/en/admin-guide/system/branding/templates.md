@@ -35,7 +35,7 @@ Teachers can use document templates when creating content in the Documents tool.
 2. Add new templates by uploading HTML files
 3. Templates become available to teachers when they create new documents
 
-### System Templates in Multi-URL Installations
+### System Templates in Multi-URL Installations **v3.1**
 
 An access URL represents a portal within a shared Chamilo installation. When an administrator creates a new system template from the **Templates** administration page, it belongs to the current portal. Teachers in that portal can use it in the Documents tool; teachers in other portals cannot see it or retrieve its private preview image.
 

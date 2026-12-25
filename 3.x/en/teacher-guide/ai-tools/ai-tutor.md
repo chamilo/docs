@@ -33,7 +33,7 @@ The provider used for the chat is configured by the administrator. If the AI Tut
 
 ![The AI Tutor chat interface showing a conversation between a learner and the AI](../../.gitbook/assets/ai-tutor-chat.png)
 
-Open the floating chat panel and select **AI Tutor** from its contacts. On small screens, use **Contacts** to return from a conversation to the contact list. Learners can:
+Open the floating chat panel and select **AI Tutor** from its contacts. On small screens, use **Contacts** to return from a conversation to the contact list (from v3.1). Learners can:
 
 * Type messages and receive AI-generated responses
 * View their conversation history

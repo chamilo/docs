@@ -48,7 +48,7 @@ Find a course in the list to access management options in the *Actions* column:
 
 > Deleting a course removes all content, learner data, grades, and tracking information permanently. Consider exporting the course first as a backup.
 
-After a course is deleted, its code stays reserved: no new course can use it. If you create a course with the same title, it gets another code, for example `MYCOURSE1` instead of `MYCOURSE`. Chamilo keeps a hidden record of the deleted course, so its internal ID is never given to a new course and the platform logs that mention it never point to the wrong course. The deleted course doesn't appear in the course list, the catalogue, statistics, searches or the API. Its address returns a "not found" error.
+After a course is deleted, its code is released: a new course can use it again. Chamilo keeps a hidden record of the deleted course, so only its internal ID stays reserved: it is never given to a new course, and the platform logs that mention it never point to the wrong course. The deleted course doesn't appear in the course list, the catalogue, statistics, searches or the API. Its address returns a "not found" error (from v3.1).
 
 ## Administrator integrations
 

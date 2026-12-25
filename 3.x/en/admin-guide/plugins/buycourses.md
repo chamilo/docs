@@ -55,7 +55,7 @@ The **course and session sales report** can be filtered by order status, user, d
 
 See [BuyCourses sales filters PR #9387](https://github.com/chamilo/chamilo-lms/pull/9387).
 
-## Messaging buyers from sales reports
+## Messaging buyers from sales reports **v3.1**
 
 A platform administrator can contact buyers directly from the course and session sales report or the service sales report. This is useful for following up on pending orders or communicating with customers who purchased a particular product.
 

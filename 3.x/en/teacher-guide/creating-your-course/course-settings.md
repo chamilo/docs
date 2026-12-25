@@ -121,7 +121,7 @@ These features are explained in the **AI Tools** section of this guide.
 
 ### Videoconference
 
-This section appears when the BigBlueButton plugin is enabled on your platform, unless your administrator has disabled the course settings of the plugin (in which case the portal settings apply to every course). It contains the options of the videoconference for this course:
+This section appears when the BigBlueButton plugin is enabled on your platform, unless your administrator has disabled the course settings of the plugin (in which case the portal settings apply to every course). It contains the options of the videoconference for this course (from v3.1):
 
 * **Record and store sessions** — Record the conferences of this course and list the recordings in the course
 * **Allow conference in groups** — Give each group of the course its own conference room. Only shown if the administrator allows conferences in course groups
@@ -130,7 +130,7 @@ This section appears when the BigBlueButton plugin is enabled on your platform, 
 
 As long as you have not saved an option for this course, it follows the default value set by the administrator, and the box shows that value. See [Group conferences](../collaboration-and-communication/video-conferencing.md#group-conferences) for what learners see.
 
-### Slack
+### Slack **v3.1**
 
 This section appears when the Slack plugin is enabled on your platform with a bot token. **Slack channel** is the ID of the channel your course's announcements, assignments, forum posts and deadline reminders are posted to. Leave it empty to use the platform's channel. See [Slack](../plugins/slack.md).
 

@@ -47,9 +47,9 @@ authentication:
         realm: "your-realm"
 ```
 
-Keycloak ignores `allow_create_new_users` and `allow_update_user_info`. The first login of a person who has no account always creates one, with the student role. Each login updates the name, the e-mail and the username, but never the role of an existing account.
+Keycloak ignores `allow_create_new_users` and `allow_update_user_info`. The first login of a person who has no account always creates one, with the student role. Each login updates the name, the e-mail and the username, but never the role of an existing account (from v3.1).
 
-A new account needs an e-mail address: if Keycloak does not return one, the login stops with a message. An account that is already linked to the Keycloak user can still log in, and keeps its current e-mail.
+A new account needs an e-mail address: if Keycloak does not return one, the login stops with a message. An account that is already linked to the Keycloak user can still log in, and keeps its current e-mail. (from v3.1)
 
 ### Facebook
 
@@ -65,11 +65,11 @@ authentication:
         graph_api_version: "v27.0"
 ```
 
-`graph_api_version` is optional; the default is `v27.0`. Meta retires each version of the Graph API after about two years. If your `authentication.yaml` sets a retired version such as `v20.0`, remove the key or change it to a [version that Meta still supports](https://developers.facebook.com/docs/graph-api/changelog/).
+`graph_api_version` is optional; the default is `v27.0` (from v3.1). Meta retires each version of the Graph API after about two years. If your `authentication.yaml` sets a retired version such as `v20.0`, remove the key or change it to a [version that Meta still supports](https://developers.facebook.com/docs/graph-api/changelog/).
 
-Facebook ignores `allow_create_new_users` and `allow_update_user_info`. The first login of a person who has no account always creates one, with the student role. Each login updates the name, the e-mail and the username, but never the role of an existing account.
+Facebook ignores `allow_create_new_users` and `allow_update_user_info`. The first login of a person who has no account always creates one, with the student role. Each login updates the name, the e-mail and the username, but never the role of an existing account (from v3.1).
 
-A new account needs an e-mail address. If the person does not share it with the app, or has none in their Facebook account, the login stops with a message. An account that is already linked to the Facebook user can still log in, and keeps its current e-mail and username.
+A new account needs an e-mail address. If the person does not share it with the app, or has none in their Facebook account, the login stops with a message. An account that is already linked to the Facebook user can still log in, and keeps its current e-mail and username. (from v3.1)
 
 ### Generic OAuth2
 
@@ -190,7 +190,7 @@ The provider is `keycloak`, `facebook` or `generic`. The CSV file has no header 
 
 For Azure, use `php bin/console app:azure-backfill-user-uid`, which reads the directory through Microsoft Graph.
 
-## Login records
+## Login records **v3.1**
 
 A login through any OAuth2 provider updates the last login date and the login history, as a password login does. If the user must enter a 2FA code, Chamilo records the login only after the correct code.
 

@@ -1,4 +1,4 @@
-# When Your Session Expires
+# When Your Session Expires **v3.1**
 
 For your security, Chamilo ends a session that has been inactive for a while, or whose connection was lost (a computer that went to sleep, a browser tab left in the background for a long time). If this happens while you are working, you do not lose your place.
 

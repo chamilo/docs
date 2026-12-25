@@ -6,7 +6,7 @@ Chamilo includes a built-in social network for connecting with other users on th
 
 Click **Social network** <img src="../.gitbook/assets/icons/mdi-sitemap-outline.svg" alt="Social network" data-size="line"> in the sidebar to expand it, then click **Home**. If this option isn't there at all, your administrator has disabled it for your platform — there's nothing missing on your end.
 
-The same expanded section also lists **Messages**, **My friends**, **Social groups** — and, a little unexpectedly, **My files** (your personal file storage) and **[Personal data](account-and-security/personal-data.md)** (review and export the personal data the platform holds about you). Those last two aren't social features; they're just grouped into this part of the sidebar.
+The same expanded section also lists **Messages**, **My friends**, **Social groups** — and, a little unexpectedly, **My files** (your personal file storage) and **[Personal data](account-and-security/personal-data.md)** (review and export (from v3.1) the personal data the platform holds about you). Those last two aren't social features; they're just grouped into this part of the sidebar.
 
 ## Your Social Wall
 
@@ -26,7 +26,7 @@ Posts and connections are the social side; sending someone a private message is 
 
 The floating chat panel is a separate real-time messaging feature from the [Inbox](inbox.md) and from a course's own Chat tool. Select an online contact to chat directly.
 
-On a phone or other narrow screen, open the floating chat button to view your contacts and select one to open a conversation. Select **Contacts** to return to the list and choose another conversation. Send your message before returning to the list: unsent text is cleared when you go back. Closing the panel leaves the floating chat button available to reopen it. On larger screens, the contact list and conversation are shown side by side.
+On a phone or other narrow screen, open the floating chat button to view your contacts and select one to open a conversation. Select **Contacts** to return to the list and choose another conversation (from v3.1). Send your message before returning to the list: unsent text is cleared when you go back. Closing the panel leaves the floating chat button available to reopen it. On larger screens, the contact list and conversation are shown side by side.
 
 If your administrator has enabled video chat and your browser supports WebRTC, an online contact can also show **Start video call**. Calls are one-to-one: an incoming call can be **Accepted** or **Declined**, and during the call you can mute the microphone, turn the camera on or off, or hang up. Your browser may ask for camera and microphone permission.
 

@@ -67,18 +67,18 @@ Each question can be marked as mandatory. If you don't, skipping any question wi
 
 After adding all questions:
 
-1. Open **Publish**. When publishing for the first time, eligible course or session learners are preselected. Review the selection under **Course users**; use **Select all**, **Clear**, or individual checkboxes and choose **Groups** as needed.
+1. Open **Publish**. When publishing for the first time, eligible course or session learners are preselected (from v3.1). Review the selection under **Course users**; use **Select all**, **Clear**, or individual checkboxes and choose **Groups** as needed.
 2. Enter the **Mail subject** and **E-mail message**. Use `**link**` where the survey invitation link should appear.
 3. Enable **Send mail** to send e-mail invitations. For repeat invitations, choose **Remind all selected users** or, when the anonymity settings permit it, **Remind only users who didn't answer**.
 4. Review the options and click **Publish survey**.
 
 Review the **Invited**, **Answered** and **Pending** information on the publication page. The visibility of individual response status depends on the survey's anonymity and the applicable settings. When **Anonymous access link** is available, it can also be shared with participants who were not individually invited; it is distinct from the personal links described below.
 
-### Invitation history
+### Invitation history **v3.1**
 
 Select **Invitation history** in the publication interface to review the date, subject, message and recipient count of previous invitation batches. Initial invitations and reminders are recorded separately, and the history is paginated. It is scoped to the current survey and course/session. A history entry records messages accepted by Chamilo, not proof of delivery to an external mailbox or that someone has answered. See [PR #9643](https://github.com/chamilo/chamilo-lms/pull/9643).
 
-### Inviting external participants by e-mail
+### Inviting external participants by e-mail **v3.1**
 
 For a published, open, standard anonymous survey in an eligible course/session context, **Additional email addresses** allows you to invite people who do not have a Chamilo account. Enter up to 50 addresses per publication, separated by commas, semicolons or line breaks. Keep **Send mail** enabled and **Hide survey invitation link** disabled, then publish the invitations.
 
@@ -88,7 +88,7 @@ This option is not available for non-anonymous surveys, special survey types or 
 
 ### Automatically inviting newly enrolled learners
 
-Enable **Automatically invite newly enrolled learners** on the publication form for an eligible published standard survey. Enable **Send mail**, provide the subject and message, include the survey link and publish without the reminder options enabled.
+Enable **Automatically invite newly enrolled learners** on the publication form for an eligible published standard survey (from v3.1). Enable **Send mail**, provide the subject and message, include the survey link and publish without the reminder options enabled.
 
 Chamilo stores this opt-in and the invitation message for subsequent eligible enrollments in the same course or session. It sends invitations to newly enrolled learners who have not already been invited while the survey is open. Learners already enrolled when the rule is enabled should be invited through the normal publication workflow. Turning off the option and publishing removes the automatic invitation rule.
 

@@ -109,7 +109,7 @@ class MyPluginEventSubscriber implements EventSubscriberInterface
 }
 ```
 
-### Sidebar Menu Entries
+### Sidebar Menu Entries **v3.1**
 
 A plugin can add entries to the left sidebar menu by listening to `Events::SIDEBAR_MENU_BUILD` (`chamilo.event.sidebar_menu_build`). When a logged-in user loads a page, the sidebar calls `GET /sidebar-menu/plugin-items`. That endpoint dispatches a `SidebarMenuBuildEvent` for the current user and returns the entries the subscribers added. They appear after the core plugin entries (Shop, RSS, etc.) and before **Agenda**.
 

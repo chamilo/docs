@@ -50,7 +50,7 @@ If the administrator has enabled image maps, insert an image in the HTML documen
 
 Use a preview or the learner view to check the links. The clickable areas scale with the displayed image. When image map authoring is disabled, existing image maps are retained; the authoring button is no longer available.
 
-### Interactive GeoGebra materials
+### Interactive GeoGebra materials **v3.1**
 
 To include an interactive graph or geometry activity in a web page, use the **GeoGebra** toolbar button when available. See [Interactive GeoGebra materials](math-formulas.md#interactive-geogebra-materials-chamilo-31) for the supported URL format, configuration and insertion steps.
 

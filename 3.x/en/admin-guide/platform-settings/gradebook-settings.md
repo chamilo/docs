@@ -143,7 +143,7 @@ Reduce gradebook load time by hiding the results table (but still giving access 
 *Default: `false`*
 
 
-### `gradebook_highlight_manual_validation`
+### `gradebook_highlight_manual_validation` **v3.1**
 
 **Highlight learners who completed a manual validation item**
 

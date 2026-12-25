@@ -27,7 +27,7 @@ The wizard checks your server environment:
 
 * **PHP version** is 8.3, 8.4, or 8.5
 * **Required PHP extensions** are installed (intl, gd, curl, zip, mbstring, xml, etc.)
-* **PHP extensions for the database**, listed in their own group under a separator: one per database system. A missing one is only a warning, but at least one must be available, otherwise the wizard does not let you go on. Only the systems with an available extension are offered in step 4.
+* **PHP extensions for the database**, listed in their own group under a separator: one per database system. A missing one is only a warning, but at least one must be available, otherwise the wizard does not let you go on. Only the systems with an available extension are offered in step 4. (from v3.1)
 * **Recommended PHP settings** — `date.timezone` is configured, adequate upload/memory limits
 * **Directory and file permissions** — `var/`, `config/`, and `public/upload/` are writable by the web server
 
@@ -55,7 +55,7 @@ Enter your database connection details:
 | **Database user** | A database user with full privileges on the specified database |
 | **Database password** | The password for the database user |
 
-The **Database system** list offers MySQL/MariaDB (the default and supported choice) and, as **beta** options, SQLite, PostgreSQL, SQL Server and Oracle, when their PHP extension is available. The fields above are those of MySQL/MariaDB; the other systems ask for slightly different ones (a file for SQLite, a service name for Oracle, a "trust the server certificate" box for SQL Server). See [Database systems (beta)](database-systems-beta.md).
+The **Database system** list offers MySQL/MariaDB (the default and supported choice) and, as **beta** options, SQLite, PostgreSQL, SQL Server and Oracle, when their PHP extension is available. The fields above are those of MySQL/MariaDB; the other systems ask for slightly different ones (a file for SQLite, a service name for Oracle, a "trust the server certificate" box for SQL Server). See [Database systems (beta)](database-systems-beta.md). (from v3.1)
 
 Click **Check database connection** to test. The wizard will not let you proceed until the connection is successful. If the database already exists, a warning is displayed.
 

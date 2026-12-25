@@ -14,7 +14,7 @@ Once enabled, C-Studio appears as an additional content type when you add a new 
 * Control navigation behavior for the page (hide menu, disable the top button, restart on each attempt)
 * Export the finished content as a SCORM package, or publish it directly as a learning path item
 
-## Reading aids in published content
+## Reading aids in published content **v3.1**
 
 The accessibility panel in the C-Studio player includes **Reading aids**. Learners can independently enable:
 

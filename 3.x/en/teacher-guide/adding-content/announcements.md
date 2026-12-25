@@ -22,7 +22,7 @@ Messages sent through announcements are sent to the learners both by e-mail *and
 
 The **Tags** button lets you identify a series of markers that will be dynamically replaced in the announcement **Content**. These are relatively intuitive, so we'll let you guess what they do.
 
-### Previewing an announcement before sending
+### Previewing an announcement before sending **v3.1**
 
 Before saving, click **Preview** to review the **Email preview** and the recipient list. The preview shows the subject, rendered email body, personalized tags, attachment information (when present) and the number of selected recipients.
 

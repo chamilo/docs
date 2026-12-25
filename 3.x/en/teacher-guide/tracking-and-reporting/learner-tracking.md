@@ -66,7 +66,7 @@ When **Allow private messages between teachers about a learner** (`message.priva
 
 The learner's report in one course, opened with the details button, also shows the learner's classes and the same **Messages** block.
 
-### Synthesis, Theoretical Time and Session Subscriptions
+### Synthesis, Theoretical Time and Session Subscriptions **v3.1**
 
 Three settings of the **Tracking** category in the platform settings add to the learner report. All three are off by default.
 

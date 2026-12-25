@@ -48,9 +48,9 @@ To assign or remove many users at once, open the **Edit users and URLs** page of
 
 The CSV file is comma-separated, with two columns: the username and the URL, for example `jdoe,https://campus.example.com/`. A first line `username,url` is optional. A URL without `http` at the start gets `https://`, and a missing final `/` is added. After the upload, a report gives the result of each line, for example a user or a URL that was not found. Both pages are reserved to global administrators.
 
-Courses work the same way, from the **Edit courses of an URL** page and its two buttons **Assign courses to URLs from CSV** and **Remove courses from URLs with a CSV file**. Their CSV file has two columns: the course code and the URL, for example `MATH101,https://campus.example.com/`, with an optional first line `code,url`. An administrator who manages only part of the URLs can only act on the courses and URLs they manage; the others are reported as not found.
+Courses work the same way, from the **Edit courses of an URL** page and its two buttons **Assign courses to URLs from CSV** and **Remove courses from URLs with a CSV file**. Their CSV file has two columns: the course code and the URL, for example `MATH101,https://campus.example.com/`, with an optional first line `code,url`. An administrator who manages only part of the URLs can only act on the courses and URLs they manage; the others are reported as not found (from v3.1).
 
-A user created from **Administration > Users > Add a user**, or with **Create new user** on the session admin registration page, gets access to the URL they were created on. If users log in through the **login-only URL**, enable **Give new users access to the login-only URL** (`registration.on_user_creation_automatically_add_access_to_login_only_url`, in **Administration > Settings > Registration**, off by default). New users created from those two pages then also get access to the login-only URL, with the same authentication method they have on their own URL, so they can log in there.
+A user created from **Administration > Users > Add a user**, or with **Create new user** on the session admin registration page, gets access to the URL they were created on. If users log in through the **login-only URL**, enable **Give new users access to the login-only URL** (`registration.on_user_creation_automatically_add_access_to_login_only_url`, in **Administration > Settings > Registration**, off by default). New users created from those two pages then also get access to the login-only URL, with the same authentication method they have on their own URL, so they can log in there (from v3.1).
 
 ### Per-URL Settings
 
@@ -91,7 +91,7 @@ Regardless of scope, the following stay reserved to an **unrestricted** Global A
 
 A scoped administrator can still manage everything *assigned to* the URLs in their subtree — users, courses, sessions, branding, and settings — just not the access URL entries themselves.
 
-## Keeping Only the Users and Sessions of One URL
+## Keeping Only the Users and Sessions of One URL **v3.1**
 
 To reduce a multi-URL platform to the users and sessions of a single access URL (for example, to move one URL to its own installation), two console commands delete everything that is not attached to that URL. Run them from the Chamilo application root, on a database you have backed up: the deletions cannot be undone.
 

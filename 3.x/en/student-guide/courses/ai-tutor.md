@@ -20,7 +20,7 @@ Look for the chat button (a floating speech-bubble icon) at the bottom of the sc
 
 ![The chat panel's contact list, with an AI Tutor entry above your regular contacts](../../.gitbook/assets/student-docked-chat-contacts.png)
 
-On a small screen, use **Contacts** to return from the conversation to the contact list.
+On a small screen, use **Contacts** to return from the conversation to the contact list. (from v3.1)
 
 Type your question and press **Enter** to send it (**Shift+Enter** inserts a line break instead of sending). The AI Tutor formats its answers with headings, lists, bold text, and code blocks where useful, so longer explanations stay readable.
 

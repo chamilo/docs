@@ -8,7 +8,7 @@ You can enable more than one authentication method at the same time. Each enable
 
 Keep the standard form enabled so platform administrators can always log in, even if an external provider is misconfigured.
 
-## A login page for one method
+## A login page for one method **v3.1**
 
 You can give an authentication method its own page with the `route` option in `config/authentication.yaml`. That page shows the home page with only this method: a page for an OAuth2 provider or CAS shows only its button, without the username/password form. The method then no longer appears on the standard login page, which keeps the other methods.
 

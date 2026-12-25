@@ -10,10 +10,10 @@ Chamilo supports multiple AI providers:
 |----------|-------------|
 | **Claude (Anthropic)** | Text generation, document analysis |
 | **DeepSeek** | Text generation |
-| **Google Gemini** | Text, image, video, audio generation |
-| **Grok** | Text, image, video, audio generation |
+| **Google Gemini** | Text, image, video, audio generation (from v3.1) |
+| **Grok** | Text, image, video, audio generation (from v3.1) |
 | **Mistral** | Text generation |
-| **OpenAI** | Text, image, video, audio generation |
+| **OpenAI** | Text, image, video, audio generation (from v3.1) |
 
 Each provider can be configured for different types of AI tasks:
 
@@ -51,7 +51,7 @@ In the platform settings, navigate to the **AI Helpers** section:
 
 You can configure multiple providers. The first provider in the configuration becomes the default.
 
-#### Reading PDF documents
+#### Reading PDF documents **v3.1**
 
 Features that work from a PDF (such as **Test from document**) can read it in three ways: through the provider's document service (add a `document_process` block to the provider — OpenAI, Grok and DeepSeek), through the provider's text service with the PDF attached (Claude, Gemini and Mistral, no extra configuration), or by extracting the text on the Chamilo server (any provider, no extra software). The order in which these are tried is the **PDF processing order** setting of the AI Helpers section.
 
@@ -189,9 +189,9 @@ Every AI feature sends content to a third-party company, outside your servers an
 * **Retention is decided by the provider** — Providers may keep requests for abuse monitoring or other purposes, and some use data for training unless you opt out or use a business or API plan that excludes it. Read the provider's terms and data-processing agreement; Chamilo cannot enforce them.
 * **Where the data is processed** — Check the provider's regions and sub-processors against your legal requirements (GDPR transfers, sector rules, contracts with your own clients).
 * **Keep the keys safe** — API keys sit in the `ai_providers` setting. Use a key dedicated to Chamilo, set spending limits at the provider, and rotate it if it may have leaked.
-* **Provider errors are not shown to users** — Chamilo logs the provider's error text in the server log and shows users only a category (quota, rate limit, document too long, and so on). Check the log when a feature keeps failing.
+* **Provider errors are not shown to users** — Chamilo logs the provider's error text in the server log and shows users only a category (quota, rate limit, document too long, and so on). Check the log when a feature keeps failing. (from v3.1)
 
-### Uploaded documents
+### Uploaded documents **v3.1**
 
 When a PDF is read through a provider's **document API**, the whole file is uploaded to the provider, not only its text. What happens to the copy afterwards depends on the provider:
 

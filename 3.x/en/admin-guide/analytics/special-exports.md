@@ -1,4 +1,4 @@
-# Special Exports
+# Special Exports **v3.1**
 
 **Analytics > Special exports** builds one zip file with the documents of your courses. It is meant for an instructional controller who needs all the course documents of the platform in one step, or the documents of a chosen set of courses and of the sessions in which those courses are used.
 

@@ -14,7 +14,7 @@ The workflow is:
 
 ### Automatic certificates on SCORM completion
 
-When a SCORM learning path is the sole certifying activity in a course or session, Chamilo can generate the certificate as soon as the enrolled learner reaches 100% progress, without requiring a page reload or a separate certificate step.
+When a SCORM learning path is the sole certifying activity in a course or session, Chamilo can generate the certificate as soon as the enrolled learner reaches 100% progress, without requiring a page reload or a separate certificate step (from v3.1).
 
 To configure this workflow, open the course's root assessment category, enable **Generate certificates**, set the minimum certification score and add the SCORM learning path as its only linked activity. The activity link must be visible and have a positive weight. The root category itself may be hidden.
 

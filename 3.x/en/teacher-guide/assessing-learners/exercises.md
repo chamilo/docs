@@ -20,7 +20,7 @@ The exercises tool (also called "tests") lets you create quizzes and exams with 
 |---------|---------|-------------|
 | **Question layout** | All on one page / One per page | Show all questions at once or one at a time |
 | **Hide question titles** | Yes / No | Whether to show question titles to learners |
-| **Hide question type** | Yes / No | Whether to show learners the type of each question (for example "Unique answer") next to its number, while they take the test and on its result page. A teacher correcting an attempt still sees it |
+| **Hide question type** | Yes / No | Whether to show learners the type of each question (for example "Unique answer") next to its number, while they take the test and on its result page. A teacher correcting an attempt still sees it (from v3.1) |
 | **Show previous button** | Yes / No | Allow learners to go back to previous questions |
 | **Prevent backwards navigation** | Yes / No | Force learners to answer in order without going back |
 
@@ -104,7 +104,7 @@ Chamilo offers a rich set of question types organized into several categories:
 
 * **Multiple choice (single answer)** — Learner selects one correct answer from a list of options
 * **Single answer with images** — Same as above, but answer options are displayed as images
-* **True / False** — A simple question with two predefined choices and exactly one correct answer (see the instructions below)
+* **True / False** — A simple question with two predefined choices and exactly one correct answer (see the instructions below) (from v3.1)
 
 ### Multiple Choice
 
@@ -122,12 +122,12 @@ Chamilo offers a rich set of question types organized into several categories:
 * **Matching** — Learner connects items from two columns
 * **Matching (draggable)** — Same concept, but with a drag-and-drop interface
 * **Draggable** — Drag items into the correct positions
-* **Select words** — Classify individual words in a passage into one or more teacher-defined groups (one group per word)
+* **Select words** — Classify individual words in a passage into one or more teacher-defined groups (one group per word) (from v3.1)
 
 ### Open-Ended
 
 * **Free answer (essay)** — Learner writes a text response. Requires manual grading (or AI-assisted grading if configured)
-* **Oral expression** — Learner records an audio response using their microphone. While recording, **Pause recording** and **Resume recording** stop and continue the same recording as many times as needed, before **Stop recording** ends it. **Recording help** opens a short explanation of these steps. **Add text** opens an editor to write a text alongside the audio; it is saved with the recording, or on its own, and is shown below the learner's audio on the result page and in correction mode
+* **Oral expression** — Learner records an audio response using their microphone. While recording, **Pause recording** and **Resume recording** stop and continue the same recording as many times as needed, before **Stop recording** ends it. **Recording help** opens a short explanation of these steps. **Add text** opens an editor to write a text alongside the audio; it is saved with the recording, or on its own, and is shown below the learner's audio on the result page and in correction mode (from v3.1)
 * **Upload answer** — Learner uploads a file as their answer
 
 ### Hotspot
@@ -157,7 +157,7 @@ Chamilo offers a rich set of question types organized into several categories:
 6. Set the **difficulty level** and **category** (useful for random selection and reporting)
 7. Save
 
-### Creating a simple True / False question
+### Creating a simple True / False question **v3.1**
 
 1. In the question type selector, choose **True / False** (the dedicated simple question type, not a series of true/false statements).
 2. Enter the question text. Chamilo supplies the two answer choices in the course language.
@@ -192,7 +192,7 @@ Scratch projects can be used as examples and learner submissions in the existing
 
 The in-page preview requires both **Allow insertion of widgets** (`editor.enabled_insertHtml`) and **Allow iframes in HTML Editor** (`editor.enable_iframe_inclusion`) in [Editor Settings](../../admin-guide/platform-settings/editor-settings.md). If embedding is disabled, the link to Scratch remains available. Projects must be publicly accessible, and the browser must be able to reach Scratch. Chamilo stores the submitted link; it does not host the Scratch project or automatically grade its behavior.
 
-### Removing several questions from an exercise
+### Removing several questions from an exercise **v3.1**
 
 In the editable question list of an exercise, select the checkboxes next to the questions to remove (or use **Select all**). Check the selection count, click **Delete selected** and confirm.
 

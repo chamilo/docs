@@ -1,4 +1,4 @@
-# Short URLs
+# Short URLs **v3.1**
 
 Chamilo can issue short links for long URLs within the current portal, for example when an administrator needs to share an existing invitation link. This is an API feature; it does not replace the normal course invitation workflow or change the URLs automatically sent by existing email templates.
 

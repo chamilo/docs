@@ -1,4 +1,4 @@
-# CampusConnect
+# CampusConnect **v3.1**
 
 CampusConnect is an experimental Chamilo plugin for sharing course references between institutions through an ECS8 (E-Learning Community Server) installation. It provides a first academic workflow for discovering external courses, assigning them to learners and sending remote enrolment requests.
 

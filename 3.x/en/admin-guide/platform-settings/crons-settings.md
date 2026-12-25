@@ -46,7 +46,7 @@ Default number of days ahead to scan for certificates about to expire, used unle
 
 *Default: `30`*
 
-### `cron_training_follow_up_enabled`
+### `cron_training_follow_up_enabled` **v3.1**
 
 **Enable training follow-up emails**
 
@@ -54,7 +54,7 @@ Enable recurring training reminders on this access URL. Configure the command se
 
 *Default: `false`*
 
-### `cron_training_follow_up_interval_days`
+### `cron_training_follow_up_interval_days` **v3.1**
 
 **Training follow-up interval (days)**
 
@@ -62,7 +62,7 @@ Minimum interval before the first reminder and between delivery attempts, from 1
 
 *Default: `7`*
 
-### `cron_training_follow_up_criterion`
+### `cron_training_follow_up_criterion` **v3.1**
 
 **Training follow-up recipients**
 
@@ -70,7 +70,7 @@ Choose incomplete learning paths (`progress`), certificate not issued (`certific
 
 *Default: `progress`*
 
-### `cron_training_follow_up_subject`
+### `cron_training_follow_up_subject` **v3.1**
 
 **Training follow-up email subject**
 
@@ -78,7 +78,7 @@ Reusable plain-text subject (maximum 255 bytes, no line breaks).
 
 *Default: `Training reminder: ((course_name))`*
 
-### `cron_training_follow_up_body`
+### `cron_training_follow_up_body` **v3.1**
 
 **Training follow-up email template**
 
@@ -159,7 +159,7 @@ The targeted mode processes only enrollment-relative announcements. Review the d
 
 ## Recurring Training Follow-up Emails
 
-Use this job to remind learners about incomplete training **in sessions**. It is separate from certificate expiry reminders, scheduled announcements and manual course automation. Direct course enrollments outside a session are not processed by this job.
+Use this job to remind learners about incomplete training **in sessions**. It is separate from certificate expiry reminders, scheduled announcements and manual course automation. Direct course enrollments outside a session are not processed by this job. (from v3.1)
 
 1. Upgrade Chamilo to the schema that includes training follow-up settings and delivery tracking (see [PR #9687](https://github.com/chamilo/chamilo-lms/pull/9687)).
 2. Configure the interval, recipient criterion, subject and message under **Cron Jobs** for the relevant portal. Each access URL must explicitly enable sending; inheriting the main portal's enabled setting is not sufficient.
@@ -222,7 +222,7 @@ php bin/console app:send-training-follow-ups --portal=PORTAL_ID --send
 
 The command reports checked, due, sent, failed and skipped counts. Delivery attempts are tracked per portal and course-session enrollment to prevent repeated delivery within the interval. Failed deliveries are eligible again after the interval; unresolved delivery claims are not automatically retried because the mail transport may already have accepted them. Investigate logs and unresolved claims before rerunning. A sent status does not guarantee delivery to the mailbox.
 
-## Open Badges 3.0 signing and maintenance
+## Open Badges 3.0 signing and maintenance **v3.1**
 
 The `security.open_badges3_self_service` setting allows learners to request signed badges and opts a portal into automatic issuer provisioning. Schedule the following Symfony command under the dedicated signing operator account, once per installation:
 

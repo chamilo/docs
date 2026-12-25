@@ -9,7 +9,7 @@ Not every Chamilo platform allows visitors to sign themselves up — a school or
 * Ask your institution or platform administrator to create an account for you, or
 * Ask your teacher for a **course invitation** — a one-time link sent to your e-mail address that lets you register directly, even on a platform where general registration is closed, and immediately subscribes you to that teacher's course once you finish. See [What the Invited Person Sees](../../teacher-guide/assessing-learners/subscribing-users.md#what-the-invited-person-sees) for how this looks from your side.
 
-## Where the Form Lives
+## Where the Form Lives **v3.1**
 
 The registration form is served at **`/register`** on your platform (for example `https://your-platform.example/register`). The **Sign up** button on the login page leads there. Older links keep working: `/registration` and `main/auth/registration.php` (including links in invitation e-mails and direct course links) both redirect to `/register` and keep their parameters, so a course invitation link still pre-fills and locks the invited e-mail address.
 

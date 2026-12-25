@@ -2,7 +2,7 @@
 
 This section covers everything you need to install and configure Chamilo 3.0 on your server.
 
-Chamilo 3.0 is a PHP application built on the Symfony framework. It can run on most Linux-based servers, has been installed and runs on Windows Server with IIS, and supports MySQL and MariaDB backends (SQLite, PostgreSQL, SQL Server and Oracle are available as experimental options, see [Database Systems](database-systems-beta.md)).
+Chamilo 3.0 is a PHP application built on the Symfony framework. It can run on most Linux-based servers, has been installed and runs on Windows Server with IIS, and supports MySQL and MariaDB backends (SQLite, PostgreSQL, SQL Server and Oracle are available as experimental options from v3.1, see [Database Systems](database-systems-beta.md)).
 
 ## Installation Steps
 
@@ -12,7 +12,7 @@ Chamilo 3.0 is a PHP application built on the Symfony framework. It can run on m
 4. **[Cloud Storage](cloud-storage.md)** — Set up cloud storage backends (optional)
 5. **[Email Configuration](email-configuration.md)** — Configure email delivery
 6. **[Upgrading](upgrading.md)** — Upgrade from a previous version
-7. **[Database Systems (Beta)](database-systems-beta.md)** — Try a fresh installation on SQLite or PostgreSQL, or configure SQL Server or Oracle by hand (experimental)
+7. **[Database Systems (Beta)](database-systems-beta.md)** — Try a fresh installation on SQLite or PostgreSQL, or configure SQL Server or Oracle by hand (experimental) (from v3.1)
 
 ## Quick Overview
 

@@ -99,6 +99,11 @@ no course-settings changes. Details in `localize-screenshots.md`, Step 4.
 * A new page must be added to that space's `SUMMARY.md`, or it won't appear in
   the navigation. When moving or renaming a page, fix the relative links that
   point to it.
+* Mark anything that first ships in an unreleased version (say v3.1):
+  `**v3.1**` on a new page title or section heading, `(from v3.1)` in running
+  text and index entries. Check the Chamilo code: the feature is in `master`
+  but not in the latest release or its maintenance branch. If other pages link
+  to a heading, put the note in the section text instead.
 * Use relative links between pages (`../../x.md`, `page.md#anchor`), never
   absolute URLs to the published site.
 * `<version>/en/CHANGELOG.md` records page changes per release (see

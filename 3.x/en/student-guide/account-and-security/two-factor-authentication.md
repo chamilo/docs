@@ -29,7 +29,7 @@ If your administrator allows a grace period, the page displays a deadline and a 
 
 ## Signing In With 2FA Enabled
 
-After entering your username and password as usual, the login form shows **Authentication code or recovery code**. Enter the current 6-digit code from your authenticator app, or an unused recovery code, and submit. If a code has already been used, wait for a fresh code from your app.
+After entering your username and password as usual, the login form shows **Authentication code or recovery code**. Enter the current 6-digit code from your authenticator app, or an unused recovery code, and submit. If a code has already been used, wait for a fresh code from your app. (from v3.1)
 
 ## If You Lose Access to Your Authenticator App
 
@@ -37,16 +37,16 @@ In Chamilo 3.1, recovery codes let you sign in if you cannot access your authent
 
 If you have no recovery codes or cannot complete the required setup, contact your platform administrator for an identity-verified reset. Do not send your password, authenticator setup key or recovery codes to support.
 
-### Managing recovery codes
+### Managing recovery codes **v3.1**
 
 Mandatory enrolment displays a set of recovery codes automatically. If you enabled 2FA voluntarily or already had it enabled before upgrading, open **My profile > Change password** and select **Regenerate recovery codes** to create a set while you still have your authenticator. Enter a current authentication code and click **Verify**. Save the new codes when displayed; generating a new set invalidates every previous recovery code.
 
 ## Disabling 2FA
 
-If 2FA is optional for your account, go back to **Change password**, uncheck **Enable two-factor authentication (2FA)**, enter your current password and a valid authenticator code, and submit. If your role requires 2FA, you cannot disable it yourself.
+If 2FA is optional for your account, go back to **Change password**, uncheck **Enable two-factor authentication (2FA)**, enter your current password and a valid authenticator code, and submit. If your role requires 2FA, you cannot disable it yourself. (from v3.1)
 
 ## Tips
 
 * **Set it up before you need it** — enabling 2FA takes a minute and meaningfully protects your account.
-* **Keep your authenticator app accessible and save recovery codes securely** — do not store them only on the device you use for authentication.
+* **Keep your authenticator app accessible and save recovery codes securely** — do not store them only on the device you use for authentication. (from v3.1)
 * **Don't share your 2FA codes** — anyone with your password and a valid code can sign in as you.

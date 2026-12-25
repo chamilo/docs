@@ -1,6 +1,6 @@
 # User Remote Services
 
-The **User Remote Services** plugin gives users links to external services that need to know who they are. Each link adds the user's identity and a signed hash to the service URL, so the service can check that the request comes from Chamilo. The services appear in the left sidebar menu, and you choose which roles see each one.
+The **User Remote Services** plugin gives users links to external services that need to know who they are. Each link adds the user's identity and a signed hash to the service URL, so the service can check that the request comes from Chamilo. The services appear in the left sidebar menu, and you choose which roles see each one (from v3.1).
 
 ## Setting Up the Plugin
 
@@ -18,15 +18,15 @@ Open the plugin's administration page from the **Plugins** block of the administ
 
 1. Under **Add remote service**, enter the **Service title**: the label of the menu entry.
 2. Enter the **Service web site location (URL)**, which must start with `http://` or `https://`.
-3. Under **Icon**, click the icon shown before the title in the menu. The globe is selected by default.
-4. Under **Roles**, check the roles that may see the service. Leave every role unchecked to show it to all logged-in users.
+3. Under **Icon**, click the icon shown before the title in the menu. The globe is selected by default (from v3.1).
+4. Under **Roles**, check the roles that may see the service. Leave every role unchecked to show it to all logged-in users (from v3.1).
 5. Click **Add service to menu bar**.
 
-The **Current services** table lists each service with its icon and its roles, or **All users** when it has none.
+The **Current services** table lists each service with its icon and its roles, or **All users** when it has none (from v3.1).
 
-To change the icon of a service, click **Change icon** in its row, click another icon, then click **Save icon**. The icons come from a fixed list; a service added before this option existed keeps the globe until you change it.
+To change the icon of a service, click **Change icon** in its row, click another icon, then click **Save icon**. The icons come from a fixed list; a service added before this option existed keeps the globe until you change it (from v3.1).
 
-## Choosing Who Sees a Service
+## Choosing Who Sees a Service **v3.1**
 
 A service with roles appears in the menu only for the users who hold one of those roles themselves. The role hierarchy does not apply here: a teacher does not see a service reserved to **Learner**, and an administrator does not see a service reserved to **Teacher**. Check every role that should see it, including **Administrator** if you want it in your own menu.
 

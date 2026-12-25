@@ -1,12 +1,12 @@
 # Test to PDF
 
-Test to PDF <img src="../../.gitbook/assets/icons/mdi-file-pdf-box.svg" alt="Test to PDF" data-size="line"> exports a course test's questions to a printable PDF — questions only, answers only, both together, or a detailed teacher report — useful for a paper version of a test or for reviewing the question pool.
+Test to PDF <img src="../../.gitbook/assets/icons/mdi-file-pdf-box.svg" alt="Test to PDF" data-size="line"> exports a course test's questions to a printable PDF — questions only, answers only, both together, or a detailed teacher report (from v3.1) — useful for a paper version of a test or for reviewing the question pool.
 
 ## Accessing the Tool
 
 Once enabled, a **Test to PDF** tool appears on your course homepage for users allowed to edit the course or session, listing its available tests. Each row offers **Download questions**, **Download answers**, **Download all**, and **Download detailed report**. The first three export formats are unchanged.
 
-## Detailed Reports
+## Detailed Reports **v3.1**
 
 Select **Download detailed report** to generate a teacher copy containing correct answers for supported question types, category memberships, difficulty levels and configured points. The answer key appears below each exported question when available.
 

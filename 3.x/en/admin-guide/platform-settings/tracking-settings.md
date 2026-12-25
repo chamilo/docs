@@ -110,7 +110,7 @@ Minimum age of deleted exercise attempts and learning-path progress before perma
 
 See [exercise and LP recycle bins PR #9383](https://github.com/chamilo/chamilo-lms/pull/9383).
 
-### `display_session_subscription_column`
+### `display_session_subscription_column` **v3.1**
 
 **Subscription column in the learner sessions report**
 
@@ -122,7 +122,7 @@ The column only appears in the sessions the current user can manage (administrat
 
 See [Learner report across all courses](../../teacher-guide/tracking-and-reporting/learner-tracking.md#learner-report-across-all-courses).
 
-### `improve_tracking_in_mystudent_php`
+### `improve_tracking_in_mystudent_php` **v3.1**
 
 **Sessions progress summary in the learner report**
 
@@ -130,7 +130,7 @@ In the reporting page of a learner, show the average progress in each session, t
 
 *Default: `false`*
 
-### `display_theoretical_time`
+### `display_theoretical_time` **v3.1**
 
 **Show the theoretical time of courses**
 

@@ -40,7 +40,7 @@ A couple of related figures live inside the course itself rather than here:
 
 ## My Learning Coach
 
-If your institution and teacher have enabled personal Student Success analyses, the course homepage offers **My learning coach**. This is separate from the My Progress report and from the teacher's AI coach.
+If your institution and teacher have enabled personal Student Success analyses, the course homepage offers **My learning coach**. This is separate from the My Progress report and from the teacher's AI coach. (from v3.1)
 
 1. Open **My learning coach** from the course homepage.
 2. Read the **Privacy notice**, tick **I understand** and click **Continue**. The notice tells you whether teachers can see your new analyses and how long content is retained when scheduled cleanup is enabled.

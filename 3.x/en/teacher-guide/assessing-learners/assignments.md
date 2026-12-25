@@ -28,7 +28,7 @@ And once learners have submitted their assignments, you can:
 * Upload all corrections in a big ZIP
 * Delete all corrections you submitted (this doesn't delete the learners' submissions)
 
-### Multiple files and submission limits
+### Multiple files and submission limits **v3.1**
 
 In the assignment form, expand **Advanced settings** to configure how many files and submissions a learner may send:
 
@@ -56,7 +56,7 @@ If several group categories exist, select the category whose groups should recei
 Learners open the assignment and:
 
 1. Click **Upload file** or the submission button
-2. Select a file from their computer, or select several files together if multiple-file submissions are enabled (or write text directly, depending on configuration)
+2. Select a file from their computer, or select several files together if multiple-file submissions are enabled (from v3.1) (or write text directly, depending on configuration)
 3. Add an optional comment
 4. Submit
 
@@ -143,7 +143,7 @@ Individual submission actions:
 * **Move** — Transfer a submission between assignment folders (e.g. if the student submitted in the wrong assignment)
 * **Visibility** — Control whether learners can see each other's submissions
 
-## Duplicating an assignment into a session
+## Duplicating an assignment into a session **v3.1**
 
 Open the **Assignments** tool from a course within the target session. Teachers with the appropriate permissions can see eligible base-course assignments marked **Original assignment** in the session's assignment list. Use **Duplicate** on an eligible original and confirm the action to create its session-specific copy.
 
@@ -171,7 +171,7 @@ A selection is required for the selective action. Check the recipient list befor
 
 ## Pending assignments across your courses
 
-**Pending assignments** lists, in one table, the work learners sent in all the courses you correct, so that you can see what is left to correct without opening each course. It shows the course, the assignment, the learner, the submission, its score, the date it was sent, whether it has been reviewed, and whether a correction was uploaded.
+**Pending assignments** lists, in one table, the work learners sent in all the courses you correct, so that you can see what is left to correct without opening each course (from v3.1). It shows the course, the assignment, the learner, the submission, its score, the date it was sent, whether it has been reviewed, and whether a correction was uploaded.
 
 * Filter the list by **Course** and by **Status** (**All**, **Not reviewed**, **Reviewed**), then click **Search**. Click a column header to sort by it.
 * **Preview** opens the submitted file in a new tab. An HTML file is shown in the correction dialog instead, as in the assignment tool.

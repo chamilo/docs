@@ -32,7 +32,7 @@ A course description is made of up to eight independent sections. Each one is op
 
 Each section you add appears as its own card in the tool. Use the **Edit** <img src="../../.gitbook/assets/icons/mdi-pencil.svg" alt="Edit" data-size="line"> and **Delete** <img src="../../.gitbook/assets/icons/mdi-delete.svg" alt="Delete" data-size="line"> icons on a card to update or remove it later.
 
-## Reordering Sections
+## Reordering Sections **v3.1**
 
 Use **Move up** or **Move down** on a section card to change its position among the sections you can manage. The order is saved without changing the content of the sections. In a session, only eligible sections belonging to that session can be reordered; inherited base-course sections and sections with individual or group restrictions are not moved. The order is retained during course copying and restoration.
 

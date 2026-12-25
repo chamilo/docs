@@ -1,4 +1,4 @@
-# Slack
+# Slack **v3.1**
 
 If your administrator has enabled the Slack plugin, Chamilo posts the news of your course to a Slack channel: new announcements, new assignments and new forum threads and replies, plus a reminder before an assignment deadline. Learners who are in your Slack workspace can also receive their grades and course reminders as a direct message.
 

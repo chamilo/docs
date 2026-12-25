@@ -24,10 +24,10 @@ Creating a delineation question requires a test with **direct feedback** and the
 
 The two question editors behave differently:
 
-* **Legacy teacher form and legacy result rendering:** the thresholds are optional. An empty choice means "not set".
-* **Vue question editor and Vue test player:** the editor always saves the three thresholds, and a new question starts with **minimum overlap 80, maximum excess 20, maximum missing 20**. The player uses the same values when a question has none saved, so an outline is *Acceptable* only when it covers at least 80% of your outline, with at most 20% outside of it and at most 20% missing. Change the three values in the editor to make the question stricter or more lenient: for small structures, lower the minimum overlap.
+* **Legacy teacher form and legacy result rendering:** the thresholds are optional. An empty choice means "not set". (from v3.1)
+* **Vue question editor and Vue test player:** the editor always saves the three thresholds, and a new question starts with **minimum overlap 80, maximum excess 20, maximum missing 20**. The player uses the same values when a question has none saved, so an outline is *Acceptable* only when it covers at least 80% of your outline, with at most 20% outside of it and at most 20% missing. Change the three values in the editor to make the question stricter or more lenient: for small structures, lower the minimum overlap. (from v3.1)
 
-## Questions without thresholds (legacy form and legacy result rendering)
+## Questions without thresholds (legacy form and legacy result rendering) **v3.1**
 
 "No verdict until thresholds are set" applies to the legacy form and the legacy result rendering only. If you leave the thresholds empty there, the question cannot validate attempts: the learner sees the three figures without a verdict and without green or red colours, and the test goes on normally, as if the question had no scenario (no failure routing).
 

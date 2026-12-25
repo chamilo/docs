@@ -13,7 +13,7 @@ If a plugin you've activated doesn't show up here, that's expected — it means 
 ## In This Chapter
 
 * **[Managing Plugins](managing-plugins.md)** — Install, activate, configure, and deactivate plugins
-* **[BuyCourses Payments and Recurring Services](buycourses.md)** — Configure payment gateways, renewals, service payment history and purchase-attempt reminders
-* **[User Remote Services](user-remote-services.md)** — Show external services in the sidebar menu, by role, with signed user links
-* **[CampusConnect](campusconnect.md)** — Pilot ECS course exchange, academic assignments and remote enrolment requests
-* **[Slack](slack.md)** — Send course announcements, assignments, forum posts, grades and reminders to a Slack workspace
+* **[BuyCourses Payments and Recurring Services](buycourses.md)** — Configure payment gateways, renewals, service payment history and purchase-attempt reminders (from v3.1)
+* **[User Remote Services](user-remote-services.md)** — Show external services in the sidebar menu, by role (from v3.1), with signed user links
+* **[CampusConnect](campusconnect.md)** — Pilot ECS course exchange, academic assignments and remote enrolment requests (from v3.1)
+* **[Slack](slack.md)** — Send course announcements, assignments, forum posts, grades and reminders to a Slack workspace (from v3.1)

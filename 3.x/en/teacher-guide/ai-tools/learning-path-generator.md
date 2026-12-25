@@ -27,7 +27,7 @@ Look for the **AI Generator** section within the learning path creation interfac
 
 ## Generating Audio Narration
 
-When a speech provider has been configured by the administrator, the AI Generator offers **Generate audio narration for each page**.
+When a speech provider has been configured by the administrator, the AI Generator offers **Generate audio narration for each page** (from v3.1).
 
 1. Configure the learning path topic and choose at most five content pages.
 2. Open the advanced settings, tick **Generate audio narration for each page** and select an **Audio provider**.

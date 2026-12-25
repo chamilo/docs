@@ -29,7 +29,7 @@ Before assigning a course coach, check that:
 | `GET` | `/api/session_rel_users?session={id}&user={id}&relationType=2` | Find the session relation of a coach |
 | `GET` | `/api/session_rel_course_rel_users?session={id}&course={id}&user={id}` | Find the course assignment of a coach |
 | `DELETE` | `/api/session_rel_course_rel_users/{id}` | Stop coaching one course of the session |
-| `DELETE` | `/api/session_rel_users/{id}` | Remove a coach from the session |
+| `DELETE` | `/api/session_rel_users/{id}` | Remove a coach from the session (from v3.1) |
 
 ## Assigning a course coach
 
@@ -69,23 +69,23 @@ DELETE /api/session_rel_course_rel_users/128
 Authorization: Bearer <admin-token>
 ```
 
-To remove the coach from the session, delete their session relation:
+To remove the coach from the session, delete their session relation (from v3.1):
 
 ```http
 DELETE /api/session_rel_users/416
 Authorization: Bearer <admin-token>
 ```
 
-Both answer `204 No Content`. Removing a course coach from the session also removes every course they coach in that session, so that no course assignment is left without its session relation. Their coaching in other sessions is not affected.
+Both answer `204 No Content`. Removing a course coach from the session also removes every course they coach in that session, so that no course assignment is left without its session relation. Their coaching in other sessions is not affected. (from v3.1)
 
 | Status | When |
 |--------|------|
 | `403` | The caller is not a platform administrator |
 | `404` | The relation does not exist or, in a multi-URL installation, its session does not belong to the current access URL |
-| `422` | The relation is not a coach one. Remove learners with the [Session Student Enrollment API](session-students.md); HR managers and session administrators are managed from the session administration |
+| `422` | The relation is not a coach one. Remove learners with the [Session Student Enrollment API](session-students.md); HR managers and session administrators are managed from the session administration (from v3.1) |
 
 ## Implementation
 
 * Resources: `src/CoreBundle/Entity/SessionRelUser.php` and `src/CoreBundle/Entity/SessionRelCourseRelUser.php`
-* Coach removal: `src/CoreBundle/State/SessionRelUserDeleteProcessor.php`
-* Tests: `tests/CoreBundle/Api/SessionRelUserDeleteApiTest.php`
+* Coach removal: `src/CoreBundle/State/SessionRelUserDeleteProcessor.php` (from v3.1)
+* Tests: `tests/CoreBundle/Api/SessionRelUserDeleteApiTest.php` (from v3.1)

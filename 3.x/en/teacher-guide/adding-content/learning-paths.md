@@ -45,11 +45,11 @@ Click **Add an item** and choose what to add:
 | **Survey** | A link to a survey |
 | **Certificate** | A special page to trigger the generation of a completion certificate or the awarding of skills |
 
-### Adding interactive GeoGebra materials
+### Adding interactive GeoGebra materials **v3.1**
 
 When editing a document item in the learning path builder, you can insert a public GeoGebra material using the **GeoGebra** toolbar button, if your administrator allows widgets and iframes. See [Interactive GeoGebra materials](math-formulas.md#interactive-geogebra-materials-chamilo-31) for the accepted link format and the steps to insert and test a material.
 
-### Adding several tests at once
+### Adding several tests at once **v3.1**
 
 In the Learning Path Editor, choose the destination section (or the root of the learning path), then open **Tests**. Select the checkboxes next to the eligible tests, or use **Select all**. Click **Add** to insert them in the displayed resource order into the chosen section.
 
@@ -74,7 +74,7 @@ Prerequisites ensure learners complete certain steps before accessing others:
 
 ### Manual validation items
 
-By default, a document step is marked as completed as soon as the learner opens it. When you want learners to confirm themselves that they have finished a step (for example, after reading a long text or doing an activity outside the platform), turn the document into a **manual validation** item:
+By default, a document step is marked as completed as soon as the learner opens it. When you want learners to confirm themselves that they have finished a step (for example, after reading a long text or doing an activity outside the platform), turn the document into a **manual validation** item (from v3.1):
 
 1. In the **Learning Path Editor**, find the document in the left column.
 2. Under its name, click **Turn into a manual validation item** (the icon with a person and a check mark). The same button is also available above the preview of the selected item.
@@ -83,7 +83,7 @@ The item keeps its document, position and prerequisites; only the way it is comp
 
 When learners open a manual validation item, they see the document with an **I have completed this step** button under it. Opening the item does not complete it: only the button does, and it updates the learner's progress like any other completed step. Once clicked, the button is replaced by a confirmation message and cannot be undone by the learner. An item that has prerequisites can only be validated once they are met.
 
-Your administrator can also highlight in yellow, in the list view of the course assessments, the learners who validated at least one manual validation item (see [Assessments](../assessing-learners/gradebook.md)).
+Your administrator can also highlight in yellow, in the list view of the course assessments, the learners who validated at least one manual validation item (see [Assessments](../assessing-learners/gradebook.md)). (from v3.1)
 
 ### Editing existing items and older links
 
@@ -101,11 +101,11 @@ When a learner opens a learning path:
 * Progress is tracked automatically — if a learner leaves and comes back, they resume where they left off
 * A progress bar shows overall completion percentage
 
-### Resuming video playback
+### Resuming video playback **v3.1**
 
 For native video items played by Chamilo in the Embedded and Impress players, the last saved playback position is restored when a learner reopens the same item in the same learning path attempt, even from another browser. Chamilo saves the position as the learner watches, pauses, seeks or navigates between items. Completing the video or restarting the learning path clears the bookmark. This position is independent of tracked learning time and does not apply to external video players (such as YouTube or Vimeo) or videos inside SCORM packages.
 
-### Notifying teachers when all learning paths are complete
+### Notifying teachers when all learning paths are complete **v3.1**
 
 When the platform enables `lp.lp_minimum_time` and the **new tracking system** extra field (`new_tracking_system`) is enabled for the course (or its session), enrolled learners can use **I have finished the lessons, notify the teacher** above the learning path list. The button is available for the course-wide workflow, not a group view. It becomes usable when all learning paths relevant to the learner in that context have reached 100% progress and any configured minimum learning times have been met in the latest attempts.
 
@@ -150,7 +150,7 @@ To import a SCORM package:
 | **Content** (advanced) | **Local** is the default and means the package is stored on your Chamilo server. Leave it as is for a normal upload. |
 | **Authoring** (advanced) | A label recording which tool created the package. The default (`Scorm`) is fine for most packages. |
 
-For eligible SCORM-based certifications, Chamilo can issue a certificate automatically when the learner reaches 100% progress. See [Automatic certificates on SCORM completion](../tracking-and-reporting/certificates-and-skills.md#automatic-certificates-on-scorm-completion) for the required assessment configuration.
+For eligible SCORM-based certifications, Chamilo can issue a certificate automatically when the learner reaches 100% progress. See [Automatic certificates on SCORM completion](../tracking-and-reporting/certificates-and-skills.md#automatic-certificates-on-scorm-completion) for the required assessment configuration. (from v3.1)
 
 ### Exporting a SCORM package for offline preview (Chamilo 3.1)
 

@@ -21,7 +21,7 @@ Chamilo integrates with video conferencing platforms to enable live sessions wit
 
 #### Advanced course settings
 
-Open the Videoconference administration page from the administration dashboard and expand **Advanced course settings**. You can edit the portal defaults for:
+Open the Videoconference administration page from the administration dashboard and expand **Advanced course settings**. You can edit the portal defaults for: (from v3.1)
 
 * Recording and storing sessions
 * Allowing conferences in course groups
@@ -45,7 +45,7 @@ Allowing conferences in groups and allowing learners to start them are separate 
 * Screen sharing, whiteboard, breakout rooms
 * Chat alongside video
 
-#### Importing learning analytics
+#### Importing learning analytics **v3.1**
 
 Chamilo can store an imported BigBlueButton post-events analytics report for a closed meeting. The plugin must be enabled and the platform database must be up to date (see [Upgrading Chamilo](../installation/upgrading.md)).
 

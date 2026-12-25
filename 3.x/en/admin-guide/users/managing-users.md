@@ -39,7 +39,7 @@ Use the **Advanced search** tool to find specific users by name, email, role, or
    * Extra profile fields (if configured)
 4. Save
 
-### Enrolling a New Learner
+### Enrolling a New Learner **v3.1**
 
 When creating an account, a platform administrator can optionally enroll the new user in courses and sessions without opening a separate subscription page.
 

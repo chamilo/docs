@@ -86,7 +86,7 @@ Hide the possibility to assign a language to a forum post review.
 
 *Default: `false`*
 
-### `share_forums_in_sessions`
+### `share_forums_in_sessions` **v3.1**
 
 **Show the base course forum threads in sessions**
 

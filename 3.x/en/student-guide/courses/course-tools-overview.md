@@ -32,7 +32,7 @@ Only tools your teacher has made visible to learners appear in your grid — you
 | Portfolio | <img src="../../.gitbook/assets/icons/mdi-briefcase.svg" alt="Portfolio" data-size="line"> | Build a personal collection of work to showcase or submit | [Portfolio](../../teacher-guide/additional-tools/portfolio.md) |
 | Reporting | <img src="../../.gitbook/assets/icons/mdi-chart-box.svg" alt="Reporting" data-size="line"> | Nothing, for you — see below | — |
 
-## Choosing a media format
+## Choosing a media format **v3.1**
 
 When you open a video, audio file or image in **Documents**, a **Format** selector may appear if your teacher has uploaded alternative versions. Select a smaller version when your connection is slow, or the original if you prefer. File sizes are shown in the selector. When changing audio or video versions, Chamilo attempts to keep your playback position and player settings. If no selector is shown, the document has no alternative versions available to you.
 

@@ -1,6 +1,6 @@
 # Video Conferencing
 
-Chamilo integrates with video conferencing platforms to let you run live sessions directly from your course. Supported platforms include **BigBlueButton**, **Zoom** and **Microsoft Teams**.
+Chamilo integrates with video conferencing platforms to let you run live sessions directly from your course. Supported platforms include **BigBlueButton**, **Zoom** and **Microsoft Teams** (from v3.1).
 
 For a direct call between two individual users in the **floating platform chat**, see [One-to-One Video Calls](../../student-guide/video-calls.md). That WebRTC feature is separate from scheduled course meetings and does not require a BigBlueButton, Zoom or Microsoft Teams meeting.
 
@@ -32,13 +32,13 @@ If your platform uses the BigBlueButton plugin, the meeting itself runs in BigBl
 
 If group conferences are enabled for your course, a separate option controls whether learners may start conferences in their own groups. Learners cannot start a group meeting simply because group conferences exist. If course settings are disabled by your administrator, the portal settings control these options. See [BigBlueButton configuration](../../admin-guide/integrations/video-conferencing.md#advanced-course-settings).
 
-You set both options in the **Videoconference** section of the [course settings](../creating-your-course/course-settings.md#videoconference): **Allow conference in groups** and **Allow students to start conference in their groups.**
+You set both options in the **Videoconference** section of the [course settings](../creating-your-course/course-settings.md#videoconference): **Allow conference in groups** and **Allow students to start conference in their groups.** (from v3.1)
 
-When both are enabled, a learner opens the videoconference tool of the course and selects one of their groups in the **Groups** list. The **Enter the videoconference** button appears below the list, and starts the conference of that group if it is not running yet. The list only shows the groups the learner is a member of. This also works in a session: a learner of the course in a session enters the conference of their group from inside that session.
+When both are enabled, a learner opens the videoconference tool of the course and selects one of their groups in the **Groups** list. The **Enter the videoconference** button appears below the list, and starts the conference of that group if it is not running yet. The list only shows the groups the learner is a member of. This also works in a session: a learner of the course in a session enters the conference of their group from inside that session. (from v3.1)
 
 ### Learning analytics
 
-After a BigBlueButton meeting has ended, open **Learning analytics** from its entry in the Video conference tool. The report becomes available after a platform administrator imports the original post-events JSON for that meeting.
+After a BigBlueButton meeting has ended, open **Learning analytics** from its entry in the Video conference tool (from v3.1). The report becomes available after a platform administrator imports the original post-events JSON for that meeting.
 
 The report shows meeting dates and duration, attendee names as reported by BBB, moderator status, and participant duration. Depending on the data supplied by BBB, it also shows messages, talk events, raised hands, reactions, poll votes and talk time. A dash means the metric was not available; it is not the same as zero.
 
@@ -52,7 +52,7 @@ If your platform uses Zoom, meetings are created and managed through Zoom's inte
 
 ## Microsoft Teams
 
-If your administrator has enabled the Microsoft Teams plugin, open **Microsoft Teams** from the course homepage or the course navigation. The meeting list shows upcoming and past conferences, including cancelled meetings.
+If your administrator has enabled the Microsoft Teams plugin, open **Microsoft Teams** from the course homepage or the course navigation (from v3.1). The meeting list shows upcoming and past conferences, including cancelled meetings.
 
 ### Create a course meeting
 

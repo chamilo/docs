@@ -31,7 +31,7 @@ To import a course from a Chamilo export file:
 
 ### SCORM learning paths
 
-A course backup includes the SCORM package of each SCORM learning path, so that the learning path can be played after the import. The package is restored only when the platform setting **SCORM import within course import** (`allow_import_scorm_package_in_course_builder`, in the learning path settings) is enabled. The same setting applies when copying a course.
+A course backup includes the SCORM package of each SCORM learning path, so that the learning path can be played after the import. The package is restored only when the platform setting **SCORM import within course import** (`allow_import_scorm_package_in_course_builder`, in the learning path settings) is enabled. The same setting applies when copying a course (from v3.1).
 
 A SCORM learning path whose package cannot be restored is not created, and the rest of the course is imported. When the setting is disabled, the import ends with a message asking to enable it. When the backup does not contain the package, the message says that some learning paths could not be restored. Backups created before December 2026 do not contain SCORM packages. To move such a learning path, export it from the source course with **Export as SCORM** and import that package in the destination course.
 

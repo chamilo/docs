@@ -14,7 +14,7 @@ Access these settings under **Administration > Configuration settings > Chat**. 
 
 Users can chat with each other
 
-This setting enables the floating chat panel for signed-in users where the global interface is shown. It is also required to display the [AI Tutor](../integrations/ai-configuration.md#ai-tutor-chatbot) in that panel; it does not enable the AI Tutor by itself. On small screens, the floating chat shows the contact list or the selected conversation, with a **Contacts** button to return to the list.
+This setting enables the floating chat panel for signed-in users where the global interface is shown. It is also required to display the [AI Tutor](../integrations/ai-configuration.md#ai-tutor-chatbot) in that panel; it does not enable the AI Tutor by itself. On small screens, the floating chat shows the contact list or the selected conversation, with a **Contacts** button to return to the list (from v3.1).
 
 *Default: `false`*
 

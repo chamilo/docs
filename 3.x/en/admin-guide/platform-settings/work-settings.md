@@ -98,6 +98,6 @@ Force users to download the provided document in the assignment definition befor
 
 **Display link to 'pending' assignments from My courses page**
 
-Show a **Pending assignments** button at the top of the **My courses** page, for teachers and administrators. It opens the list of the work learners sent in all the courses the user corrects (see [Assignments](../../teacher-guide/assessing-learners/assignments.md#pending-assignments-across-your-courses)). The same list can also be reached from the main menu with the `pending_assignments` entry of [Main menu entries](display-settings.md#show_tabs), independently of this setting.
+Show a **Pending assignments** button at the top of the **My courses** page, for teachers and administrators. It opens the list of the work learners sent in all the courses the user corrects (see [Assignments](../../teacher-guide/assessing-learners/assignments.md#pending-assignments-across-your-courses)). The same list can also be reached from the main menu with the `pending_assignments` entry of [Main menu entries](display-settings.md#show_tabs), independently of this setting (from v3.1).
 
 *Default: `false`*

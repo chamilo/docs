@@ -86,7 +86,7 @@ Automatically grades open-ended answers using AI.
 
 *Default: `false`*
 
-### `pdf_processing_order`
+### `pdf_processing_order` **v3.1**
 
 **PDF processing order**
 
@@ -106,11 +106,11 @@ The document API uploads the whole file, and some providers keep that copy: see 
 
 **Enable learner self-service analysis**
 
-Allow learners to request their own study advice when explicitly enabled in the course.
+Allow learners to request their own study advice when explicitly enabled in the course. (from v3.1)
 
 *Default: `false`*
 
-### `student_success_self_service_max_requests`
+### `student_success_self_service_max_requests` **v3.1**
 
 **Maximum learner analyses**
 
@@ -118,7 +118,7 @@ Completed analyses per learner and course/session context in the quota period (0
 
 *Default: `3`*
 
-### `student_success_self_service_period`
+### `student_success_self_service_period` **v3.1**
 
 **Learner analysis quota period**
 
@@ -126,7 +126,7 @@ Calendar day, week (starting Monday), or month, using the portal time zone.
 
 *Default: `week`*
 
-### `student_success_self_service_cooldown_minutes`
+### `student_success_self_service_cooldown_minutes` **v3.1**
 
 **Learner analysis cooldown minutes**
 
@@ -134,7 +134,7 @@ Minimum elapsed minutes between completed analyses (0–525600). Zero disables t
 
 *Default: `60`*
 
-### `student_success_self_service_monthly_token_budget`
+### `student_success_self_service_monthly_token_budget` **v3.1**
 
 **Learner analysis monthly token budget**
 
@@ -142,7 +142,7 @@ Per-portal monthly token budget (0–999999999). Usage may be estimated; zero me
 
 *Default: `0`*
 
-### `student_success_self_service_young_learner_mode`
+### `student_success_self_service_young_learner_mode` **v3.1**
 
 **Learner analysis audience**
 
@@ -150,7 +150,7 @@ Choose automatic (`auto`), always (`always`) or never (`never`) use of a young l
 
 *Default: `auto`*
 
-### `student_success_self_service_young_learner_age`
+### `student_success_self_service_young_learner_age` **v3.1**
 
 **Learner analysis age threshold**
 
@@ -158,7 +158,7 @@ Age threshold from 1 to 18 years, used in automatic mode.
 
 *Default: `16`*
 
-### `student_success_self_service_share_with_teachers`
+### `student_success_self_service_share_with_teachers` **v3.1**
 
 **Share learner analyses with teachers**
 
@@ -166,7 +166,7 @@ Allow authorized teachers to read analyses created with sharing enabled. Previou
 
 *Default: `false`*
 
-### `student_success_self_service_retention_days`
+### `student_success_self_service_retention_days` **v3.1**
 
 **Learner analysis retention days**
 
@@ -218,4 +218,4 @@ Allows teachers to generate translations for all active platform languages in on
 
 *Default: `true`*
 
-For the activation workflow, usage report and retention command, see [Learner self-service Student Success Coach](../integrations/ai-configuration.md#learner-self-service-student-success-coach).
+For the activation workflow, usage report and retention command, see [Learner self-service Student Success Coach](../integrations/ai-configuration.md#learner-self-service-student-success-coach). (from v3.1)

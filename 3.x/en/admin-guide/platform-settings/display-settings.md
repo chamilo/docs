@@ -177,7 +177,7 @@ Check the entrie you want to see appear in the main menu
 {"menu":{"campus_homepage":true,"my_courses":true,"reporting":true,"platform_administration":true,"my_agenda":true,"social":true,"videoconference":false,"diagnostics":false,"catalogue":true,"session_admin":true,"search":true,"question_manager":false,"pending_assignments":false,"pending_corrections":false},"topbar":{"topbar_my_certificates":true,"topbar_my_custom_certificate":false,"topbar_skills":true}}
 ```
 
-Two entries add reports to the **My courses** group of the main menu. Both are off by default:
+Two entries add reports to the **My courses** group of the main menu. Both are off by default (from v3.1):
 
 * `pending_assignments` — **Pending assignments**: the work learners sent in all the courses the user corrects (see [Assignments](../../teacher-guide/assessing-learners/assignments.md#pending-assignments-across-your-courses)). Shown to teachers and administrators.
 * `pending_corrections` — **Pending corrections**: the test attempts waiting for a correction in all the courses the user manages. Shown to teachers, session administrators and administrators.

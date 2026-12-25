@@ -39,7 +39,7 @@ You can manage group membership in several ways:
 
 To manually manage members, click on a group name, then use the **Members** section to add or remove learners.
 
-### Groups in a session
+### Groups in a session **v3.1**
 
 When the course is used in a session, a learner who is subscribed to the course only through the session enters the groups they are a member of from inside the session, even when the course itself is **Private**: they do not need to be subscribed to the course outside the session. They cannot open the group from outside the session, nor a group they are not a member of.
 
