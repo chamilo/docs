@@ -64,4 +64,12 @@ Social groups allow users to gather around common interests or projects:
 * **Create groups** — Start a new social group (if permitted)
 * **Group discussions** — Share posts within a group context
 
+### Answering requests to join a closed group
+
+If you administer or moderate a closed group, people who ask to join it wait until you answer (from v3.1). Open the group and select **Waiting list** in the group menu. For each person you can:
+
+* **Add as simple user** — accept them as a member
+* **Add as moderator** — accept them and let them moderate the group (only the group's administrator, or a platform administrator, sees this action)
+* **Deny access** — remove the request; the person can ask again
+
 > Social groups are different from **course groups** (covered in the [Groups](collaboration-and-communication/groups.md) section). Course groups are tied to a specific course, while social groups are platform-wide.

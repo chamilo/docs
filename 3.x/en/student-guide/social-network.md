@@ -36,6 +36,8 @@ If the video action is not shown, the feature may be disabled by the administrat
 
 You can join existing **social groups** built around shared interests, and — if your administrator allows learners to create groups — start your own. Social groups are platform-wide and unrelated to a course's own **Groups** tool (see [Finding Your Way Around a Course](courses/course-tools-overview.md)); joining or posting in a social group has no effect on any course you're enrolled in.
 
+An **open** group lets you in as soon as you select **Join group**. For a **closed** group, **Join group** sends a request (from v3.1): the page then shows **You already sent an invitation**, and you become a member once a moderator of the group accepts it.
+
 ## Tips
 
 * **Don't expect to add a teacher as a friend yourself** — it only works the other way around, unless your administrator has configured automatic connections.
