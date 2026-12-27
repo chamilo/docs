@@ -30,6 +30,26 @@ For example, to offer Azure sign-in to managers on `https://campus.example.com/g
 * Leave `route` empty, or remove it, to keep the method on the standard login page.
 * Clear the cache after changing `config/authentication.yaml`.
 
+### A separate page for local accounts
+
+The local username/password form can have its own page too, in a `platform` section. The standard login page then shows only the other methods. For example, to keep the home page for Azure sign-in and let local accounts sign in on `https://campus.example.com/interimaire`:
+
+```yaml
+        default:
+            platform:
+                route: 'interimaire'
+            oauth2:
+                azure:
+                    enabled: true
+                    title: 'Azure'
+                    route: ''
+```
+
+* The same rules apply as for the other methods. The local form keeps its route even if another method declares the same one.
+* The LDAP option of the form disappears with it, from both pages. With LDAP enabled, give LDAP its own route, or set its `force_as_login_method` to show the LDAP form on the standard page.
+* When the session of a local account expires on another page, the user is sent to the standard login page, which no longer shows the form: they sign in again from the local page.
+* Only the display changes: the platform still accepts a username and password sent from any page.
+
 ## Authentication priority
 
 When multiple methods are active, the system checks credentials in this order:
