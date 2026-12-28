@@ -46,7 +46,7 @@ Filter messages between a teacher and a learner between the session start end da
 
 **Max upload file size in messages**
 
-Maximum size for file uploads in the messaging tool (in Bytes)
+Maximum size for file uploads in the messaging tool (in Bytes). From v3.1, it also applies to every file that a user who is not an administrator sends to `/api/resource_files`. See [Rate, Upload and Storage Limits](../security/usage-limits.md).
 
 *Default: `20971520`*
 

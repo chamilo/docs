@@ -70,6 +70,8 @@ Roll out the policies on a test portal first. Verify sign-in, password renewal, 
 
 ### Application Level
 
+Chamilo has built-in limits on how often sensitive actions can be repeated (from v3.1). See [Rate, Upload and Storage Limits](../security/usage-limits.md) for their values and how to change them.
+
 * Set **Max login attempts before blocking account** (`login_max_attempt_before_blocking_account`) to a small value (for example 5).
 * Enable **CAPTCHA** on the login page. CAPTCHA is on/off — it is not switched on automatically after N failed logins. Pair it with **CAPTCHA mistakes before blocking** (`captcha_number_mistakes_to_block_account`) to lock out an account that keeps failing the CAPTCHA.
 * Review the [Login Attempts](../security/login-attempts.md) report periodically to spot brute-force patterns, and the [Simple IDS](../security/simple-ids.md) report for other flagged requests (XSS attempts, path traversal, and similar).

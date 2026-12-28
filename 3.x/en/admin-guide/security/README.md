@@ -27,6 +27,10 @@ The **Open Badges 3.0** link opens issuer management, credential issuance and re
 
 [Confidential Reporting](confidential-reporting.md) is an optional, permission-controlled reporting and investigation feature. It is separate from the administrator monitoring tools listed above.
 
+## Built-in Limits
+
+[Rate, Upload and Storage Limits](usage-limits.md) (from v3.1) lists how often actions can be repeated, how large uploads can be and which quotas apply.
+
 ## Who Can Access It
 
 The monitoring tools listed above require **Portal Administrator** access. File integrity's scan, pause, and re-baseline actions additionally require **Global Administrator** access, and pausing alerts or establishing a new baseline requires re-entering your own password — see [File Integrity](file-integrity.md#actions) for details.

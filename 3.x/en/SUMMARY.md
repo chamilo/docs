@@ -210,6 +210,7 @@
     * [File Integrity](admin-guide/security/file-integrity.md)
     * [Antivirus Upload Scanning](admin-guide/security/antivirus-upload-scanning.md)
     * [Confidential Reporting](admin-guide/security/confidential-reporting.md)
+    * [Rate, Upload and Storage Limits (from v3.1)](admin-guide/security/usage-limits.md)
   * [Plugins](admin-guide/plugins/README.md)
     * [Managing Plugins](admin-guide/plugins/managing-plugins.md)
     * [BuyCourses Payments and Recurring Services](admin-guide/plugins/buycourses.md)
