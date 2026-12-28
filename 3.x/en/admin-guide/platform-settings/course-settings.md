@@ -199,6 +199,8 @@ Show the course code alongside the title in course lists. On course cards, the v
 
 Display teacher in courses list
 
+When set to `false`, the course cards of the **My courses** (`/courses`) and **My sessions** (`/sessions`) pages no longer show the teachers of the course, nor its coaches in a session.
+
 *Default: `true`*
 
 
