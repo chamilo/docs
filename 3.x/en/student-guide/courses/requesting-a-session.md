@@ -8,6 +8,6 @@ Some sessions need an approval before you can join them. In the sessions catalog
 
 The session card then shows who still has to decide: your student boss, then an administrator, or only an administrator. You receive an e-mail and a platform message when your request is approved or rejected. Once it is approved, the session appears with your other sessions.
 
-**Session requests > My session requests** lists all your requests and their state. While a request is pending, you can cancel it there or on the session card. After a rejection, you can request the session again.
+**My session requests**, in your user menu at the top of the page, lists all your requests and their state. While a request is pending, you can cancel it there or on the session card. After a rejection, you can request the session again.
 
 A request can be refused immediately, for example if you have reached a yearly limit or first need to complete another session. The message tells you which.

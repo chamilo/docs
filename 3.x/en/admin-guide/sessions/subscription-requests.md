@@ -35,12 +35,18 @@ The yearly limits (sessions, teaching hours, cost) and the induction session are
 
 The limits are checked when the learner requests the session, and again when an administrator approves it.
 
+On the session overview page, the folded **Subscription requests** box, below the general properties, shows these values for the session, along with the yearly limits set for the platform.
+
 ## Deciding on requests
 
-The **Session requests** menu shows each person what concerns them:
+The **Session requests** menu entry opens the page that concerns you:
 
 * **Requests to approve**, for student bosses.
-* **Session subscription requests**, for platform and session administrators. Approving a request subscribes the learner.
+* **Session subscription requests**, for platform and session administrators. Approving a request subscribes the learner. An administrator who is also a student boss gets there to their **Requests to approve** with the button of the same name.
+
+In the student boss's list, the title of a session opens its presentation page, and the **Seats occupation** column shows the occupied seats out of the total, for example `3 / 10`. The administrators' list has the same column.
+
+In the administrators' list, the title of a session opens its overview, and the number in the **Seats** column shows the requests of that session only.
 
 A session administrator sees the requests of the sessions they administer. When **Allow session admins to manage all sessions** is enabled, they see and decide on the requests of all sessions of the portal.
 
