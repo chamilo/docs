@@ -32,8 +32,9 @@ Multi-URL must be enabled in the Chamilo configuration (typically in the environ
 1. From the administration panel, navigate to **Access URLs**
 2. Click **Add URL**
 3. Enter the URL (e.g., `https://portal2.yoursite.com`) and a description
-4. Optionally pick a **Parent URL** to nest this URL under another one — see [URL Hierarchy](#url-hierarchy) below
-5. Save
+4. Check the **Parent URL**. It starts on the first URL (the administration URL of the multi-URL) and cannot be left empty; pick another URL to nest the new one under it — see [URL Hierarchy](#url-hierarchy) below
+5. Check the **Color theme** of the new URL. It starts on the theme of the selected parent URL; changing the parent changes it too, until you pick a theme yourself. Themes are created and edited on the **Colors** page (**Administration > Configuration > Colors**, linked under the field) — see [Color themes](../system/branding/color-themes.md)
+6. Save
 
 ### Assigning Users and Courses
 
@@ -67,8 +68,8 @@ Access URLs can be organized into a parent/child tree instead of a flat list. Wh
 ![Edit URL dialog with the Parent URL dropdown open, listing the other access URLs available as a parent](../../.gitbook/assets/admin-access-url-parent-select.png)
 
 * The dropdown never offers the URL being edited, or any of its own descendants, as a possible parent — this prevents creating a cycle. The backend re-validates this regardless of what the interface shows.
-* If a URL is created without picking a parent, it defaults to the **login-only URL** if one exists (see [Per-URL Settings](#per-url-settings) above), or otherwise to the first access URL — the same default behavior as before this feature existed.
-* The topmost URL of a tree — the one with no parent — is that tree's **root**. A single Chamilo installation can host more than one independent tree.
+* Every URL except the first one has a parent. The creation dialog requires one and starts on the first URL. The **login-only URL** is not imposed as parent: the login page redirects to any URL, wherever it sits in the tree (since v3.1; before, every new URL was placed under the login-only URL when one existed).
+* The first URL — the only one with no parent — is the **root** of the tree. On an update to v3.1, a migration gives the first URL as parent to every URL that had none, so all the URLs of an installation form a single tree.
 
 Wherever access URLs are listed — the Multi-URL dashboard and the Access URLs management page — the tree is shown through indentation, a parent immediately followed by its own children (siblings sorted alphabetically), instead of a separate "Parent" column:
 
