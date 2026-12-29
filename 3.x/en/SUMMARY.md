@@ -132,6 +132,7 @@
     * [Global Agenda](admin-guide/platform/global-agenda.md)
     * [Pages](admin-guide/platform/pages.md)
     * [Platform Tools](admin-guide/platform/platform-tools.md)
+    * [Common Files](admin-guide/platform/common-files.md)
     * [Public XML Sitemaps](admin-guide/platform/xml-sitemaps.md)
   * [Platform Settings](admin-guide/platform-settings/README.md)
     * [Administrator Identity](admin-guide/platform-settings/admin-settings.md)

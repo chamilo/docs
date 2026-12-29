@@ -18,6 +18,8 @@ Certificate templates use HTML and CSS with placeholder variables:
 | Score | The learner's final score |
 | Barcode | A barcode placeholder (`((certificate_barcode))`) used for verification |
 
+To put a logo or another picture on a certificate, upload it as a [common file](../../platform/common-files.md) and insert it from the **Common files** tab of the editor: every learner sees it, and the PDF of the certificate includes it. A picture inserted from **My files** also appears in the PDF of a learner who is allowed to view it.
+
 ### Uploading a Template
 
 1. Navigate to certificate template management

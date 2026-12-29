@@ -16,5 +16,6 @@ From the administration panel, the **Platform management** block appears alongsi
 * **[Global Agenda](global-agenda.md)** — Platform-wide calendar events, visible to every user regardless of course or session
 * **[Pages](pages.md)** — The CMS-like tool behind your portal's homepage, footer, and other public content blocks, including the registration page's intro text
 * **[Platform Tools](platform-tools.md)** — Extra fields, mail templates, contact form categories, and a few smaller, conditionally-shown items
+* **[Common Files](common-files.md)** — Public files of the portal (logos, pictures, documents) that every user can insert in the editor and that appear in the PDF exports
 * **Configure multiple access URL** — Covered in [Access URLs](../multi-url/access-urls.md), under Multi-URL
 * **External tools (LTI)** — Covered in [LTI 1.3](../integrations/lti.md), under Integrations
