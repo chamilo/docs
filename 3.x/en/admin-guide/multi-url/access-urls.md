@@ -91,6 +91,16 @@ Regardless of scope, the following stay reserved to an **unrestricted** Global A
 
 A scoped administrator can still manage everything *assigned to* the URLs in their subtree — users, courses, sessions, branding, and settings — just not the access URL entries themselves.
 
+### Portal Administrators on a Multi-URL Platform **v3.1**
+
+As soon as a platform has more than one access URL, a **Portal Administrator** (who is not a Global Administrator) only manages the users, courses and sessions of the URLs they are registered on:
+
+* Being registered on the root URL does not give access to the other URLs.
+* The URLs below their own are not included.
+* Actions reserved to an unrestricted administrator, such as creating or editing access URLs, require a Global Administrator registered on a root URL.
+
+To let someone manage several portals, either register them on each of these URLs or give them the Global Administrator role. On a single-URL platform, nothing changes.
+
 ## Keeping Only the Users and Sessions of One URL **v3.1**
 
 To reduce a multi-URL platform to the users and sessions of a single access URL (for example, to move one URL to its own installation), two console commands delete everything that is not attached to that URL. Run them from the Chamilo application root, on a database you have backed up: the deletions cannot be undone.
