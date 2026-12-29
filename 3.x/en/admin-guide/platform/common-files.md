@@ -30,4 +30,6 @@ The PDF exports of the platform (certificates, reports, exported documents) incl
 
 ## Multiple Access URLs
 
-Each portal has its own common files, stored in `var/upload/assets/common/<portal id>/`. A file is only available on the portal where it was uploaded: the other portals do not list it, and its address answers "not found" there.
+Each common file belongs to the portal where it was uploaded, and is stored in `var/upload/assets/common/<portal id>/`. Only the administrators of that portal can see it in the **Common files** page, replace it or delete it, and the **Common files** tab of the editor only lists the files of the current portal.
+
+The file itself can be opened from every portal, and the PDF exports of every portal include it. This way, a content shared by all the portals, such as a system template, shows its pictures wherever it is used.
