@@ -47,7 +47,16 @@ Restrict file permissions to the minimum necessary.
 | Application files (source code) | root or deploy user | 755 (dirs), 644 (files) | Web server needs read-only access. |
 | `var/` | web server user | 775 | Must be writable for Symfony cache, logs and file uploads |
 | `.env` | root or deploy user | 640 | Contains secrets. Web server needs read access only during normal use, but needs write access during installation. |
-| `config/` | root or deploy user | 750 | Contains secrets. Web server needs read access only during normal use, but needs write access during installation. |
+| `config/` | root or deploy user | 750 (dirs), 640 (files) | Contains secrets. Web server needs read access only during normal use, but needs write access during installation. |
+
+With these permissions, the web server can only read `.env` and `config/` if it belongs to their **group**. After the installation, on a system where it runs as `www-data`:
+
+```bash
+sudo chown -R root:www-data config/ .env
+sudo chmod -R u=rwX,g=rX,o= config/ .env
+```
+
+Replace `www-data` with the group your web server runs as, and `root` with your deploy user if you have one.
 
 Never set permissions to 777. Never run the web server as root.
 
