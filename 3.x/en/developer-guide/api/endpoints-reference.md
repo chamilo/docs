@@ -96,7 +96,7 @@ Implementation: `SessionManagerApiScope` supplies the scope, `SessionManagerApiC
 
 API Platform supports:
 
-* **Pagination**: `?page=2&itemsPerPage=30`
+* **Pagination**: `?page=2&itemsPerPage=30`. A page has 30 items by default and 500 at most: the API reduces a larger `itemsPerPage` to 500. To get more items, follow `hydra:next` in `hydra:view` until it is absent. Only a few collections accept `?pagination=false`; the others ignore it.
 * **Filtering**: `?title=Introduction` (depends on configured filters)
 * **Ordering**: `?order[title]=asc`
 * **Search**: Full-text search on configured fields

@@ -130,7 +130,7 @@ final readonly class ColorThemeStateProcessor implements ProcessorInterface
 ### Patterns to know
 
 * **Compose with the default processor.** Decorate `ProcessorInterface $persistProcessor` (Doctrine's built-in) so Chamilo-specific logic runs *around* the standard persist, not instead of it.
-* **Collection providers do their own pagination.** When a collection provider builds a custom query, it must respect `?page`, `?itemsPerPage`, and search filters — API Platform's automatic paginator only kicks in for the default Doctrine collection provider.
+* **Collection providers must apply the pagination.** API Platform only paginates the default Doctrine collection provider. A custom provider that builds a `QueryBuilder` applies `PaginationExtension` to it. One that cannot (cached identifiers, a filter in PHP) injects `ApiPlatform\State\Pagination\Pagination` and returns a `TraversablePaginator`: `getPagination($operation, $context)` gives the page, the offset and the limit, and respects the maximum page size. Do not read `itemsPerPage` from the request. When the provider always returns the whole list, declare `paginationEnabled: false` in the operation.
 * **One class per resource + operation kind is common**, but a provider can serve several operations (see `UsergroupStateProvider`, reused across four operations on `Usergroup`).
 * **Naming convention**: `<Entity>StateProvider` / `<Entity>StateProcessor` for resource-wide handlers; `<Entity><Action>Processor` (e.g. `CBlogAssignAuthorProcessor`, `CStudentPublicationDeleteProcessor`) for narrower operations.
 

@@ -228,7 +228,7 @@ How many rows should be shown in all tables by default.
 
 **Default offered pagination numbers in tables**
 
-Set the options you want to appear in the navigation around a table to show less or more rows on one page. e.g. [50, 100, 200, 500].
+Set the options you want to appear in the navigation around a table to show less or more rows on one page. e.g. [50, 100, 200, 500]. The tables that load each page from the server show 500 rows at most.
 
 *Default: `[10,20,50,100]`*
 
