@@ -9,10 +9,10 @@
 ## Dans l'onglet Suivi du menu principal (https://SUCHAMILO/main/mySpace/)
 
 Il y a ici 7 icônes qui permettent l'accès à des rapports thématiques.
-  * ![utilisateurs](https://campus.chamilo.org/main/img/icons/32/statistics.png) pour les rapports concernant l'utilisateur connecté en ce moment (mes rapports)
-  * ![certificats](https://campus.chamilo.org/main/img/icons/32/certificate_list.png) Pour voir tous les certificats des utilisateurs générés dans les cours et dans les sessions
-  * ![professeurs](https://campus.chamilo.org/main/img/icons/32/teacher.png) Pour voir les informations des cours et des sessions suivi par l'utilisateur connecté
-  * ![administrateurs](https://campus.chamilo.org/main/img/icons/32/star.png) Pour accéder à la listes des rapports administratifs et spécifiques :
+  * ![utilisateurs](../../.gitbook/assets/icon-statistics.png) pour les rapports concernant l'utilisateur connecté en ce moment (mes rapports)
+  * ![certificats](../../.gitbook/assets/icon-certificate_list.png) Pour voir tous les certificats des utilisateurs générés dans les cours et dans les sessions
+  * ![professeurs](../../.gitbook/assets/icon-teacher.png) Pour voir les informations des cours et des sessions suivi par l'utilisateur connecté
+  * ![administrateurs](../../.gitbook/assets/icon-star.png) Pour accéder à la listes des rapports administratifs et spécifiques :
     * Vue des coaches
     * Vue des utilisateurs
     * Vue globale des sessions
@@ -26,7 +26,7 @@ Il y a ici 7 icônes qui permettent l'accès à des rapports thématiques.
     * Calendrier d'occupation des tuteurs généraux
     * Statistiques des questions
     * Rapport de tentatives d'exercice
-  * ![exercices](https://campus.chamilo.org/main/img/icons/32/quiz.png) pour accéder au rapport d'examen, le même que ce qui existe dans l'outil de suivi d'un cours, mais cette fois-ci global a la platefgorme avec une information de réussite ou échec générique de chaque examen (pas de détails par apprenant).
-  * ![cours](https://campus.chamilo.org/main/img/icons/32/statistics.png) pour accéder à un rapport global des cours auquel l'utilisateur connecté à accès.
-  * ![sessions](https://campus.chamilo.org/main/img/icons/32/session.png) pour accéder à un outil de recherche des certificats générés dans les sessions.
+  * ![exercices](../../.gitbook/assets/icon-quiz.png) pour accéder au rapport d'examen, le même que ce qui existe dans l'outil de suivi d'un cours, mais cette fois-ci global a la platefgorme avec une information de réussite ou échec générique de chaque examen (pas de détails par apprenant).
+  * ![cours](../../.gitbook/assets/icon-statistics.png) pour accéder à un rapport global des cours auquel l'utilisateur connecté à accès.
+  * ![sessions](../../.gitbook/assets/icon-session.png) pour accéder à un outil de recherche des certificats générés dans les sessions.
  
