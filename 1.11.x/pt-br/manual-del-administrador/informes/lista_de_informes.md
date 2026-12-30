@@ -16,10 +16,10 @@ Para completar se puede encontrar estos reportes en Chamilo como administrador :
 ## En la pestana de informes (Reporting) del menu principal (https://SUCHAMILO/main/mySpace/)
 
 Ahi hay 7 iconos que permiten acceder a informes thematicos.
-  * ![usurarios](https://campus.chamilo.org/main/img/icons/32/statistics.png) para los informes sobre el usuario conectado
-  * ![certificados](https://campus.chamilo.org/main/img/icons/32/certificate_list.png) Para ver los certificados de los usuarios generados en los cursos y en las sesiones
-  * ![profesores](https://campus.chamilo.org/main/img/icons/32/teacher.png) Para ver el seguimiento de los cursos y sesiones que el usuario conectado esta siguiendo
-  * ![administradores](https://campus.chamilo.org/main/img/icons/32/star.png) Para acceder a la lista de reportes administrativos/especificos :
+  * ![usurarios](../../.gitbook/assets/icon-statistics.png) para los informes sobre el usuario conectado
+  * ![certificados](../../.gitbook/assets/icon-certificate_list.png) Para ver los certificados de los usuarios generados en los cursos y en las sesiones
+  * ![profesores](../../.gitbook/assets/icon-teacher.png) Para ver el seguimiento de los cursos y sesiones que el usuario conectado esta siguiendo
+  * ![administradores](../../.gitbook/assets/icon-star.png) Para acceder a la lista de reportes administrativos/especificos :
     * Trainers Overview
     * User overview
     * Sessions overview
@@ -31,7 +31,7 @@ Ahi hay 7 iconos que permiten acceder a informes thematicos.
     * Surveys report
     * Student's superior follow up
     * General Coaches planning
-  * ![ejercicios](https://campus.chamilo.org/main/img/icons/32/quiz.png) para acceder al informe del examen, el mismo que existe en la herramienta de seguimiento del curso, pero esta vez global a la plataforma con información genérica de aprobado o reprobado para cada examen (sin detalles por alumno). 
-  * ![cursos](https://campus.chamilo.org/main/img/icons/32/statistics.png) para un reporte sobre los cursos del usuario conectado
-  * ![sesiones](https://campus.chamilo.org/main/img/icons/32/session.png) para sesiones, pero es mas una herramienta de busqueda de certificados generados en sesiones
+  * ![ejercicios](../../.gitbook/assets/icon-quiz.png) para acceder al informe del examen, el mismo que existe en la herramienta de seguimiento del curso, pero esta vez global a la plataforma con información genérica de aprobado o reprobado para cada examen (sin detalles por alumno). 
+  * ![cursos](../../.gitbook/assets/icon-statistics.png) para un reporte sobre los cursos del usuario conectado
+  * ![sesiones](../../.gitbook/assets/icon-session.png) para sesiones, pero es mas una herramienta de busqueda de certificados generados en sesiones
  
