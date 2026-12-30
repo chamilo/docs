@@ -7,7 +7,7 @@ Valutazione delle opzioni delle domande <img src="/.gitbook/assets/icons/mdi-cal
 Una volta abilitata, accanto a ciascun test nell'elenco dello strumento **Test** del corso compare un'icona aggiuntiva. Facendovi clic si apre un piccolo modulo in cui si sceglie una delle seguenti opzioni:
 
 * **Nessuna formula** — Punteggio normale di Chamilo (predefinito)
-* **Ricalcola i punteggi delle domande** — Ridistribuisce i pesi delle opzioni senza penalità
+* **Ricalcola i punteggi delle domande** — Stesso risultato di **Nessuna formula**: punteggio normale di Chamilo, senza penalità. I punteggi delle domande e delle risposte non vengono ricalcolati
 * **Successi − Errori**
 * **Successi − Errori / 2**
 * **Successi − Errori / 3**

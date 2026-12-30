@@ -6,7 +6,7 @@ Esta sección documenta los plugins que modifican algo con lo que un **profesor*
 
 ## Evaluación y pruebas
 
-* **[Ejercicio enfocado](exercise-focused.md)** — Detecta cuándo un estudiante abandona la ventana del examen durante una prueba, con una advertencia en pantalla y un envío automático opcional
+* **[Enfoque en el Ejercicio](exercise-focused.md)** — Detecta cuándo un estudiante abandona la ventana del examen durante una prueba, con una advertencia en pantalla y un envío automático opcional
 * **[Supervisión de ejercicios](exercise-monitoring.md)** — Captura fotografías de la cámara web de un estudiante y de su documento de identidad durante un intento de prueba supervisado
 * **[Firma del ejercicio](exercise-signature.md)** — Exige que los estudiantes firmen electrónicamente después de completar una prueba
 * **[Evaluación de opciones de preguntas](question-options-evaluation.md)** — Aplica a una prueba una fórmula de puntuación con marcado negativo (penalización) en lugar de la puntuación predeterminada de Chamilo

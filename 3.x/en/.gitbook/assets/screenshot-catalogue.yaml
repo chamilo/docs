@@ -433,7 +433,7 @@ screenshots:
   confidence: verified
 - file: admin-color-themes.png
   doc_page: admin-guide/system/branding/color-themes.md
-  alt: The color themes page showing available themes with preview swatches and an Apply button
+  alt: The Configure Chamilo colors page, with the theme list, the color fields and a preview of buttons and form elements
   url: /admin/configuration/colors
   role: admin
   steps: null

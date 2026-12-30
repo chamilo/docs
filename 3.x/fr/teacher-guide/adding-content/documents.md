@@ -42,7 +42,7 @@ L'éditeur de texte enrichi (TinyMCE) offre des fonctionnalités comparables à 
 
 ### Génération de médias par IA
 
-Lorsque les assistants d'IA sont activés sur la plateforme, vous pouvez demander à l'IA de générer une **image** ou une **courte vidéo** pour illustrer un paragraphe du document que vous modifiez. Sélectionnez un paragraphe, ouvrez la boîte de dialogue **Générer un média IA**, et l'IA produira un élément multimédia que vous pourrez examiner et insérer. La boîte de dialogue respecte les autorisations définies au niveau du cours et n'apparaît que dans les cours où la génération de médias par IA est autorisée.
+Lorsque les assistants d'IA sont activés sur la plateforme, vous pouvez demander à l'IA de générer une **image** ou une **courte vidéo** pour illustrer un paragraphe du document que vous modifiez. Sélectionnez un paragraphe, ouvrez la boîte de dialogue **Générer des médias IA**, et l'IA produira un élément multimédia que vous pourrez examiner et insérer. La boîte de dialogue respecte les autorisations définies au niveau du cours et n'apparaît que dans les cours où la génération de médias par IA est autorisée.
 
 ### Enregistrement audio
 

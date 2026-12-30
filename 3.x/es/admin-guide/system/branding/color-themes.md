@@ -8,22 +8,24 @@ Los temas de color definen la paleta utilizada en toda la interfaz de Chamilo: c
 
 ## Aplicar un tema
 
-![La página de temas de color que muestra los temas disponibles con muestras de vista previa y un botón Aplicar](../../../.gitbook/assets/admin-color-themes.png)
+![La página Configurar colores de Chamilo, con la lista de temas, los campos de color y una vista previa de los botones y elementos de formulario](../../../.gitbook/assets/admin-color-themes.png)
 
-1. Desde el panel de administración, vaya a **Temas de color**
-2. Examine los temas disponibles
-3. Seleccione un tema y haga clic en **Aplicar**
+1. Desde el panel de administración, en el bloque **Sistema**, haga clic en **Colores**. Se abre la página **Configurar colores de Chamilo**
+2. Elija un tema en la lista **Título del tema**. Esto solo muestra una vista previa de sus colores en la página
+3. Haga clic en **Seleccionar como tema actual**
 4. El tema se aplica de inmediato a la plataforma
+
+Para cambiar los colores del tema seleccionado, modifique los campos de color y haga clic en **Guardar**. Para conservar los cambios en un tema nuevo, haga clic en **Guardar como nuevo tema**, indique un **Título** y confirme. De forma predeterminada, la página solo muestra los colores principales: haga clic en **Mostrar modo avanzado** para editar también los tonos de fondo y de paso del ratón y los colores del texto de los botones. Un campo de color muestra una advertencia cuando su texto no contrasta lo suficiente con su fondo.
 
 ## Fondos de página
 
 Algunas páginas muestran una imagen decorativa en su parte inferior, repetida horizontalmente: **Mis cursos** y **Mis sesiones** (un paisaje), las páginas de **Administración** (un paisaje urbano), las páginas de **Gestión de sesiones** (campos) y la **Red social** (un paisaje marino). Cada tema visual incluye estas imágenes.
 
-En la página de temas de color, la sección **Fondos de página** muestra la imagen de cada uno de estos lugares en el tema visual activo. Para cada una, puede:
+En la página **Colores**, la sección **Fondos de página** muestra la imagen de cada uno de estos lugares en el tema visual activo. Para cada una, puede:
 
-* **Sustituirla** — Haga clic en **Elegir archivo**, seleccione una imagen PNG, JPEG o WebP de 2 MB como máximo y, a continuación, haga clic en **Subir**. La imagen se muestra con una altura de 180 píxeles y se repite a lo largo de la página, por lo que una banda ancha cuyos bordes encajen ofrece el mejor resultado.
+* **Sustituirla** — Haga clic en **Elegir archivo**, seleccione una imagen PNG, JPEG o WebP de 2 MB como máximo y, a continuación, haga clic en **Enviar**. La imagen se muestra con una altura de 180 píxeles y se repite a lo largo de la página, por lo que una banda ancha cuyos bordes encajen ofrece el mejor resultado.
 * **Ocultarla** — Haga clic en **Ocultar** para quitar la imagen de esas páginas y en **Mostrar** para volver a mostrarla. Ocultar una imagen subida la conserva para más adelante.
-* **Restaurar la imagen del tema** — Elimina la imagen subida, tras una confirmación, y vuelve a mostrar la imagen que incluye el tema.
+* **Restablecer la imagen del tema** — Elimina la imagen subida, tras una confirmación, y vuelve a mostrar la imagen que incluye el tema.
 
 Al igual que los logotipos, estas imágenes pertenecen al tema visual activo: en una configuración multi-URL, cada URL con su propio tema tiene sus propias imágenes. Evite modificarlas en el tema predeterminado `chamilo`, cuyas imágenes son los valores predeterminados de todos los demás temas.
 
@@ -35,11 +37,11 @@ En una configuración multi-URL, cada URL de acceso puede tener su propio tema d
 
 ## Importar, exportar y mantener temas de color
 
-Los administradores del portal pueden gestionar paquetes ZIP reutilizables de temas de color desde la interfaz de configuración de temas de color:
+Los administradores del portal pueden gestionar paquetes ZIP reutilizables de temas de color desde la página **Colores**:
 
-1. Seleccione un tema existente y elija **Exportar ZIP del tema** para descargar un paquete.
-2. Para importar un paquete, elija **Importar ZIP de tema de color**, indique un **Nombre del nuevo tema**, seleccione el archivo ZIP y confirme. El control de carga acepta archivos ZIP de menos de 10 MB.
-3. Use **Renombrar tema** para cambiar el nombre visible de un tema sin modificar su slug técnico.
+1. Seleccione un tema existente y elija **Exportar tema (ZIP)** para descargar un paquete.
+2. Para importar un paquete, en el recuadro **Importar tema de color (ZIP)**, indique un **Nombre del nuevo tema**, seleccione el archivo ZIP y confirme. Solo se aceptan archivos ZIP de menos de 10 MB.
+3. Para cambiar el nombre visible de un tema sin modificar su slug técnico, edite su **Título del tema** y haga clic en **Renombrar tema**.
 4. Use **Eliminar tema** solo para un tema personalizado que no esté en uso. Los temas integrados y los temas referenciados por la plataforma están protegidos contra la eliminación.
 
 Las importaciones duplicadas y los archivos no válidos se rechazan. Compruebe el uso de los temas en las URL de acceso antes de eliminar recursos personalizados; los escenarios multiportal merecen pruebas adicionales. Consulte [PR de paquetes de temas de color #9404](https://github.com/chamilo/chamilo-lms/pull/9404).

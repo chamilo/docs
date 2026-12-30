@@ -18,7 +18,7 @@ Solo las herramientas que su profesor ha hecho visibles para los estudiantes apa
 | Evaluaciones (Libro de calificaciones) | <img src="../../.gitbook/assets/icons/mdi-certificate.svg" alt="Evaluaciones" data-size="line"> | Consulte sus propias puntuaciones en las actividades calificadas del curso y cualquier certificado que haya obtenido | [Libro de calificaciones](../../teacher-guide/assessing-learners/gradebook.md) |
 | Glosario | <img src="../../.gitbook/assets/icons/mdi-alphabetical.svg" alt="Glosario" data-size="line"> | Consulte los términos clave definidos para el curso | [Glosario](../../teacher-guide/adding-content/glossary.md) |
 | Asistencias | <img src="../../.gitbook/assets/icons/mdi-av-timer.svg" alt="Asistencias" data-size="line"> | Consulte su propia asistencia registrada, si su docente la lleva | [Asistencia](../../teacher-guide/assessing-learners/attendance.md) |
-| Progreso del curso | <img src="../../.gitbook/assets/icons/mdi-progress-upload.svg" alt="Progreso del curso" data-size="line"> | Consulte un resumen de cuánto ha avanzado en el curso | [Progreso del curso](../../teacher-guide/additional-tools/course-progress.md) |
+| Programación didáctica | <img src="../../.gitbook/assets/icons/mdi-progress-upload.svg" alt="Programación didáctica" data-size="line"> | Consulte un resumen de cuánto ha avanzado en el curso | [Programación didáctica](../../teacher-guide/additional-tools/course-progress.md) |
 | Agenda | <img src="../../.gitbook/assets/icons/mdi-calendar-text.svg" alt="Agenda" data-size="line"> | Consulte los eventos y plazos específicos del curso | — |
 | Foro | <img src="../../.gitbook/assets/icons/mdi-comment-quote.svg" alt="Foro" data-size="line"> | Lea y publique en debates organizados por hilos con su docente y sus compañeros | [Foros](../../teacher-guide/collaboration-and-communication/forums.md) |
 | Dropbox | <img src="../../.gitbook/assets/icons/mdi-dropbox.svg" alt="Dropbox" data-size="line"> | Intercambie archivos de forma privada con su docente o sus compañeros | [Dropbox](../../teacher-guide/additional-tools/dropbox.md) |
@@ -40,7 +40,7 @@ El mosaico **Informes** es un caso especial: sí aparece en su cuadrícula, pero
 
 ![Al hacer clic en el mosaico Informes como estudiante se muestra un mensaje de acceso denegado](../../.gitbook/assets/student-course-reporting-denied.png)
 
-No se preocupe: su propio progreso está disponible en otro lugar: desde **Mi progreso** en la barra lateral principal (consulte [Comprender la interfaz](../getting-started/understanding-the-interface.md) y [Mi progreso](../my-progress.md)), y desde las herramientas **Progreso del curso** y **Evaluaciones** anteriores, ambas muestran sus propios datos.
+No se preocupe: su propio progreso está disponible en otro lugar: desde **Mi progreso** en la barra lateral principal (consulte [Comprender la interfaz](../getting-started/understanding-the-interface.md) y [Mi progreso](../my-progress.md)), y desde las herramientas **Programación didáctica** y **Evaluaciones** anteriores, ambas muestran sus propios datos.
 
 Si su curso tiene funciones de IA habilitadas, también puede notar que la opción «Analizador de IA» del docente (utilizada para preentrenar al Tutor de IA con el contenido propio del curso) es distinta del chat **Tutor de IA** orientado al estudiante; consulte [Chatbot del Tutor de IA](ai-tutor.md).
 

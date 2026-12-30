@@ -12,7 +12,7 @@ Lors de l'édition d'un document dans l'outil **Documents**, la fonctionnalité 
 
 1. Ouvrez un document dans l'outil **Documents** <img src="../../.gitbook/assets/icons/mdi-bookshelf.svg" alt="Documents" data-size="line"> (créez-en un nouveau ou modifiez un document existant)
 2. Dans l'éditeur de texte enrichi, placez le curseur dans le paragraphe à illustrer ou à proximité
-3. Ouvrez la boîte de dialogue **Générer un média IA** depuis la barre d'outils de l'éditeur
+3. Ouvrez la boîte de dialogue **Générer des médias IA** depuis la barre d'outils de l'éditeur
 4. Décrivez ce que le média doit représenter, ou utilisez le paragraphe sélectionné comme prompt
 5. Choisissez de générer une **image** ou une **vidéo**
 6. Cliquez sur **Générer** et attendez que l'IA produise le résultat

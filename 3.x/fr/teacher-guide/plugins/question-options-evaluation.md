@@ -7,7 +7,7 @@
 Une fois activée, une icône supplémentaire apparaît à côté de chaque test dans la liste de l'outil **Tests** du cours. En cliquant dessus, un petit formulaire s'ouvre dans lequel vous choisissez l'une des options suivantes :
 
 * **Aucune formule** — notation normale de Chamilo (par défaut)
-* **Recalculer les scores des questions** — redistribue la pondération des options sans pénalité
+* **Recalculer les scores des questions** — même résultat que **Aucune formule** : notation normale de Chamilo, sans pénalité. Les scores des questions et des réponses ne sont pas recalculés
 * **Réussites − Échecs**
 * **Réussites − Échecs / 2**
 * **Réussites − Échecs / 3**

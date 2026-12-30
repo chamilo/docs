@@ -26,7 +26,7 @@ El profesor controla qué herramientas son visibles para los alumnos en cada cur
 
 **¿Por qué no veo la herramienta Informes dentro de mi curso?**
 
-La herramienta «Informes» del curso que hace el seguimiento de toda la clase es exclusiva de profesores. Su propio progreso y certificados están siempre disponibles desde el enlace **Informes** de la barra lateral principal, y desde las herramientas **Progreso del curso** y **Evaluaciones** dentro del curso.
+La herramienta «Informes» del curso que hace el seguimiento de toda la clase es exclusiva de profesores. Su propio progreso y certificados están siempre disponibles desde el enlace **Informes** de la barra lateral principal, y desde las herramientas **Programación didáctica** y **Evaluaciones** dentro del curso.
 
 ## Contraseña y seguridad
 

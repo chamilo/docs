@@ -7,7 +7,7 @@ Die Bewertung der Fragenoptionen <img src="../../.gitbook/assets/icons/mdi-calcu
 Sobald die Funktion aktiviert ist, erscheint neben jedem Test in der Liste des Kurswerkzeugs **Tests** ein zusätzliches Symbol. Ein Klick darauf öffnet ein kleines Formular, in dem Sie eine der folgenden Optionen auswählen:
 
 * **Keine Formel** — normale Bewertung von Chamilo (Standard)
-* **Fragenbewertungen neu berechnen** — verteilt die Gewichtung der Optionen ohne Punktabzug neu
+* **Fragenbewertungen neu berechnen** — gleiches Ergebnis wie **Keine Formel**: normale Bewertung von Chamilo ohne Punktabzug. Die Punktzahlen der Fragen und Antworten werden nicht neu berechnet
 * **Erfolge − Fehlversuche**
 * **Erfolge − Fehlversuche / 2**
 * **Erfolge − Fehlversuche / 3**

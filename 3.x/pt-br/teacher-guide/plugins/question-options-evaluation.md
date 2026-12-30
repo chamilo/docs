@@ -7,7 +7,7 @@ Avaliação de Opções de Questão <img src="/.gitbook/assets/icons/mdi-calcula
 Uma vez ativada, um ícone extra aparece ao lado de cada teste na lista da ferramenta **Testes** do curso. Ao clicar nele, abre-se um pequeno formulário no qual você escolhe uma das opções:
 
 * **Nenhuma fórmula** — pontuação normal do Chamilo (padrão)
-* **Recalcular pontuações das questões** — Redistribui o peso das opções sem penalidade
+* **Recalcular pontuações das questões** — Mesmo resultado que **Nenhuma fórmula**: pontuação normal do Chamilo, sem penalidade. As pontuações das questões e das respostas não são recalculadas
 * **Acertos − Erros**
 * **Acertos − Erros / 2**
 * **Acertos − Erros / 3**

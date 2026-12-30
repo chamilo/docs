@@ -17,7 +17,7 @@ Recherchez le bouton ou la section **Générateur IA** dans l'interface de créa
 
 Le générateur propose deux modes, disponibles sous forme d'onglets :
 
-* **Test à partir d'un sujet** — Générer des questions à partir d'une description textuelle du sujet
+* **Test à partir du sujet** — Générer des questions à partir d'une description textuelle du sujet
 * **Test à partir d'un document** — Générer des questions à partir d'un document du cours (disponible uniquement lorsqu'un fournisseur capable de traiter des documents est configuré). Lorsque ce mode est utilisé, le champ du sujet devient facultatif et est traité comme une indication supplémentaire.
 
 1. Ouvrez le formulaire du générateur IA dans un exercice et choisissez le mode

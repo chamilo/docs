@@ -7,7 +7,7 @@ Question Options Evaluation <img src="../../.gitbook/assets/icons/mdi-calculator
 Once enabled, an extra icon appears next to each test in the course's **Tests** tool list. Clicking it opens a small form where you choose one of:
 
 * **No formula** — Chamilo's normal scoring (default)
-* **Recalculate question scores** — Redistributes option weighting without a penalty
+* **Keep default score normalization only** — Same result as **No formula**: Chamilo's normal scoring, without a penalty. Question and answer scores are not recalculated
 * **Successes − Failures**
 * **Successes − Failures / 2**
 * **Successes − Failures / 3**

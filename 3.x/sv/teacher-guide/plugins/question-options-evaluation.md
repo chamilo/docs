@@ -7,7 +7,7 @@ Utvärdering av frågealternativ <img src="/.gitbook/assets/icons/mdi-calculator
 När funktionen är aktiverad visas en extra ikon bredvid varje test i kursens lista i verktyget **Tester**. Om du klickar på den öppnas ett litet formulär där du väljer ett av följande:
 
 * **Ingen formel** — Chamilos vanliga poängsättning (standard)
-* **Räkna om frågepoäng** — Omfördelar vikterna för alternativen utan straffpoäng
+* **Räkna om frågepoäng** — Samma resultat som **Ingen formel**: Chamilos vanliga poängsättning utan straffpoäng. Poängen för frågor och svar räknas inte om
 * **Rätt − Fel**
 * **Rätt − Fel / 2**
 * **Rätt − Fel / 3**

@@ -7,7 +7,7 @@ El Dropbox es una herramienta de intercambio de archivos que le permite a usted 
 ## Envío de un archivo
 
 1. Abra la herramienta **Dropbox** desde la página de inicio del curso
-2. Haga clic en **Compartir un archivo nuevo**
+2. Haga clic en **Enviar un archivo**
 3. Seleccione el archivo que desea cargar
 4. Elija el **destinatario o los destinatarios**: uno o más usuarios inscritos o grupos del curso
 5. Enviar
