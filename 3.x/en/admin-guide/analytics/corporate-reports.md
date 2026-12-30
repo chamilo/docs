@@ -12,7 +12,7 @@ This page covers six related dashboard entries aimed at organizational reporting
 
 ## Corporate Report
 
-**Analytics > Corporate report** is built specifically for HR audiences — it's the one report in this chapter also available to the **Human Resources Manager** and **Student Boss** roles, not just administrators. It lists, per course and per user: e-mail address, hours spent, whether a certificate was generated, completed learning paths, and course progress. It can be scoped to a single session or left platform-wide.
+**Analytics > Corporate report** is built specifically for HR audiences — it's the one report in this chapter also available to the **Human Resources Manager** and **Student Boss** roles, not just administrators. It lists, per course and per user: e-mail address, hours spent, whether a certificate was generated, completed learning paths, and course progress. It has no session filter: administrators see all users of the current portal, and HR managers and student bosses see only the learners they follow.
 
 ## Student's Superior Follow-up
 
