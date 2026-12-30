@@ -47,6 +47,8 @@ authentication:
         realm: "your-realm"
 ```
 
+`version` is optional: the version of your Keycloak server, such as `"25.0.2"`. The default is `20.0.0` (from v3.1), which also works with later versions. Do not set a version lower than `20.0.0` for a later server: Chamilo would not request the `openid` scope, and the login would fail.
+
 Keycloak ignores `allow_create_new_users` and `allow_update_user_info`. The first login of a person who has no account always creates one, with the student role. Each login updates the name, the e-mail and the username, but never the role of an existing account (from v3.1).
 
 A new account needs an e-mail address: if Keycloak does not return one, the login stops with a message. An account that is already linked to the Keycloak user can still log in, and keeps its current e-mail. (from v3.1)
