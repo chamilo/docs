@@ -12,7 +12,7 @@ From the administration panel, click **Platform management > Common files**. Onl
 
 ## Managing the Files
 
-* **Add a file** — Upload one or several files. A file whose name is already taken gets a number at the end of its name (`logo-1.png`), so an existing file is never overwritten.
+* **Add a file** — Upload one or several files. Each file is stored under a name that starts with a random identifier, followed by its own name (`3f2b9c1e-…-logo.png`), so that its address cannot be guessed and an existing file is never overwritten.
 * **Copy the address** — Copy the public address of the file, to paste it in a link or in a page.
 * **Rename** — Change the title shown in the list and in the editor. The address of the file does not change.
 * **Replace the file** — Upload a new version of the file. The address stays the same, so every content that uses the file shows the new version. The new file must be of the same type (a PNG replaces a PNG).
