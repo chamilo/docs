@@ -86,7 +86,9 @@ Enable user's address field and show it on a map using geolocalization features
 
 **Portfolio**
 
-If this setting is on, a user can fill in the following (optional) fields: 'My personal open area', 'My competences', 'My diplomas', 'What I am able to teach'
+If this setting is on, a user can fill in the following (optional) fields: 'My personal open area', 'My competences', 'My diplomas', 'What I can teach'
+
+Users fill in these fields with a text editor, on their profile edition page (from v3.1). Chamilo removes unsafe HTML from the texts. The description page of a course or a session shows the diplomas and the personal open area of its teachers.
 
 *Default: `false`*
 
@@ -147,6 +149,8 @@ Set your own URL to a password reset page. Useful when using a federated account
 **Fields visible on profile page**
 
 Array of fields and whether (boolean) they are visible or not on the user's profile page (also works with extra fields labels).
+
+If this setting is empty, the profile edition page shows all the extra fields of the users that are visible to the user (from v3.1). Users can edit the ones that are changeable. Set both options in [User Profiling](../users/user-profiling.md). The page does not show the fields of these types: file, image, duration, divider, and selects that depend on another field.
 
 ### `registration_add_helptext_for_2_names`
 

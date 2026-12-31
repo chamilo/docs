@@ -26,7 +26,8 @@ To update your profile information, click **Edit profile**. Here you can:
 * Upload or change your avatar/picture
 * Update your preferred language
 * Choose the theme (colours and logo) that the platform uses for you, if your administrator allows it (from v3.1). Select **Platform default** in **Graphical theme** to go back to the theme of the platform.
-* Fill in additional profile fields (Skype, LinkedIn, etc.)
+* Fill in additional profile fields (Skype, LinkedIn, etc.). You can add and remove the tags of a tag field; the changes apply when you save the page (from v3.1).
+* Write about yourself in **My competences**, **My diplomas**, **What I can teach** and **My personal open area**, if your administrator has enabled these fields (from v3.1). The description page of a course or a session shows the diplomas and the personal open area of its teachers.
 * Configure notification preferences
 
 To change your email address, also type your password in **Current password**, unless your administrator has removed this step (from v3.1). You do not need it for the other fields.
@@ -36,6 +37,8 @@ If the platform uses the email address as the username, **Username** is read-onl
 To change your password, click **Change Password**. For security reasons, you will need to give your current password and your new password twice.
 
 If your administrator has enabled the **two-factor authentication** option (`2fa_enable`) for the platform, your profile will let you turn on 2FA for your own account using a TOTP authenticator app (Google Authenticator, Authy, 1Password, etc.). Once enabled, the login flow will ask for the time-based 6-digit code in addition to your password.
+
+If your administrator allows it, the **Unsubscribe** link at the bottom of the page opens the page where you can delete your own account (from v3.1).
 
 ## Personal Data
 
