@@ -313,6 +313,7 @@
     * [Course Administration](developer-guide/api/course-administration.md)
     * [Course Copy](developer-guide/api/course-copy.md)
     * [User Account Status](developer-guide/api/user-account-status.md)
+    * [User Email Change](developer-guide/api/user-email-change.md)
     * [User Connection Time](developer-guide/api/user-connection-time.md)
     * [User Creation](developer-guide/api/user-creation.md)
     * [Short URLs](developer-guide/api/short-urls.md)

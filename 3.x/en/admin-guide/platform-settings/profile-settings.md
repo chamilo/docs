@@ -65,6 +65,8 @@ Can a teacher define learner profile fields to retrieve additional information?
 
 When changing the account information
 
+When this option is `false`, users must type their current password on the profile edition page to change their email address, and they cannot change it through the API (from v3.1). Users who only log in through an external authentication source have no password to confirm, so the platform does not ask for it.
+
 *Default: `false`*
 
 ### `changeable_options`
@@ -121,6 +123,8 @@ When sharing a badge on LinkedIn, LinkedIn allows you to set an organization ID 
 
 Use the email in order to login to the system
 
+Users cannot edit their username on the profile edition page. When they change their email address, the username changes too, and an address that is already the username of someone else is refused (from v3.1).
+
 *Default: `false`*
 
 ### `my_space_users_items_per_page`
@@ -164,6 +168,8 @@ Send email notification to admin when a user is created.
 **Show specific registration conditions**
 
 Show multiple conditions to user during sign up process. Provide an array with each element containing 'variable' (internal extra field name), 'display_text' (simple text for a checkbox), 'text_area' (long text of conditions).
+
+Users cannot change these fields later on the profile edition page (from v3.1).
 
 ### `show_official_code_whoisonline`
 

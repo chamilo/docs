@@ -29,6 +29,10 @@ To update your profile information, click **Edit profile**. Here you can:
 * Fill in additional profile fields (Skype, LinkedIn, etc.)
 * Configure notification preferences
 
+To change your email address, also type your password in **Current password**, unless your administrator has removed this step (from v3.1). You do not need it for the other fields.
+
+If the platform uses the email address as the username, **Username** is read-only and changes together with your email address (from v3.1).
+
 To change your password, click **Change Password**. For security reasons, you will need to give your current password and your new password twice.
 
 If your administrator has enabled the **two-factor authentication** option (`2fa_enable`) for the platform, your profile will let you turn on 2FA for your own account using a TOTP authenticator app (Google Authenticator, Authy, 1Password, etc.). Once enabled, the login flow will ask for the time-based 6-digit code in addition to your password.
