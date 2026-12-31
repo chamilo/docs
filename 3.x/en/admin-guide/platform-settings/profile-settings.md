@@ -216,6 +216,8 @@ Naturally include the given extra fields (array of extra fields labels) in the u
 
 Allow users to select their own visual theme in their profile. This will change the look of Chamilo for them, but will leave the default style of the portal intact. If a specific course or session has a specific theme assigned, it will have priority over user-defined themes.
 
+Users choose the theme in **Graphical theme**, on their profile edition page (from v3.1). The list contains the themes of the **Colors** page of the current portal. The field must also be in `visible_options`, and in `changeable_options` for users to be able to change it. If `profile_fields_visibility` has a value, that setting decides instead: add the `theme` key to it.
+
 *Default: `false`*
 
 ### `visible_options`

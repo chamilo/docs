@@ -47,7 +47,7 @@ Values are space-separated RGB channel triplets (not `rgb()`), which allows Tail
 `ThemeHelper::getVisualTheme()` resolves which theme slug to apply on any given page, in this order:
 
 1. **Active theme for the current AccessUrl** — the `AccessUrlRelColorTheme` record with `active = true`
-2. **User-selected theme** — the theme stored on the `User` entity, if the `profile.user_selected_theme` platform setting is enabled
+2. **User-selected theme** — the theme stored on the `User` entity, if the `profile.user_selected_theme` platform setting is enabled. Users select it at `/account/edit`, among the themes that `ThemeHelper::getSelectableThemes()` returns for the current access URL (from v3.1)
 3. **Course theme** — the `course_theme` course setting, if the `course.allow_course_theme` platform setting is enabled
 4. **Learning path theme** — the LP's `$lp_theme_css` value, if the `allow_learning_path_theme` course setting is enabled
 5. **`THEME_FALLBACK` env var** — set in `.env` as `THEME_FALLBACK='chamilo'`

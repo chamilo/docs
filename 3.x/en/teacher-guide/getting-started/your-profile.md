@@ -25,6 +25,7 @@ To update your profile information, click **Edit profile**. Here you can:
 * Change your name, email, and password
 * Upload or change your avatar/picture
 * Update your preferred language
+* Choose the theme (colours and logo) that the platform uses for you, if your administrator allows it (from v3.1). Select **Platform default** in **Graphical theme** to go back to the theme of the platform.
 * Fill in additional profile fields (Skype, LinkedIn, etc.)
 * Configure notification preferences
 
