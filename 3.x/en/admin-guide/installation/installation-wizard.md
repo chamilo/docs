@@ -29,7 +29,7 @@ The wizard checks your server environment:
 * **Required PHP extensions** are installed (intl, gd, curl, zip, mbstring, xml, etc.)
 * **PHP extensions for the database**, listed in their own group under a separator: one per database system. A missing one is only a warning, but at least one must be available, otherwise the wizard does not let you go on. Only the systems with an available extension are offered in step 4. (from v3.1)
 * **Recommended PHP settings** — `date.timezone` is configured, adequate upload/memory limits
-* **Directory and file permissions** — `var/`, `config/`, and `public/upload/` are writable by the web server
+* **Directory and file permissions** — `var/`, `config/`, and `.env` are writable by the web server
 
 If any requirements are not met, the wizard displays warnings or errors. Resolve them before proceeding.
 
@@ -116,7 +116,7 @@ After installation completes successfully, the wizard shows:
 
 * **Getting started advice** — Suggests creating your first course to explore the platform (as admin, you need to do this from the admin panel)
 * **Security recommendations**:
-  * Make the `config/` directory read-only (`chmod 0555`)
+  * Make the `config/` directory read-only (`chmod -R 0555 config/`). This is a first step: as long as the web server owns these files, it can change their permissions back. The [Security Guide](../appendix/security-guide.md#file-permissions) shows how to give `config/` and `.env` to another user.
   * Delete the `public/main/install/` directory
 * A **link to your portal** to log in with the administrator credentials you just created
 
