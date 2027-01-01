@@ -4,7 +4,7 @@ to the user and wait for confirmation before creating or editing any `.md` page 
 arguments already specify the target section, in which case follow that instruction directly.
 
 This command always documents the feature in **`3.x/en/`** — the active English source space (see
-this repo's `CLAUDE.md`). `chamilo/chamilo-lms`'s `master` branch is what `3.x` documents.
+this repo's `AGENTS.md`). `chamilo/chamilo-lms`'s `master` branch is what `3.x` documents.
 
 `$ARGUMENTS` is one of:
 - A feature name or free-text description (e.g. `the new course description catalog popup`)
@@ -140,7 +140,7 @@ user needs to recognize, an icon's exact appearance). Skip it for pure text/beha
 
 ## Step 6 — Write the page
 
-Follow this site's existing conventions (see `CLAUDE.md` and neighboring pages in the target guide,
+Follow this site's existing conventions (see `AGENTS.md` and neighboring pages in the target guide,
 all under `3.x/en/`):
 - Match heading structure of sibling pages in the same section (a top `#` title, then `##` sections).
 - Reference the feature's icon inline on first mention with
