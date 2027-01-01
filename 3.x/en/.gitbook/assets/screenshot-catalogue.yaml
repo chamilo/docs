@@ -5,8 +5,9 @@
 # faithfully reproduced in another language via the localize-screenshots skill.
 #
 # UPDATE THIS FILE whenever you add a genuinely new screenshot to the English
-# documentation (see /var/www/chamilo/master/CLAUDE.md, "Documentation screenshots"
-# section, for the authoring-side instruction that points back here).
+# documentation (see "Documentation screenshots" in chamilo/chamilo-lms,
+# .agents/skills/update-docs/SKILL.md, for the authoring-side instruction that
+# points back here).
 #
 # Fields per entry:
 #   file        - filename in .gitbook/assets/, matches the language-neutral name
