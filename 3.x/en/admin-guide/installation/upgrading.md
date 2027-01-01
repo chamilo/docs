@@ -197,6 +197,14 @@ For example (adapt to the downloaded version)
    ```
 
 4. **Copy the files over your existing Chamilo installation**
+   Copying the new files does not remove files that are no longer in the package. Release ZIPs up to Chamilo 3.0.2 included Composer development dependencies. To remove them when updating to a release ZIP that contains only production dependencies:
+
+   - Check that the extracted new package contains `vendor/autoload.php`.
+   - During a maintenance window, move the existing `vendor/` directory to a backup location outside the web root.
+   - Copy the new files as shown below. Keep the moved directory until you have verified the update.
+
+   If you have already copied the files and Composer is available, you can instead run `composer install --no-dev --optimize-autoloader` in the updated installation.
+
    ```bash
    cp -r chamilo/* [your-chamilo-installation-path]/
    cp -r chamilo/.* [your-chamilo-installation-path]/
