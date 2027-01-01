@@ -102,6 +102,20 @@ var/vue_templates/
 
 Only the files present in `var/vue_templates/` are overridden — all other pages and components use the core originals.
 
+These files import the core components, services and stores, so check them before each update. In particular, Vuex is not installed (from v3.1): if your `AppIndex.vue` calls `useStore()`, replace that call before the update, or the build fails. To load the CMS pages of the home page, use the page service:
+
+```javascript
+import pageService from "../../../assets/vue/services/pageService"
+
+const { items } = await pageService.findAll({
+  "category.title": "index",
+  enabled: "1",
+  locale: locale.value,
+})
+```
+
+See [Migrating from Vuex](../frontend/state-management.md#migrating-from-vuex) for the other replacements.
+
 ## Twig Functions Reference
 
 Key Twig functions available in all templates (registered in `ChamiloExtension`):
