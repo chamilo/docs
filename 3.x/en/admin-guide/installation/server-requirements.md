@@ -9,6 +9,16 @@ Before installing Chamilo 3.0, verify that your server meets the following requi
 | Requirement | Minimum | Recommended |
 |-------------|---------|-------------|
 | **PHP version** | 8.3 | 8.5 |
+| **`memory_limit`**, web server | 512M | 512M or more |
+| **`memory_limit`**, command line | 768M | No limit (`-1`) for an upgrade |
+
+PHP's default of 128M is not enough. Chamilo also raises the limit itself where it needs more, for example during the installation, so set a value that it can change:
+
+* **Apache with mod_php**: `php_value memory_limit 512M` in the virtual host. Do not use `php_admin_value`: PHP cannot raise a limit set that way, and the installation can stop with an error 500.
+* **PHP-FPM**: `php_value[memory_limit] = 512M` in the pool file, not `php_admin_value[memory_limit]`.
+* **Command line**: `memory_limit` in the `php.ini` of the command line, or `php -d memory_limit=768M bin/console ...` for one command.
+
+The sample virtual host of Chamilo 3.0.0 to 3.0.2 (`public/main/install/apache.dist.conf`) contains `php_admin_value memory_limit 256M`. Replace that line with `php_value memory_limit 512M` before you install.
 
 ### Required PHP Extensions
 

@@ -50,7 +50,7 @@ Set `UPDATE_PATH` to the root of your 1.11.x installation, then run the migratio
 UPDATE_PATH=/path/to/chamilo-1.11 php bin/console doctrine:migrations:migrate --no-interaction
 ```
 
-Raise `memory_limit` and `max_execution_time` first. The migration reads every course file, so it needs far more than the defaults.
+Raise `memory_limit` and `max_execution_time` first. The migration reads every course file, so it needs far more than the defaults. To lift the memory limit for this command only, run it with `php -d memory_limit=-1 bin/console ...`.
 
 #### How long it takes
 

@@ -20,6 +20,8 @@ php bin/console cache:clear
 php bin/console cache:clear --env=prod
 ```
 
+This needs about 600 MB of memory. If it stops with `Allowed memory size of ... bytes exhausted`, raise the limit for the command: `php -d memory_limit=768M bin/console cache:clear`. See [Server Requirements](installation/server-requirements.md#php).
+
 In production, always ensure `APP_ENV=prod` is set in your `.env.local` file. The development environment (`APP_ENV=dev`) includes extensive debugging overhead and should never be used in production.
 
 ### Cache Warmup
